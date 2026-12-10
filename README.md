@@ -98,6 +98,10 @@ PYTHONPATH=src python -m pytest tests/ -q
 
 Tests cover individual components and selected integrated workflows. Passing tests demonstrate software behavior against the included assumptions; they do not establish real-world predictive accuracy or operational readiness.
 
+Project Presentation
+
+The FloodOps 2.0 project presentation provides an overview of the problem statement, system architecture, proposed methodology, optimization workflow, and development roadmap
+
 ## Roadmap
 
 - Complete and document the integrated end-to-end scenario workflow.
