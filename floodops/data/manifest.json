@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "project": "FloodOps 2.0",
+  "default_licence": "ODbL-1.0",
+  "attribution": "Contains data from OpenStreetMap, © OpenStreetMap contributors, available under the Open Database Licence (https://www.openstreetmap.org/copyright).",
+  "status_values": [
+    "proposed",
+    "downloaded",
+    "checked",
+    "used"
+  ],
+  "status_rule": "\"used\" requires used_by_tests: a passing test showing that changing the source changes an output. No source is \"used\" yet.",
+  "sources": [
+    {
+      "id": "osm_roads_andheri_east",
+      "title": "OSM roads, bridges, tunnels and rail, Andheri East study box",
+      "bbox": "S 19.089, W 72.836, N 19.130, E 72.898",
+      "query": "[out:json][timeout:120][bbox:19.089,72.836,19.130,72.898];(way[\"highway\"];way[\"railway\"~\"^(rail|light_rail|subway|station)$\"];);out body;>;out skel qt;",
+      "status": "checked",
+      "checks_passed": [
+        "file parses; 5,933 ways and 30,854 nodes; no dangling node references",
+        "drivable network (no service roads) 98.7% in one connected component (undirected, length only)",
+        "18 skeleton nodes snap to drivable roads within 9-104 m",
+        "OSM way 1122281531 has maxheight=2.3 and crosses 7 railway ways tagged bridge=yes layer=1 (tests/test_data_manifest.py)"
+      ],
+      "known_limits": [
+        "only ~2% of ways carry lanes and ~1% maxspeed; speeds and lanes cannot come from OSM",
+        "only ~19% of ways carry oneway; connectivity checked undirected",
+        "not yet used by any engine or the road graph"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_roads_andheri_east.json",
+      "sha256": "579961580b533e2a0f233ab637123d3c0e8dc96b1107b8d398b762e37949413a",
+      "bytes": 5231321,
+      "retrieved_utc": "2026-12-05T07:30:17Z",
+      "element_count": 36787
+    },
+    {
+      "id": "osm_facilities_andheri_east",
+      "title": "OSM health, emergency and civic facilities, Andheri East study box",
+      "bbox": "S 19.089, W 72.836, N 19.130, E 72.898",
+      "query": "[out:json][timeout:120][bbox:19.089,72.836,19.130,72.898];(nwr[\"amenity\"~\"^(hospital|clinic|doctors|fire_station|police|community_centre|shelter|school|townhall)$\"];nwr[\"healthcare\"];nwr[\"emergency\"];);out center tags;",
+      "status": "checked",
+      "checks_passed": [
+        "file parses; 219 elements",
+        "contains Marol fire brigade (relation 21105810, amenity=fire_station)",
+        "contains SevenHills Reliance Foundation Hospital (node 14246457601)",
+        "contains Tarun Bharat Health Post (node 7225067233, source=OpenGovernmentData)"
+      ],
+      "known_limits": [
+        "no bed counts anywhere; only 5 hospital-tagged objects carry emergency=yes",
+        "tag quality is uneven (clinics, labs and doctors tagged as hospitals)",
+        "not yet used by the world or any engine"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_facilities_andheri_east.json",
+      "sha256": "a09c4ce28d9785aea526c9693a80357d203f742b5705addb7491230bf0bf7f92",
+      "bytes": 95271,
+      "retrieved_utc": "2026-12-05T07:32:33Z",
+      "element_count": 219
+    },
+    {
+      "id": "osm_government_offices_andheri_east",
+      "title": "OSM office=government objects, Andheri East study box",
+      "bbox": "S 19.089, W 72.836, N 19.130, E 72.898",
+      "query": "[out:json][timeout:60][bbox:19.089,72.836,19.130,72.898];nwr[\"office\"=\"government\"];out center tags;",
+      "status": "checked",
+      "checks_passed": [
+        "file parses; 7 elements",
+        "no BMC K/East Ward Office present"
+      ],
+      "known_limits": [
+        "absence in OSM does not mean the office does not exist"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_government_offices_andheri_east.json",
+      "sha256": "2f8bef682ad1b31ed64e595035c250602867cf21ba7a61b7f92adff033f381ea",
+      "bytes": 2174,
+      "retrieved_utc": "2026-12-05T08:52:51Z",
+      "element_count": 7
+    },
+    {
+      "id": "osm_subway_check",
+      "title": "OSM geometry check of way 1122281531 and nearby road/rail ways",
+      "bbox": "around 19.1242,72.8473 (60 m) and 19.118,72.842,19.130,72.852",
+      "query": "way(1122281531); way[\"railway\"](around:60,19.1242,72.8473); way[\"highway\"](around:60,19.1242,72.8473); way[\"highway\"][\"name\"~\"Subway\",i](19.118,72.842,19.130,72.852); out geom tags;",
+      "status": "checked",
+      "checks_passed": [
+        "way 1122281531 present: highway=secondary, maxheight=2.3, 3 nodes, about 50 m",
+        "the only way named *Subway* is a footway (\"Railway-Subway Connection\")"
+      ],
+      "known_limits": [
+        "OSM does not name this road; the label \"Andheri Subway\" is an inference from geometry plus news reports"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_subway_check.json",
+      "sha256": "5fc919051dc1aac8f4241b52ab95ad9940584d7a420b815c0a4b664008a21f99",
+      "bytes": 35153,
+      "retrieved_utc": "2026-12-05T12:27:28Z",
+      "element_count": 31
+    },
+    {
+      "id": "osm_provisional_places_check",
+      "title": "OSM search for the Marol school, ward office, BMC store and Tarun Bharat Health Post",
+      "bbox": "several boxes and radii; see query in project history",
+      "query": "combined name/around queries for Marol school, K/East ward office, BMC store, Tarun Bharat and way 1122281531",
+      "status": "checked",
+      "checks_passed": [
+        "no K/East Ward Office, BMC Store K/E or Marol Municipal High School found at the claimed positions",
+        "Tarun Bharat Health Post present (source=OpenGovernmentData)"
+      ],
+      "known_limits": [
+        "absence in OSM does not mean absence on the ground"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_provisional_places_check.json",
+      "sha256": "1f83ba75f3306f7b9cadd69f7c5de52c022cb12703c6df94996ce8214366d1e7",
+      "bytes": 63189,
+      "retrieved_utc": "2026-12-05T10:02:05Z",
+      "element_count": 158
+    },
+    {
+      "id": "bmc_rti_water_works_k_east",
+      "title": "BMC K/East Ward Water Works RTI Section 4 manual, 2021-22",
+      "kind": "official_document",
+      "file": null,
+      "sha256": "3dcf5c5f1b5fe5101544b2bd27c19f0038a3f86bee6021d897ae0fac6a201faa",
+      "bytes": 1190400,
+      "retrieved_utc": null,
+      "licence": "not an ODbL source; not redistributed in this repo",
+      "attribution": "Brihanmumbai Municipal Corporation (K/East Ward)",
+      "status": "checked",
+      "checks_passed": [
+        "gives the K/East Ward office address: 3rd floor, K/East Ward Office Bldg., Azad Road, Gundavali, Andheri (East), Mumbai 400069"
+      ],
+      "known_limits": [
+        "no coordinates",
+        "Water Works physical assets listed as Nil; says nothing about floods, hospitals or emergency response"
+      ]
+    },
+    {
+      "id": "osm_ward_office_check",
+      "title": "OSM search for the K/East Ward Office around the claimed pin 19.12036, 72.85236",
+      "bbox": "name search over the study area; office/government/townhall/operator within 600-1500 m of the pin; addr:street~Azad within 800 m; buildings within 100 m",
+      "query": "name~ward office|K/E|Marathi ward terms; office=government, government=*, amenity=townhall, operator~BMC|MCGM|Brihanmumbai|Municipal Corporation, addr:street~Azad, addr:place~Gundavali, way[building] around:100 (the operator clause also matched ~140 BEST bus-route relations: noise)",
+      "status": "checked",
+      "checks_passed": [
+        "no named ward office, office=government or townhall object within 600 m of the pin",
+        "only townhall object is 'Muktidham Hall' about 1.2 km away (a hall, not the ward office)",
+        "within 120 m of the pin there are only untagged buildings, apartments and one school node; none is identifiable as the ward office"
+      ],
+      "known_limits": [
+        "absence in OSM does not mean absence on the ground",
+        "about 140 of 163 elements are BEST bus-route relations matched by the operator clause",
+        "many untagged building footprints lie within 35-115 m of the pin, so the exact building cannot be told apart from this file"
+      ],
+      "kind": "osm_overpass_extract",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "retrieval_method": "Overpass Turbo (overpass-turbo.eu), raw data export, run manually by the project owner",
+      "file": "data/raw/osm_ward_office_check.json",
+      "sha256": "6c34d701883739e6ac9c55e08d96b584bef20a4e35caa50cc158156089749eb0",
+      "bytes": 77929,
+      "retrieved_utc": "2026-12-05T15:03:13Z",
+      "element_count": 163
+    },
+    {
+      "id": "mcgm_private_nursing_homes_register",
+      "title": "MCGM register of private nursing homes (PDF on mcgm.gov.in)",
+      "kind": "official_document",
+      "url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/NON-%20COVID%20FACILITIES/REGISTERED%20PRIVATE%20NURSING%20HOMES%20LIST.pdf",
+      "file": null,
+      "sha256": null,
+      "retrieved_utc": "2026-12-05",
+      "licence": "not redistributed; cited for facts only",
+      "attribution": "MCGM register of private nursing homes (PDF on mcgm.gov.in)",
+      "status": "checked",
+      "checks_passed": [
+        "K/E ward entries found for Sunita, Hajari, Shakuntala, Sugun (as surgical/maternity nursing home), Mukund (as maternity/surgical nursing home), Jivan Vikas (address field also reads Sadanand Danait), Medicare, Kiran Care and Cure",
+        "ward L entries found for Paramount, J.P., Central Hospital & Child Care Centre, Tiwari",
+        "closest match for Goel is 'Goyal Hospital, J B Nagar' (K/E)"
+      ],
+      "known_limits": [
+        "read through a fetch tool that returns a model summary, not raw bytes; file not stored; first ~100k of 188k characters read directly, remainder searched once; spot-check any entry before relying on it",
+        "private nursing homes only: absence of a name is not evidence it does not exist (Asmira, Cuddles N Care, Ashirwad, Shirodkar, Balaji, Apex, Holy Spirit were not found)",
+        "bed counts in the register are NOT used"
+      ]
+    },
+    {
+      "id": "mcgm_fire_brigade_rti_station_list",
+      "title": "MCGM Chief Fire Officer RTI manual (station list)",
+      "kind": "official_document",
+      "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Fire%20Officer/RTI%20Manuals/Chief_Fire_Officer_RTI_E18.pdf",
+      "file": null,
+      "sha256": null,
+      "retrieved_utc": "2026-12-05",
+      "licence": "not redistributed; cited for facts only",
+      "attribution": "MCGM Chief Fire Officer RTI manual (station list)",
+      "status": "checked",
+      "checks_passed": [
+        "lists a Marol fire station under the Western Suburban region (phone 29200940/1)"
+      ],
+      "known_limits": [
+        "no address, no fleet, no flood-response role for Marol; city-wide totals only",
+        "does not by itself prove the Marol station is OSM relation 21105810"
+      ]
+    },
+    {
+      "id": "medicaldialogues_sevenhills_2026",
+      "title": "Medical Dialogues, 'BMC approves SevenHills hospital lease to Capri Global under PPP model' (article dated 2026-07-29)",
+      "kind": "news_article",
+      "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/bmc-approves-sevenhills-hospital-lease-to-capri-global-under-ppp-model-176002",
+      "file": null,
+      "sha256": null,
+      "retrieved_utc": "2026-12-05",
+      "licence": "not redistributed; cited for facts only",
+      "attribution": "Medical Dialogues",
+      "status": "checked",
+      "checks_passed": [
+        "SevenHills described as 'long-defunct'; 30-year PPP lease to Capri Global approved; planned 1,500-bed redevelopment; not yet operating"
+      ],
+      "known_limits": [
+        "single outlet read here; bed figure is a plan, not an operating count"
+      ]
+    },
+    {
+      "id": "fpj_esic_andheri_2026",
+      "title": "Free Press Journal, ESIC hospital Andheri East (article dated 2026-04-14)",
+      "kind": "news_article",
+      "url": "https://www.freepressjournal.in/mumbai/mumbais-long-delayed-esic-hospital-in-andheri-east-set-for-full-operation-after-years-of-incomplete-work-and-rising-costs",
+      "file": null,
+      "sha256": null,
+      "retrieved_utc": "2026-12-05",
+      "licence": "not redistributed; cited for facts only",
+      "attribution": "Free Press Journal",
+      "status": "checked",
+      "checks_passed": [
+        "OPD resumed; inpatient care and major surgery remain limited; no firm date for full operation"
+      ],
+      "known_limits": [
+        "single outlet; no bed count given"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "subway_way",
+      "statement": "Andheri Subway underpass = OSM way 1122281531",
+      "evidence": [
+        "osm_roads_andheri_east",
+        "osm_subway_check"
+      ],
+      "status": "geometry_confirmed_name_inferred",
+      "note": "unnamed in OSM; the project label is \"Andheri Subway (OSM way 1122281531, unnamed in OSM)\""
+    },
+    {
+      "id": "depot_location",
+      "statement": "Marol fire brigade (OSM relation 21105810) is the working depot location",
+      "evidence": [
+        "osm_facilities_andheri_east",
+        "mcgm_fire_brigade_rti_station_list"
+      ],
+      "status": "location_source_backed",
+      "note": "location_class=SOURCE_BACKED; role, fleet and flood-response function are SIMULATED and chosen by us, not a documented flood depot; MCGM fire-brigade station list names a Marol station, but gives no address or fleet"
+    },
+    {
+      "id": "hospital_shortlist",
+      "statement": "14 shortlisted hospitals: 12 Tier 1 (Sunita, Hajari, Shakuntala, Sugun, Mukund, Jivan Vikas, Medicare, Kiran Care, Paramount, J.P., Central, Tiwari) + 2 Tier 2 (Goel, CritiCare)",
+      "evidence": [
+        "osm_facilities_andheri_east"
+      ],
+      "status": "approved_not_yet_applied",
+      "note": "identity from OSM plus a reported MCGM nursing-home register lookup (not re-opened here); capacities SIMULATED; bed counts skipped by decision; Tier 2 added after the owner's map check (see facility_shortlist.evidence_note). Count corrected from 12 to 14."
+    },
+    {
+      "id": "excluded_sevenhills_esic",
+      "statement": "SevenHills and ESIC excluded as live checkpoints",
+      "evidence": [
+        "medicaldialogues_sevenhills_2026",
+        "fpj_esic_andheri_2026"
+      ],
+      "status": "reported_checked_two_outlets_each",
+      "note": "SevenHills not operating as of 2026-07 (lease approved, redevelopment planned); ESIC OPD only, inpatient limited as of 2026-04. Exclusion stands as a live-checkpoint decision. Each fact rests on one outlet read in this session; an independent session reported the same."
+    },
+    {
+      "id": "ward_office_pin",
+      "statement": "K/East Ward Office at 19.12036, 72.85236",
+      "evidence": [
+        "bmc_rti_water_works_k_east",
+        "osm_ward_office_check"
+      ],
+      "status": "address_confirmed_pin_single_source",
+      "note": "address is in an official BMC document; the coordinates come only from an external lookup. A dedicated OSM search (2026-12-05) found no ward office, government office or town hall at or near the pin, so OSM cannot serve as a second source. Needs a Google Maps/satellite check by the owner."
+    },
+    {
+      "id": "marol_school",
+      "statement": "Marol Municipal High School at about 19.1102, 72.8771",
+      "evidence": [],
+      "status": "unverified",
+      "note": "not found in OSM; stays a placeholder"
+    },
+    {
+      "id": "depot_edge_length",
+      "statement": "Depot -> Marol Naka edge = 0.185 km (rounded 0.19) on OSM roads",
+      "evidence": [
+        "osm_roads_andheri_east"
+      ],
+      "status": "derived_from_checked_source",
+      "note": "straight length, undirected graph, drivable classes only, service roads excluded; script scripts/derive_depot_edge.py; test recomputes it. The roads source stays 'checked', not 'used': the rule needs a test showing that changing the source changes an output, and only this one edge is derived."
+    }
+  ],
+  "facility_shortlist": {
+    "status": "applied",
+    "version": 2,
+    "rule": "named general or multispecialty hospital; identity from OSM plus at least one further source; location from OSM only; role and capacity simulated; bed counts not used",
+    "evidence_note": "Tier 2 (Goel, CritiCare) checked by the project owner on 2026-12-05 using Google search/Maps listings (screenshots reviewed in chat, not stored). Goel: OSM + MCGM register entry \"Goyal Hospital, J B Nagar\" + Facebook and GenexEHR listings at J B Nagar. CritiCare: OSM + Google Maps listing (private hospital, open); the claim that the MCGM register only lists a separate Juhu branch is an unverified AI summary. A single 2025 review says Goel may have moved; a 2026 review says it is active.",
+    "hospitals": [
+      {
+        "key": "sunita",
+        "name": "Sunita Hospital, Mumbai",
+        "osm_id": "n7063077062",
+        "duplicate_osm_ids": [],
+        "lat": 19.1292206,
+        "lon": 72.8601158,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "hajari",
+        "name": "Hajari Hospital",
+        "osm_id": "n7663961489",
+        "duplicate_osm_ids": [],
+        "lat": 19.129543,
+        "lon": 72.853012,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "shakuntala",
+        "name": "Shakuntala Memorial Surgical Childerns and General Hospital",
+        "osm_id": "n7064716703",
+        "duplicate_osm_ids": [],
+        "lat": 19.1277787,
+        "lon": 72.8625767,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "sugun",
+        "name": "Sugun Hospital Multispeciality Diagnostic, Icu",
+        "osm_id": "n7051825616",
+        "duplicate_osm_ids": [],
+        "lat": 19.1171996,
+        "lon": 72.8827469,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "mukund",
+        "name": "Mukund Hospital",
+        "osm_id": "n4216741290",
+        "duplicate_osm_ids": [],
+        "lat": 19.111503,
+        "lon": 72.8723931,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "jivan_vikas",
+        "name": "Jevan Vikas Hospital",
+        "osm_id": "n1347550460",
+        "duplicate_osm_ids": [
+          "n7079665692"
+        ],
+        "lat": 19.1106501,
+        "lon": 72.8483274,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "medicare",
+        "name": "Medicare Hospital",
+        "osm_id": "n7663961402",
+        "duplicate_osm_ids": [],
+        "lat": 19.108448,
+        "lon": 72.877743,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "kiran_care",
+        "name": "Kiran Care and Cure Hospital",
+        "osm_id": "n7051176229",
+        "duplicate_osm_ids": [],
+        "lat": 19.10681,
+        "lon": 72.8655446,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "paramount",
+        "name": "Paramount General Hospital and ICU",
+        "osm_id": "n14208365745",
+        "duplicate_osm_ids": [
+          "n7073961725"
+        ],
+        "lat": 19.1038328,
+        "lon": 72.8869003,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "jp",
+        "name": "J.P Hospital, Mumbai",
+        "osm_id": "n7052525501",
+        "duplicate_osm_ids": [],
+        "lat": 19.1012531,
+        "lon": 72.8853004,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "central",
+        "name": "Central Hospital & Child Care Centre",
+        "osm_id": "n7663961482",
+        "duplicate_osm_ids": [],
+        "lat": 19.1002971,
+        "lon": 72.8829976,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "tiwari",
+        "name": "Tiwari Hospital",
+        "osm_id": "n4326473789",
+        "duplicate_osm_ids": [],
+        "lat": 19.09722,
+        "lon": 72.888041,
+        "tier": 1,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "goel",
+        "name": "Goel Hospital",
+        "osm_id": "n7086532370",
+        "duplicate_osm_ids": [
+          "n13088720350"
+        ],
+        "lat": 19.1100591,
+        "lon": 72.8642115,
+        "tier": 2,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      },
+      {
+        "key": "criticare",
+        "name": "CritiCare Hospital",
+        "osm_id": "n7663961404",
+        "duplicate_osm_ids": [
+          "n8816508984"
+        ],
+        "lat": 19.1180803,
+        "lon": 72.8505516,
+        "tier": 2,
+        "location_class": "SOURCE_BACKED (OSM)",
+        "role": "SIMULATED checkpoint",
+        "capacity": "SIMULATED"
+      }
+    ],
+    "excluded": [
+      {
+        "key": "sevenhills",
+        "reason": "reported not operating (news, earlier session; not re-opened here)"
+      },
+      {
+        "key": "esic",
+        "reason": "reported limited inpatient care (news, earlier session; not re-opened here)"
+      },
+      {
+        "key": "sanjanwala_navpada",
+        "osm_id": "n7663961406",
+        "reason": "Google lists it closed; described as an outpatient clinic; excluded"
+      },
+      {
+        "key": "saurabh_homai_mahal",
+        "osm_id": "n7067113558",
+        "reason": "maternity/surgical nursing home, not a general emergency receiver; excluded unless the owner decides otherwise"
+      }
+    ],
+    "tier1_second_source_note": "Tier 1 second source is now an opened MCGM register (mcgm_private_nursing_homes_register): 8 hospitals in K/E, 4 in ward L. Read via summary; see its known_limits."
+  },
+  "modelling_decisions": [
+    {
+      "id": "merge_sahar_t2",
+      "decision": "merge the Sahar and Airport T2 approach junctions (67 m apart) into one node \"Sahar / Airport T2 approach\"",
+      "status": "applied",
+      "approved_by": "project owner, 2026-12-05",
+      "commit": "de6a7eb",
+      "note": "node id 'sahar' kept (renamed 'Sahar / Airport T2 approach'); 'airport_t2' and its 0.4 km edge removed"
+    },
+    {
+      "id": "subway_zone_move",
+      "decision": "subway zone centre on OSM way 1122281531",
+      "status": "applied",
+      "commit": "e720e22"
+    },
+    {
+      "id": "depot_marol_fire_brigade",
+      "decision": "depot location = Marol fire brigade (OSM relation 21105810); role and fleet simulated",
+      "status": "applied",
+      "commit": "de6a7eb",
+      "consequences": "depot-to-zone travel times all change (Marol 7.6 -> 0.4 min, Subway 4.0 -> 8.6, Chakala 0.6 -> 7.4); in the hand-built skeleton bridge_2 becomes the only link from the depot cluster to 4 zones, and Plan B serves 2 of 6 zones (33.3%) in the demo. This is a skeleton property: the OSM criticality run found no single real asset strands any destination. Not tuned; revisit in the hybrid rebuild.",
+      "not_used_by_choice": "Andheri Fire Station (OSM way 1479265653, west of the tracks) was noticed and deliberately not added; owner unsure."
+    },
+    {
+      "id": "hybrid_road_lengths",
+      "decision": "junction-to-junction link lengths = real OSM route lengths; 14 shortlist hospitals added, each linked to its nearest skeleton junction by OSM route length",
+      "status": "applied",
+      "consequences": "typed lengths were off by 0.53x to 2.8x; shelter links (placeholders) stay typed; sunita/hajari attach to andheri_subway only because the skeleton has no junction further north, so they are reached through bridge_1 (a skeleton artifact, not a finding)",
+      "method": "scripts/derive_edge_lengths.py"
+    }
+  ]
+}

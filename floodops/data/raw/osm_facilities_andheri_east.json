@@ -1,0 +1,3357 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T07:32:33Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 1345329196,
+      "lat": 19.1115752,
+      "lon": 72.8499451,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Shastri Medical"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1347550460,
+      "lat": 19.1106501,
+      "lon": 72.8483274,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Jevan Vikas Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1541880069,
+      "lat": 19.1044999,
+      "lon": 72.8509934,
+      "tags": {
+        "amenity": "school",
+        "name": "Shivaji School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1575092121,
+      "lat": 19.1030147,
+      "lon": 72.8453313,
+      "tags": {
+        "addr:housename": "Vireshwar Jyot",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Superdoc Medical"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1577747765,
+      "lat": 19.1037277,
+      "lon": 72.8493552,
+      "tags": {
+        "addr:housename": "Khadayata Bhavan",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "townhall",
+        "name": "Khadayata Bhavan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1577977823,
+      "lat": 19.1037225,
+      "lon": 72.8504434,
+      "tags": {
+        "addr:housename": "Deshastha Hrigvedi Brahman Sangh",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "townhall",
+        "name": "Deshastha Hrigvedi Brahman Sangh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1579171646,
+      "lat": 19.1035624,
+      "lon": 72.8508736,
+      "tags": {
+        "addr:housename": "Suvas",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Atul Aurvedic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1579205132,
+      "lat": 19.1035319,
+      "lon": 72.8510229,
+      "tags": {
+        "addr:housename": "Pandurang Sadan",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Parle Provision"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1579238378,
+      "lat": 19.1036357,
+      "lon": 72.8518597,
+      "tags": {
+        "addr:housename": "Samadhan Sadan",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Suman"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1580732570,
+      "lat": 19.103696,
+      "lon": 72.8488887,
+      "tags": {
+        "addr:housename": "G.B.E.S. Hall",
+        "addr:postcode": "400057",
+        "addr:street": "Tilak Vidyalaya Road",
+        "amenity": "townhall",
+        "name": "G.B.E.S. Hall"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1640244309,
+      "lat": 19.0962884,
+      "lon": 72.8483799,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Maharashtra",
+        "addr:housenumber": "KIRIT NURSING HOME, Pushpa Ganga Soc, Subhash Rd",
+        "addr:postcode": "400057",
+        "addr:street": "opp Sai Mandir Marg, Navpada, Vile Parle E",
+        "amenity": "hospital",
+        "contact:facebook": "https://www.facebook.com/drmaitreyeeparulekar/",
+        "email": "parulekardrmaitreyee@gmail.com",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology;oncology",
+        "image": "https://drmaitreyeegynec.in/wp-content/uploads/2025/03/gallery1.webp",
+        "mobile": "7208727500",
+        "name": "Dr Maitreyee Parulekar",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "website": "https://drmaitreyeegynec.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2188860671,
+      "lat": 19.1098804,
+      "lon": 72.8656323,
+      "tags": {
+        "addr:street": "JP Nagar Road",
+        "amenity": "school",
+        "name": "Shri Kalgidar Mission High School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2967467686,
+      "lat": 19.112218,
+      "lon": 72.8686542,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:housenumber": "Windfall, Ground Floor, Sahar Plaza",
+        "addr:postcode": "400059.",
+        "addr:street": "Andheri-Kurla Road",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Belani’s Blue Shield Medical Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3403264488,
+      "lat": 19.1068191,
+      "lon": 72.8507443,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:housenumber": "krishna alankar",
+        "addr:postcode": "400057",
+        "addr:street": "Tejpal Scheme Road 5",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "gr8 smile dental clinic",
+        "note": "Dentist",
+        "operator": "dr. jitha marakarkandy",
+        "phone": "+91 22 2684 2451"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3504257979,
+      "lat": 19.1006543,
+      "lon": 72.8432872,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:housenumber": "Shop no. 3, Nisarg Apartments",
+        "addr:postcode": "400056",
+        "addr:street": "Besant Road, Vile Parle West",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Pushpak Diagnostics"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3518468316,
+      "lat": 19.0982356,
+      "lon": 72.8924407,
+      "tags": {
+        "amenity": "school",
+        "name": "THERESA HIGH SCHOOL"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3637094223,
+      "lat": 19.1074541,
+      "lon": 72.8649002,
+      "tags": {
+        "emergency": "fire_hose",
+        "indoor": "yes",
+        "ref": "diksha"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3644490604,
+      "lat": 19.1161094,
+      "lon": 72.8386562,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Jeevan Jyot Medical Centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3951526714,
+      "lat": 19.0959684,
+      "lon": 72.8400115,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "S V Road , Vile Parle",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "addr:street": "Swami Vivekanand Road",
+        "amenity": "hospital",
+        "contact:phone": "2226267500",
+        "email": "info@nanavatihospital.org",
+        "healthcare": "hospital",
+        "name": "Nanavati Hospital, Mumbai",
+        "opening_hours": "24/7",
+        "operator:type": "government",
+        "source": "OpenGovernmentData",
+        "website": "https://www.nanavatihospital.org/",
+        "wikidata": "Q6962443",
+        "wikipedia": "en:Nanavati hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3979081599,
+      "lat": 19.1140839,
+      "lon": 72.8417197,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "2-A,Manubharti Chs,Azad Lane,S V Road,Andheri",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Nutan Mammography and Sonography Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3979081601,
+      "lat": 19.1140029,
+      "lon": 72.841743,
+      "tags": {
+        "amenity": "clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3979082987,
+      "lat": 19.1140009,
+      "lon": 72.8415314,
+      "tags": {
+        "amenity": "clinic",
+        "name": "K D Polyclinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3979082988,
+      "lat": 19.1140049,
+      "lon": 72.8415944,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Shah Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4216741290,
+      "lat": 19.111503,
+      "lon": 72.8723931,
+      "tags": {
+        "amenity": "hospital",
+        "check_date": "2025-11-09",
+        "healthcare": "hospital",
+        "name": "Mukund Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4326461790,
+      "lat": 19.0950394,
+      "lon": 72.8877852,
+      "tags": {
+        "addr:street": "90 Feet Road",
+        "amenity": "school",
+        "name": "KPM High School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4326473789,
+      "lat": 19.09722,
+      "lon": 72.888041,
+      "tags": {
+        "addr:city": "mumbai",
+        "addr:district": "maharastra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "physiotherapy",
+        "name": "Tiwari Hospital",
+        "name:en": "Tiwari Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4348335890,
+      "lat": 19.1115552,
+      "lon": 72.8679618,
+      "tags": {
+        "addr:street": "JB Nagar Road",
+        "amenity": "school",
+        "name": "shri Ghanshamdas podhar vidyalay Rajasthani school"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4529961390,
+      "lat": 19.0923132,
+      "lon": 72.8446354,
+      "tags": {
+        "amenity": "school",
+        "name:en": "Addonics Solutions Pvt. Ltd, Vile Parle, Mumbai"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4571165089,
+      "lat": 19.120518,
+      "lon": 72.8456246,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name:en": "Dermatologist",
+        "opening_hours": "Mo-Fr 16:30-19:30",
+        "operator": "Dr Satish sawant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4736406821,
+      "lat": 19.1257176,
+      "lon": 72.8540339,
+      "tags": {
+        "amenity": "school",
+        "name:en": "Anglo eastern maritime training centre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4991837022,
+      "lat": 19.1071423,
+      "lon": 72.8639535,
+      "tags": {
+        "amenity": "community_centre",
+        "name:en": "Atithi Banquet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5496408819,
+      "lat": 19.1172198,
+      "lon": 72.882342,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400059",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Marol"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5627110021,
+      "lat": 19.102098,
+      "lon": 72.8465352,
+      "tags": {
+        "addr:postcode": "400057",
+        "addr:street": "Shraddhanand Road",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name:en": "Dr Barve Homeopathy Clinic",
+        "opening_hours": "Mo-Sa 09:00-22:00",
+        "phone": "+912226171138"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5702656722,
+      "lat": 19.1025143,
+      "lon": 72.8511863,
+      "tags": {
+        "addr:postcode": "400057",
+        "addr:street": "Prarthana Samaj Road",
+        "amenity": "school",
+        "name:en": "Vyas Sangeet Vidyalaya",
+        "opening_hours": "Mo-Sa 17:00-21:00",
+        "operator": "Kiran Cuss"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6110265786,
+      "lat": 19.1027487,
+      "lon": 72.8510363,
+      "tags": {
+        "addr:postcode": "400057",
+        "addr:street": "Prarthana Samaj Road",
+        "amenity": "community_centre",
+        "name:en": "Kiran Hall"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6110265787,
+      "lat": 19.1060724,
+      "lon": 72.8523907,
+      "tags": {
+        "addr:postcode": "400057",
+        "amenity": "school",
+        "name:en": "Mahila Sangh School",
+        "opening_hours": "Mo-Fr 07:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6110265788,
+      "lat": 19.1060287,
+      "lon": 72.8527237,
+      "tags": {
+        "addr:postcode": "400057",
+        "amenity": "school",
+        "name:en": "Orion School",
+        "opening_hours": "Mo-Fr 07:00-18:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6110272185,
+      "lat": 19.1042197,
+      "lon": 72.8481115,
+      "tags": {
+        "addr:postcode": "400057",
+        "addr:street": "Tilak Vidyalaya Road",
+        "amenity": "school",
+        "name:en": "Ramabai Paranjpe Balmandir",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "phone": "02226116537 , 02226112280",
+        "website": "http://ramabaiparanjape.com"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6430561108,
+      "lat": 19.1204617,
+      "lon": 72.8514678,
+      "tags": {
+        "addr:postcode": "400069",
+        "addr:street": "S Radahakrishnan Road (Nagardas Road);Azad Road",
+        "amenity": "school",
+        "name:en": "L R & S M Vissanji Academy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043174029,
+      "lat": 19.1181601,
+      "lon": 72.844288,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "11, GangaVihar Residency, 174 S.V.Road",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "check_date": "2026-03-12",
+        "email": "drsamir@gynaecexpert.com",
+        "healthcare": "hospital",
+        "name": "Sangita Maternity Surgical and Diagnostic Centre",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://gynaecexpert.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043230046,
+      "lat": 19.1284312,
+      "lon": 72.8468965,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "202, Bonaza Residency, Behind : Laxmi Auto S V Road, Amboli",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "chiropractic",
+        "name": "Prime Orthopedic Speciality Hospital, Mumbai",
+        "operator": "abv",
+        "operator:type": "public",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043397403,
+      "lat": 19.1242045,
+      "lon": 72.8906147,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Lake Bloom - 16, 17, 18, Opposite Solaris Estate, L.T. Gate No.6, Tunga Gaon, Sakivihar Road, Powai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "S B Nursing Home and Icu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043397894,
+      "lat": 19.089509,
+      "lon": 72.8385763,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "102 D Wing Rizvi Nagar 1 St Floor S.V.Road Milan , , Corner Santacruz",
+        "addr:postcode": "400054",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Kenias Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043397906,
+      "lat": 19.1129534,
+      "lon": 72.8379245,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B201, Dhruv, OppositeGagandeep, Main Road, Juhu, Vile Parle (West)",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "email": "info@lasersformedicine.com",
+        "name": "Centre For Sight, Juhu",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.centreforsight.net/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043397912,
+      "lat": 19.1161948,
+      "lon": 72.8503096,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "12 Shiraz Telli Galli Andheri (E), Above Hero Honda Showroom, Opp Citi Point",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Parvish Nursing Home Pvt Ltd, Mumbai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7043778826,
+      "lat": 19.1013222,
+      "lon": 72.8484596,
+      "tags": {
+        "addr:city": "mumbai",
+        "addr:district": "Mumbai",
+        "addr:full": "# 102/6, Purshottam Niwas,1st Floor, Park Road, Vile Parle (E)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "addr:street": "Prarthana Samaj Road",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Parle Eye Hospital",
+        "opening_hours": "24/7",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7044248893,
+      "lat": 19.125778,
+      "lon": 72.8450176,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Anderi(W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Sushrut Clinic Orthosurgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7044344099,
+      "lat": 19.1111299,
+      "lon": 72.8721267,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Mukund Nagar Co-Opp Hsg Andheri Kurla Road Andheri (E)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "check_date": "2025-11-09",
+        "healthcare": "hospital",
+        "name": "Mukund Maternity and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7044972526,
+      "lat": 19.1107744,
+      "lon": 72.8690528,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Pandit Indra Marg, J.B. Nagar",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dadhich Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7045507621,
+      "lat": 19.1056454,
+      "lon": 72.8500903,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Pushpa Apartments, Tejpal Scheme Main Road, Vile Parle (East)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Kirits Nursing Home-Vile Parle",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7045980546,
+      "lat": 19.1251419,
+      "lon": 72.8512672,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "101/103, Ratna Tarang Building,Old Nagardas Road, Andheri Eeast",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Amardeep Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7046326222,
+      "lat": 19.0972827,
+      "lon": 72.8493802,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Vimal Apartment, Nehru Road, No.9, 10, 11, Near Municipal Office, Vile Parle East",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Navjivan Maternity and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048261227,
+      "lat": 19.1006777,
+      "lon": 72.8907222,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "4 Durgashram, Sakinaka-Asalpha Link Road, , Sakinaka, Besides Peninsula Hotel, Sakinaka",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Priyanka Maternity and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048433638,
+      "lat": 19.0987192,
+      "lon": 72.8457445,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "104,Sagar Complex Bldg., Ram Mandir Road Corner, Besides Market Ram Mandir, Vile-Parle (E)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Vasudev Eye Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048439607,
+      "lat": 19.1165033,
+      "lon": 72.8475174,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Flat No.3 , Nityanand Nagar 2 , Nityapriya Co-Op Housing Society , Station Sahar Road , Andheri ( East )",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Kripa Eye Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048498776,
+      "lat": 19.113127,
+      "lon": 72.8810625,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "No.001, Aztec Appt.,Near Jalaram Store,Behind N.K.Foot Wear,Marol Maroshi Road,Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Dr. M.C.Desai Eye Clinic and Microsurgury Eye Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048562944,
+      "lat": 19.1000657,
+      "lon": 72.8453556,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "103, Shyamkamal B Monghibai Road, Agarwal Market,Opp Rly Station Vile Parle(East)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "healthcare": "laboratory",
+        "name": "Sunder Pathology Laboratory",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7048889798,
+      "lat": 19.1066052,
+      "lon": 72.8403217,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "A-4/5/6 Majithia Apts. S.V. Road,Irla, Vile Parle (West)",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Sadiwalas Clinic and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049454051,
+      "lat": 19.1079061,
+      "lon": 72.888,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "1st Floor, Jalaram Commercial Centre, Next To Hotel Shiv Sagar-Ansa Industrial, Saki Vihar Road, Saki Naka, Andheri East",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Balaji Speciality Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049613221,
+      "lat": 19.1200089,
+      "lon": 72.8485844,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Vertex Vikas Shopping Centre, Andheri East",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Saheli Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049755583,
+      "lat": 19.1188723,
+      "lon": 72.8433318,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Om Nikentan V P Road S V Road Behind Hotel Alpha , Andher (West)",
+        "addr:postcode": "400001",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "check_date": "2026-03-12",
+        "healthcare": "hospital",
+        "name": "Dr Telangs Dhanvantari Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049756932,
+      "lat": 19.1212519,
+      "lon": 72.8799695,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "H-2, Vijay Tower,Vijay Nagar,Marol Maroshi Road Andheri(E)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Dr.Pintos Pathological Laboratory",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049800769,
+      "lat": 19.1244488,
+      "lon": 72.8611457,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Manas, Plot No.19, Sher-E-Punjab Society, Mahakali Caves Road, Andheri East",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Dr.Sakhalkar's Maternity and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7049822998,
+      "lat": 19.1235929,
+      "lon": 72.8423361,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "110-A, Jaiprakash Road, OppositeNavrang Theatre, Andheri(W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "check_date": "2026-03-12",
+        "healthcare": "hospital",
+        "name": "Patil Hospital, Mumbai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7050494092,
+      "lat": 19.1233616,
+      "lon": 72.844343,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "119/1st Floor, Sagar Shopping Centre, J. P. Road, Opposite Bombay Bazar Showroom, Andheri (W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Kaveri Eye Care Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7050518138,
+      "lat": 19.1208566,
+      "lon": 72.8457941,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Madhav Medicare Centre, Andheri West",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Vishal X-Ray Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051069997,
+      "lat": 19.1064919,
+      "lon": 72.8877814,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "305/306 Ruby Monarch, 3Road Floor , Opp Post Office, Saki Vihar Road , Saki Naka, Andheri East",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Ashirwad Children and Surgical Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051176229,
+      "lat": 19.10681,
+      "lon": 72.8655446,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Mistry Complex, Sankalp (Gr. Floor), Near Greater Bank, J.B. Nagar, Andheri (E)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kiran Care and Cure Hospital",
+        "operator": "Dr. Vaibhav Mistry",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051589819,
+      "lat": 19.1184034,
+      "lon": 72.8525197,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B, Vaishali Apartments, Sir M.V. Road, 1st Floor, Andheri (E)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Patel Nursing Home andheri (E)",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051650092,
+      "lat": 19.1169019,
+      "lon": 72.871322,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:full": "1-Lacreame Nrakruti Trade Center Road No-7 Kondivita Midc Area Andheri(E)",
+        "addr:housenumber": "G1, Lacreme Building, Kondivita, Andheri East",
+        "addr:postcode": "400047",
+        "addr:state": "Maharashtra",
+        "addr:street": "Road Number 7",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Umang Maternity and Surgical Nursing Home",
+        "phone": "+912228203041",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051825616,
+      "lat": 19.1171996,
+      "lon": 72.8827469,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Plot No.236, Twin Arcade,Military Road,Marol,Andheri (East)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Sugun Hospital Multispeciality Diagnostic, Icu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7052525501,
+      "lat": 19.1012531,
+      "lon": 72.8853004,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "J.P House, Sakinaka,Andheri Kurla Road,Andheri East",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "J.P Hospital, Mumbai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7053189597,
+      "lat": 19.1035152,
+      "lon": 72.8514978,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Shop No - 1,Dunhill Castle,Opp 9 To 9 Super Market,Hanuman Road,Vileparle (East)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr.Satish G.Desai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7054316957,
+      "lat": 19.1133057,
+      "lon": 72.8373425,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B/102,First Floor,Dhruv Apartments,Plot No. 60/61,Main Gulmohar Road,Opposite Gagandeep Society,Jvpd Scheme, Juhu",
+        "addr:postcode": "400049",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Divya Eye Clinic and Day Care Centre, Juhu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7054327917,
+      "lat": 19.1166611,
+      "lon": 72.8481652,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Nityanad Nagar 3, 1st Floor, Andheri (E)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Laxmi Mirat Eye Clinic and Day Care Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7054456795,
+      "lat": 19.1169678,
+      "lon": 72.8443725,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Alka Building Opp M A High School S V Road Andheri W",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vibha Maternity and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7054613485,
+      "lat": 19.1146881,
+      "lon": 72.8434237,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Viral Apt, A4, Opp Shopper`S Stop,S V Road, Andheri West",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Sainath Polyclinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7054725462,
+      "lat": 19.1070774,
+      "lon": 72.8673752,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "F/2, 3, Ajit Nagar, J.B.Nagar, Andheri East",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ameya Surgical and General Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7055132326,
+      "lat": 19.0893315,
+      "lon": 72.8386112,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "101/102 & 201, Rizvi Nagar, , Jn. Of S.V.Road & Milan Subway, Santacruz (W)",
+        "addr:postcode": "400054",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Dr. Kamdars Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7055146206,
+      "lat": 19.1191878,
+      "lon": 72.880923,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Bhawani Tower, Plot No 18A, 101/102 , Bhawani Nagar, Near Marol Eduction SOC, Andheri East",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Chiranjeevi Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7055276698,
+      "lat": 19.1148073,
+      "lon": 72.8432044,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Viral Apartments, I Floor, Shoppers Shop,S.V.Road, Andheri (W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Doctor Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7055291017,
+      "lat": 19.1110608,
+      "lon": 72.8409145,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "102-A Wing, Shiv Ashish Apt., 66, S. V. Road, Andheri (W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Mediwavw Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7055480295,
+      "lat": 19.1246465,
+      "lon": 72.8526297,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B/1-2-3 Aditya Apts, Old Nagardas Road, Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Jain Nursing Home, Mumbai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7062712062,
+      "lat": 19.099527,
+      "lon": 72.8493437,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "261 Sumat Bhavan, Malvia Road, Above Jain Sthanak, Vile Parle East",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Smt. Laxmiben Dharamsi Karsan Gala Eye Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7063077062,
+      "lat": 19.1292206,
+      "lon": 72.8601158,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "A-Nirman Vihar, Rajmata Jijabai Road, Near Pump House, Andheri (E)",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Sunita Hospital, Mumbai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7063805570,
+      "lat": 19.1142877,
+      "lon": 72.8430891,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Jamuna Apartments, Opposite ShOppositeErs Stop,S. V. Road",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Unique Hospital and Polyclinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7063805576,
+      "lat": 19.1066859,
+      "lon": 72.8403447,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:floor": "1",
+        "addr:full": "189, Majithia Appt. Icici Bank S.V. Road, Irla,Vile Parle (W)",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "check_date": "2026-07-22",
+        "healthcare": "clinic",
+        "level": "1",
+        "name": "Irla Nursing Home & Polyclinic",
+        "name:en": "Irla Nursing Home & Polyclinic",
+        "name:mr": "इर्ला नर्सिंग होम आणि पॉलीक्लिनीक",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7063909920,
+      "lat": 19.1081406,
+      "lon": 72.8641471,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "A-3/4, Monarch Palace, Next To Saidev Hotel, J B Nagar, Andheri East",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Rachana Maternity Paediatric and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7064656036,
+      "lat": 19.1033175,
+      "lon": 72.8393072,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Shrinath Darshan, Near Golden Tobacco, S.V.Road, Vile Parle (W)",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Shruti Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7064716703,
+      "lat": 19.1277787,
+      "lon": 72.8625767,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "182 Shere Punjab Colony Mahakali Caves Road Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Shakuntala Memorial Surgical Childerns and General Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7065572990,
+      "lat": 19.1126049,
+      "lon": 72.8425607,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Andheri",
+        "addr:postcode": "400053",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Dr. Joshi Surgical and Maternity Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7066505692,
+      "lat": 19.1165078,
+      "lon": 72.8473686,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "No. 16, Nityanand Nagar-Ii, Opp Bank Of Maharashtra, Near Flyover Bridge, Stationsahar Road) Andheri E)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "E N T Clinic and Deafness Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7067050981,
+      "lat": 19.1022549,
+      "lon": 72.8486849,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Silver Apartment 29, Mahant Road, Vile Parle East",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vivek Pathology Laboratory",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7067113558,
+      "lat": 19.1096181,
+      "lon": 72.8489169,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "101, Homai Mahal, M G Road, Vile Parle East",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Saurabh Clinic Dr.Sanjanwalas Maternity and Gynacologist",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7067540680,
+      "lat": 19.121366,
+      "lon": 72.8794867,
+      "tags": {
+        "addr:district": "mumbai",
+        "addr:full": "marol",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "addr:street": "Maroshi Village Road vijay nagar LT complex",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Gokul Maternity & Surgical Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7067930269,
+      "lat": 19.0971864,
+      "lon": 72.8407958,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Anil Villa,Vallabhabhai Road,Opp Nanavati Womens College,Vileparle West",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Eclat Polyclinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7068194959,
+      "lat": 19.127861,
+      "lon": 72.8624144,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "183,Kalpana, Sher-E-Punjab Society, Mahakali Road,Andheri (E)",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Indu Maternity and Surgical Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7068218599,
+      "lat": 19.1205043,
+      "lon": 72.8531957,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "# 1, Symphony Appts., Azad Road, Gundavli, Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Mangala Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7068429399,
+      "lat": 19.119331,
+      "lon": 72.845019,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "S.V Road, Opp Railway Station, Andheri West",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "check_date": "2026-03-12",
+        "healthcare": "hospital",
+        "name": "Bses Mg Hospital (Managed By)Brahma Kumari Global Hospital and Res Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070050992,
+      "lat": 19.11132,
+      "lon": 72.8671995,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B-1 Greenland Apt J.B Ngr Andheri(E)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Spectacles and Contact Lens Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070241554,
+      "lat": 19.121385,
+      "lon": 72.8976935,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "19/A, Opposite Iit Main Gate, Powai",
+        "addr:postcode": "400076",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Powai Polyclinic and Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070857458,
+      "lat": 19.0895432,
+      "lon": 72.8379983,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "C-Wing 1st Floor Rizvi Park,At Milan Subway Signal S V Road Santacruz(W)",
+        "addr:postcode": "400054",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Life Line Hospital and Diagnostics Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070859091,
+      "lat": 19.1074601,
+      "lon": 72.8484213,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "A - 103, 104, Saurabh Apartment, Shahaji Raje Marg Next To Bhuta High School",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Nityanand Iccu and Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070859097,
+      "lat": 19.1031325,
+      "lon": 72.8392227,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "D-31, Navmangal Chs, 1st Floor,Above Venilal Saree Shop, S. V. Road",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Khandwala Eye Hospital and Polyclinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7070859138,
+      "lat": 19.1095535,
+      "lon": 72.8376684,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "2nd Floor , Shri Mumbadevi Homeopathic Hospital , Natakkar Ram , Ganesh Gadkari Road , Irla , Vile Parle ( West )",
+        "addr:postcode": "400056",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Life Care Iccu , Medical and Surgical Emergencies",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7073052560,
+      "lat": 19.1124516,
+      "lon": 72.8446153,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Matru Ashish Near Hotel Karl Residency Lallubhai Park Andheri (W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Masrani Clinic For Women and Mimas",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7073537768,
+      "lat": 19.1242651,
+      "lon": 72.8571895,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "1st Floor, Gopal Sadan, Off Western Express Highway, Near Pump House Bridge, Andheri (E)",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "name": "Aditya Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7073961725,
+      "lat": 19.103614,
+      "lon": 72.8870398,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Laxmi Commercial Premises, Near Sakinaka Junction, Andheri Kurla Road, Andheri East",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "email": "clinics2hospitals@gmail.com",
+        "name": "Paramount General Hospital and ICCU",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://parakhhospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7076379914,
+      "lat": 19.1176805,
+      "lon": 72.8736167,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "PLOT No, 88, Rd Number 15, Marol MIDC Industry Estate, Andheri East",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "SRL Diagnostics Andheri (MIDC)",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7079392099,
+      "lat": 19.0942526,
+      "lon": 72.849741,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Nanda Patkar Road, Vileparle East",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Dr. Rane hospital maternity & surgical",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7079392130,
+      "lat": 19.1235454,
+      "lon": 72.8438616,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "10, Narsinh Niwas, 2nd Floor, Near Daud Baug, 126 J P Road Above Punjabi Ghasitaram Halwai, Andheri (W)",
+        "addr:postcode": "400058",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Aastha Nursing Home, andheri",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7079665692,
+      "lat": 19.1107257,
+      "lon": 72.8483811,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Jeevan Vikas Kendra Marg , Off S. Nityanand Marg Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sadanand Danait Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7080269989,
+      "lat": 19.0970597,
+      "lon": 72.847386,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "199, Dixit Cross Road, Near Chetan School, Vile Parle (East)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Ashish Maternity and Nursing Home - Vile Parle (E)",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7082352477,
+      "lat": 19.1035684,
+      "lon": 72.8424373,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "3 Mayur Park Co-Op. Housing Society Mallviya Road Vileparle",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "dentist",
+        "healthcare": "dentist",
+        "name": "Dr. Umesh Nisar Dental Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7082499146,
+      "lat": 19.0918193,
+      "lon": 72.8436054,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Veer Makrand Ghanekar Marg, Navpada, Vile Parle East, Vile Parle",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Shree Ramnath Eye Care",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7083324261,
+      "lat": 19.1297337,
+      "lon": 72.8702196,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B6/7,Bilquis Apt. - Iii,Mayrose Chs,Mahakali Caves Road,Andheri (East)",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Uma Maternity Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086532370,
+      "lat": 19.1100591,
+      "lon": 72.8642115,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Goel Apartments, J B Nagar, Near Kalgidhar High School, Wireless Street, Andheri East",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Goel Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7087002893,
+      "lat": 19.1084865,
+      "lon": 72.8622367,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "59, Harishchandra Apartment, Tarunbharat Society, Chakala, Andheri(E)",
+        "addr:postcode": "400099",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Veena Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067128,
+      "lat": 19.1021869,
+      "lon": 72.8367964,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Juhu Health Post, Vaikunthlal Mehta Road, Nehru Nagar, Airport Area, Juhu, Andheri (W),",
+        "addr:postcode": "400049",
+        "addr:state": "Maharashtra",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Nehru Nagar Health Post, Juhu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067133,
+      "lat": 19.118323,
+      "lon": 72.886056,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Military Road Old Bridge, Near Udyan Complex Marol, Andheri East, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "New Tunga Village Health Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067170,
+      "lat": 19.1108771,
+      "lon": 72.8781592,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Marol Village Road, Near Miljul Housing Society, Marol",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Marol Maternity Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067197,
+      "lat": 19.1054569,
+      "lon": 72.8518587,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Dr. V.N.Shirodkar Municipal Maternity Home, Vileparle (E)",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "V N Shirodkar Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067203,
+      "lat": 19.1143593,
+      "lon": 72.8465969,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Sambhaji Nagar Dispensary, Thakkar Bekri, Vileparle (E)",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "description": "dispensaries",
+        "health_facility:type": "Dispensary",
+        "healthcare": "centre",
+        "name": "Sambhaji Nagar, Dispensary",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067233,
+      "lat": 19.1090916,
+      "lon": 72.8607705,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Tarun Bharat Health Post, Near Mun. School Garden, Andheri (E)",
+        "addr:postcode": "400098",
+        "addr:state": "Maharashtra",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "Tarun Bharat Health Post",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961399,
+      "lat": 19.1168281,
+      "lon": 72.8729015,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Maheshwari Nagar,'J' Building, Shop No.7, Kondivita Road, Andheri East, Mumbai",
+        "addr:postcode": "400093",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "name": "Dr. F. F. Pardiwala",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961402,
+      "lat": 19.108448,
+      "lon": 72.877743,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Near Petrol Pump, Marol Naka, Andheri Kurla Road, Andheri East, Mumbai",
+        "addr:postcode": "400059",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "check_date": "2025-10-24",
+        "name": "Medicare Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961404,
+      "lat": 19.1180803,
+      "lon": 72.8505516,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Besides SBI, Telli Galli, Andheri East, Mumbai",
+        "addr:postcode": "400069",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "CritiCare Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961406,
+      "lat": 19.1054972,
+      "lon": 72.8481238,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "G B Indulkar Road, Vishnu Prasad Society, Navpada, Vile Parle East, Mumbai",
+        "addr:postcode": "400057",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Sanjanwala Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961420,
+      "lat": 19.1095922,
+      "lon": 72.8496155,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Marzban Society, Shahaji Raje Marg, Vile Parle East, Mumbai",
+        "addr:postcode": "400057",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Keep Fit Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961423,
+      "lat": 19.1072994,
+      "lon": 72.8931541,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "RM House, Khairani Road, Near Jama Masjid, Yadav Nagar, Chandivali, Powai, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Zobiya Hospital Maternity Home",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961424,
+      "lat": 19.1276403,
+      "lon": 72.8679085,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Gold Cornet Building, Opp. Holy Spirit Hospital, Mahakali Caves Road, Andheri East, Mumbai",
+        "addr:postcode": "400093",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "name": "Diabetes and Wellness Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961430,
+      "lat": 19.1026186,
+      "lon": 72.8934892,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Kherani Road, Nair Wadi, Asalfa, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Sapna Maternity and General Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961433,
+      "lat": 19.1023801,
+      "lon": 72.8914583,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Ram Niwas Mohili Village, Saki Naka, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Dr. Chhajed Surgerical & Maternity Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961442,
+      "lat": 19.1173421,
+      "lon": 72.8841859,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Blue Fortuna, Military Road, Sankara Nagar, Marol, Andheri East, Mumbai",
+        "addr:postcode": "400059",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Cuddles N Care Pediatric Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961448,
+      "lat": 19.102788,
+      "lon": 72.849605,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Ganga Kesav Building, Hanuman Cross Road, 1 Near Shiv Leela Restaurant, Vile Parle East, Mumbai",
+        "addr:postcode": "400057",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Vatsalya Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961450,
+      "lat": 19.094566,
+      "lon": 72.8870507,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Dosti Building, D'souza Nagar, 90 Feet Road, Mayfair Industrial Area, Sakinaka, Andheri East, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Uma Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961462,
+      "lat": 19.101669,
+      "lon": 72.848999,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Chittaranjan Road, Satsang CHSL, Navpada, Park Road, Vile Parle, Mumbai",
+        "addr:postcode": "400057",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Dr. Wagh Maternity Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961480,
+      "lat": 19.1237854,
+      "lon": 72.8446845,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Dawood Baug Road, Fish Market Area, Navneeth Colony, Andheri West, Mumbai",
+        "addr:postcode": "400053",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Dev Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961482,
+      "lat": 19.1002971,
+      "lon": 72.8829976,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Behind Sakinaka Telephone Exchange, Safed Pul, Saki Naka, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Central Hospital & Child Care Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961483,
+      "lat": 19.1226197,
+      "lon": 72.8900543,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Shiv Shakti Nagar, Raje Shivaji Nagar, Marol, Andheri East, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "clinic",
+        "name": "People's Clinic & Vaccinations Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961484,
+      "lat": 19.0994867,
+      "lon": 72.8916481,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Raza Estate, Opp BMC School, Andheri Ghatkopar Link Road, Andheri East, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Apex Multi Speciality Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961486,
+      "lat": 19.097922,
+      "lon": 72.892138,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Sir Mathuradas Vasanji Road, Lokmanya Tilak Nagar, Saki Naka, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Mohili Village Municipal Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961489,
+      "lat": 19.129543,
+      "lon": 72.853012,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Bin Apartment, Natwar Nagar, Mogra Village, Jogeshwari East, Near Bhandari Bank, Mumbai",
+        "addr:postcode": "400060",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Hajari Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961492,
+      "lat": 19.1070662,
+      "lon": 72.8920753,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Khairani Road, Ansa Industrial Estate, Chandivali, Asalpha, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Asmira Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8261417275,
+      "lat": 19.1188092,
+      "lon": 72.8492685,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400067",
+        "addr:street": "Naman Plaza, S.V. Road, Near East West Flyover,, Kandivali West",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "Joint_Replacement_&_Trauma_Surgery",
+        "name": "DR. ANUJ SINGH'S HIP & KNEE CENTRE",
+        "website": "https://www.hipandkneecenter.in/hipandkneecenter"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8798069854,
+      "lat": 19.1053464,
+      "lon": 72.887139,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:full": "5th Floor, 'A' Wing, Pranik Chamber, Marol, Andheri East, Mumbai",
+        "addr:housenumber": "A wing, 5th floor",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Axon Hospital & Dialysis Center",
+        "opening_hours": "24/7",
+        "operator": "Dr Mahesh Sontakke",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8798161108,
+      "lat": 19.0899538,
+      "lon": 72.8376684,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "BEST Colony, Santacruz West, Mumbai",
+        "addr:postcode": "400054",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Surya Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8801598781,
+      "lat": 19.0997223,
+      "lon": 72.8463493,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Plot No. 77, Vile Parle, Mumbai",
+        "addr:postcode": "400057",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Babasaheb Gawde Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8816508984,
+      "lat": 19.1172807,
+      "lon": 72.8504612,
+      "tags": {
+        "addr:district": "Thane",
+        "addr:full": "Plot No 516, Teli Gali, Andheri East",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "CritiCare Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11192643417,
+      "lat": 19.1108455,
+      "lon": 72.8690442,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "vaccination",
+        "name": "Nursing Home"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11275619443,
+      "lat": 19.1179194,
+      "lon": 72.8460756,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:housenumber": "D/1 Utkarsh CHS,",
+        "addr:postcode": "400058",
+        "addr:street": "Madhavdas Amarshi Marg",
+        "air_conditioning": "yes",
+        "amenity": "clinic",
+        "brand": "ANUVANSH",
+        "contact:facebook": "https://www.facebook.com/AnuvanshClinic",
+        "description": "Integrative Medicine Clinic focused on Fertility & Women's Health.",
+        "healthcare": "clinic",
+        "healthcare:speciality": "paediatrics;gynaecology;fertility;integrative_medicine",
+        "image": "https://qph.cf2.quoracdn.net/main-thumb-ti-1673379-200-zxshismahuigzsjxatwhggwtdnjthdjt.jpeg",
+        "name": "Anuvansh Fertility & Women's Clinic",
+        "name:hi": "अनुवंश फर्टिलिटी एवं महिला क्लिनिक",
+        "opening_hours": "Mo-Sa 09:00-19:00",
+        "operator": "Anuvansh",
+        "operator:type": "business",
+        "payment:cash": "yes",
+        "payment:google_pay": "yes",
+        "payment:upi": "yes",
+        "payment:upi_qr": "yes",
+        "website": "https://in.anuvansh.com/mumbai/andheri-lokhandwala-varsova",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11426731276,
+      "lat": 19.1079187,
+      "lon": 72.8408635,
+      "tags": {
+        "amenity": "hospital",
+        "name": "KLS Memorial Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11426734334,
+      "lat": 19.1059473,
+      "lon": 72.8409279,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Dr Surbhi Trivedi"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11426738529,
+      "lat": 19.1098119,
+      "lon": 72.852419,
+      "tags": {
+        "amenity": "school",
+        "name": "Mumbai Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11443424195,
+      "lat": 19.0988875,
+      "lon": 72.841077,
+      "tags": {
+        "addr:city": "Vile Parle (West)",
+        "addr:district": "Mumbai",
+        "addr:housenumber": "D/3, Ground Flr, Mewawala Apartmets",
+        "addr:postcode": "400056",
+        "addr:street": "Sarojani Path",
+        "air_conditioning": "yes",
+        "amenity": "clinic",
+        "branch": "Head Clinic",
+        "brand": "Anuvansh",
+        "contact:facebook": "https://www.facebook.com/AnuvanshClinic/",
+        "description": "Anuvansh pioneers diverse approaches to fertility treatment, leveraging integrative medicine's power. Discover our holistic solutions for fertility challenges and embark on a unique path to parenthood with Anuvansh Clinic.",
+        "healthcare": "clinic",
+        "healthcare:speciality": "fertility;gynaecology;paediatrics",
+        "image": "https://www.anuvansh.com/assets/images/anuvansh-symbol.webp",
+        "name": "Anuvansh Clinic",
+        "name:gu": "અનુવંશ",
+        "name:hi": "अनुवंश",
+        "opening_hours": "Mo-Sa 09:00-20:30",
+        "operator": "Anuvansh Clinic",
+        "operator:type": "private",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:gpay": "yes",
+        "payment:paytm": "yes",
+        "payment:phonepe": "yes",
+        "payment:upi": "yes",
+        "payment:upi_qr": "yes",
+        "start_date": "2016-08-19",
+        "website": "https://www.anuvansh.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11698432789,
+      "lat": 19.1203044,
+      "lon": 72.8454164,
+      "tags": {
+        "amenity": "school",
+        "grades": "11-12",
+        "name": "IItian's PACE - Andheri",
+        "website": "https://iitianspace.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12075203456,
+      "lat": 19.0948452,
+      "lon": 72.8722677,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "healthcare": "pharmacy",
+        "level": "1",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12317845259,
+      "lat": 19.1057662,
+      "lon": 72.8587052,
+      "tags": {
+        "addr:full": "B-11, Nav Sheetal Coop Hsg Ltd, Justice MC Chagla Marg, Bamanwada, Ville Parle (E), Mumbai - 400 099",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Ashirwad Medical",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12317845292,
+      "lat": 19.1111899,
+      "lon": 72.8586538,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "United Medical and General Stores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12325431830,
+      "lat": 19.1073802,
+      "lon": 72.8521879,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:postcode": "400057",
+        "addr:street": "Subhash Road",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Dr Siddhant Naik",
+        "operator": "Novosalus Technology",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12350609084,
+      "lat": 19.1183809,
+      "lon": 72.8458359,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:postcode": "400058",
+        "addr:street": "B wing, Laram centre, Shop 125, Swami Vivekananda Rd, Railway Colony, Andheri West",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "operator": "Dr Jignesh Gala",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12389405268,
+      "lat": 19.0988823,
+      "lon": 72.8411008,
+      "tags": {
+        "addr:city": "Vile Parle West",
+        "addr:district": "Mumbai",
+        "addr:housenumber": "D/3, Ground Floor",
+        "addr:postcode": "400056",
+        "addr:street": "Sarojani Path",
+        "air_conditioning": "yes",
+        "alt_name": "24 by Me",
+        "alt_name:gu": "૨૪ બાય મી",
+        "alt_name:hi": "२४ बाय मी",
+        "alt_name:mr": "२४ बाय मी",
+        "amenity": "clinic",
+        "branch": "Vile Parle West",
+        "brand": "24byMe",
+        "check_date": "2024-12-02",
+        "contact:facebook": "https://www.facebook.com/24byMe/",
+        "description": "We are a Diabetes Treatment and Lifestyle Clinic located in juhu Vile Parle West, Mumbai. At 24byMe Center, we specialize in treating diabetes, weight loss, PCOD, and PCOS with personalized care plans tailored to each individual’s needs.",
+        "email": "hi@24byme.com",
+        "healthcare": "clinic",
+        "healthcare:speciality": "diabetology;integrative_medicine",
+        "image": "https://lh3.googleusercontent.com/p/AF1QipNI4cNQkCLaye6tuAaDowLZlPayAx6ZZX2gmZ3U=s1360-w1360-h1020",
+        "level": "0",
+        "loc_name": "२४ बाइ मी",
+        "name": "24byMe Diabetes Treatment Clinic",
+        "nat_name": "24byMe",
+        "official_name": "24byMe Self Health",
+        "opening_hours": "Mo-Sa 09:00-20:00",
+        "operator": "Anuvansh Clinic",
+        "operator:type": "private",
+        "payment:cash": "yes",
+        "payment:google_pay": "yes",
+        "payment:paytm": "yes",
+        "payment:upi": "yes",
+        "payment:upi_qr": "yes",
+        "short_name": "24byMe",
+        "start_date": "2018-10-14",
+        "website": "https://www.24byme.com",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12688155437,
+      "lat": 19.1059731,
+      "lon": 72.8414741,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:country": "IN",
+        "addr:district": "Mumbai",
+        "addr:housenumber": "201, Sapphire Plaza",
+        "addr:postcode": "400053",
+        "addr:street": "Dadabhai Road",
+        "amenity": "hospital",
+        "description": "Centre for Dermatology & Lasers",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "dermatology;dermatovenereology",
+        "level": "2",
+        "mobile": "+91-9136095925",
+        "name": "Auro Skin Clinic",
+        "opening_hours": "Mo-Sa 10:00-18:00",
+        "operator": "Dr Avina Jain",
+        "operator:type": "business",
+        "payment:american_express": "yes",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "website": "https://www.auroskin.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13078411301,
+      "lat": 19.1181167,
+      "lon": 72.8505757,
+      "tags": {
+        "addr:postcode": "400069",
+        "addr:street": "Teli Gali",
+        "amenity": "doctors",
+        "email": "drakashoncologist@gmail.com",
+        "name": "Dr. Akash Dhuru - Cancer Specialist Surgeon",
+        "opening_hours": "Tu, Fr 16:00-18:00",
+        "phone": "9930000553",
+        "website": "http://www.drakash.in"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13088720350,
+      "lat": 19.1100931,
+      "lon": 72.8642165,
+      "tags": {
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "goel hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13579926767,
+      "lat": 19.1267622,
+      "lon": 72.8392217,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13589398574,
+      "lat": 19.1102851,
+      "lon": 72.8516311,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Krishnam"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13589430239,
+      "lat": 19.1173997,
+      "lon": 72.8480872,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "Vora Medico",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13805880401,
+      "lat": 19.1272912,
+      "lon": 72.8440998,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:housenumber": "B-3,C-4 1st floor, Mayfair Meridien HSG Society",
+        "addr:postcode": "400058",
+        "addr:street": "Ceasar Road",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "proctology;piles;hernia;fistula;fissure;varicose_veins;pilondial_sinus",
+        "name": "Healing Hands Clinic - Andheri West, Mumbai",
+        "website": "https://www.healinghandsclinic.co.in/mumbai-location/piles-fistula-hospital-in-andheri-west/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13996773101,
+      "lat": 19.10341,
+      "lon": 72.8768021,
+      "tags": {
+        "amenity": "hospital",
+        "check_date": "2026-07-08",
+        "healthcare": "hospital",
+        "name": "Airport Health Organization"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14208365745,
+      "lat": 19.1038328,
+      "lon": 72.8869003,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:postcode": "400059",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Paramount General Hospital and ICU",
+        "name:en": "Paramount General Hospital and ICU",
+        "website": "https://paramountgeneralhospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14213588529,
+      "lat": 19.1275423,
+      "lon": 72.8555319,
+      "tags": {
+        "emergency": "assembly_point"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14246457601,
+      "lat": 19.1177332,
+      "lon": 72.8779729,
+      "tags": {
+        "addr:postcode": "400059",
+        "addr:street": "Marol Maroshi Rd, Mahavir Nagar, Pandit Dindayala Upadhaya Nagar, Andheri East",
+        "amenity": "hospital",
+        "email": "info@sevenhillshospital.com",
+        "name": "SevenHills Reliance Foundation Hospital",
+        "opening_hours": "24/7",
+        "phone": "02267676767",
+        "website": "https://www.sevenhillshospital.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14280757601,
+      "lat": 19.11742,
+      "lon": 72.8843789,
+      "tags": {
+        "amenity": "pharmacy",
+        "check_date": "2026-10-13",
+        "healthcare": "pharmacy",
+        "name": "Noble Chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14357979786,
+      "lat": 19.1108392,
+      "lon": 72.8626072,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "level": "0",
+        "name": "True Care Medical"
+      }
+    },
+    {
+      "type": "way",
+      "id": 27054865,
+      "center": {
+        "lat": 19.1067884,
+        "lon": 72.8414466
+      },
+      "tags": {
+        "addr:street": "D N Path",
+        "amenity": "school",
+        "name": "Chatrabhuj Narsee Monjee School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 27054961,
+      "center": {
+        "lat": 19.1165532,
+        "lon": 72.8452417
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "M A Government School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 143810899,
+      "center": {
+        "lat": 19.1035032,
+        "lon": 72.8479587
+      },
+      "tags": {
+        "addr:housename": "Parle Tilak English School",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "school",
+        "name": "Parle Tilak English School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 143950812,
+      "center": {
+        "lat": 19.1032381,
+        "lon": 72.8469796
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Karbhari"
+      }
+    },
+    {
+      "type": "way",
+      "id": 144076353,
+      "center": {
+        "lat": 19.103433,
+        "lon": 72.8484293
+      },
+      "tags": {
+        "addr:housename": "Pannalal Lohe Day Care",
+        "addr:postcode": "400057",
+        "addr:street": "Hanuman Road",
+        "amenity": "school",
+        "name": "Pannalal Lohe Day Care"
+      }
+    },
+    {
+      "type": "way",
+      "id": 144080039,
+      "center": {
+        "lat": 19.1037446,
+        "lon": 72.8477318
+      },
+      "tags": {
+        "addr:housename": "Parle Tilak Marathi School",
+        "addr:postcode": "400057",
+        "addr:street": "Tilak Vidyalaya Road",
+        "amenity": "school",
+        "name": "Parle Tilak Marathi School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 144524310,
+      "center": {
+        "lat": 19.1037039,
+        "lon": 72.8488933
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 144524632,
+      "center": {
+        "lat": 19.1039956,
+        "lon": 72.8490624
+      },
+      "tags": {
+        "addr:housename": "G.B.E.S. School",
+        "addr:postcode": "400057",
+        "addr:street": "Tilak Vidyalaya Road",
+        "amenity": "school",
+        "name": "G.B.E.S. School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 144526572,
+      "center": {
+        "lat": 19.1035065,
+        "lon": 72.847005
+      },
+      "tags": {
+        "addr:housename": "Parle Tilak Vidyalaya (ICSC Board)",
+        "addr:postcode": "400057",
+        "addr:street": "Thanawala Lane",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Parle Tilak Vidyalaya (ICSC Board)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 152357350,
+      "center": {
+        "lat": 19.1283301,
+        "lon": 72.8662054
+      },
+      "tags": {
+        "amenity": "hospital",
+        "name": "Holy Spirit Hospital",
+        "wikidata": "Q5886261",
+        "wikipedia": "en:Holy Spirit Hospital (Mumbai)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 152357351,
+      "center": {
+        "lat": 19.1273892,
+        "lon": 72.8650157
+      },
+      "tags": {
+        "addr:housename": "ST. DOMINIC SAVIO HIGH SCHOOL",
+        "addr:postcode": "400093",
+        "amenity": "school",
+        "name": "St. Dominic Savio High School",
+        "source": "http://stdominicsavio.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 345152623,
+      "center": {
+        "lat": 19.0951854,
+        "lon": 72.8867432
+      },
+      "tags": {
+        "addr:city": "mumbai",
+        "addr:postcode": "400072",
+        "addr:street": "Yogiraj street",
+        "amenity": "school",
+        "name": "Y.s.k Vidyalaya",
+        "operator": "Yadav Sangh Mumbai"
+      }
+    },
+    {
+      "type": "way",
+      "id": 345154806,
+      "center": {
+        "lat": 19.0932272,
+        "lon": 72.8860458
+      },
+      "tags": {
+        "addr:city": "Mumabi",
+        "addr:postcode": "400072",
+        "addr:street": "90 Feet Road",
+        "amenity": "school",
+        "landuse": "education",
+        "name": "St. Judes High school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353150005,
+      "center": {
+        "lat": 19.0949472,
+        "lon": 72.8838558
+      },
+      "tags": {
+        "amenity": "community_centre",
+        "building": "commercial",
+        "community_centre": "community_hall",
+        "name": "Ayesha Banquet hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353191630,
+      "center": {
+        "lat": 19.1183563,
+        "lon": 72.8458471
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:district": "Mumbai",
+        "addr:postcode": "400058",
+        "addr:street": "B wing, Laram centre, Shop 125, Swami Vivekananda Rd, Railway Colony, Andheri West",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Dr Jignesh Manshibhai Gala Eye Clinic",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "operator": "Dr Jignesh Gala",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353355481,
+      "center": {
+        "lat": 19.1041777,
+        "lon": 72.8476866
+      },
+      "tags": {
+        "addr:city": "mumbai",
+        "addr:district": "Mumbai Suburban",
+        "addr:postcode": "400057",
+        "addr:street": "Ramabai Chemburkar Marg",
+        "amenity": "school",
+        "building": "yes",
+        "grades": "1-12",
+        "name": "PTV Marathi medium",
+        "opening_hours": "Mo-Fr 08:00-17:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353424489,
+      "center": {
+        "lat": 19.1094305,
+        "lon": 72.8549644
+      },
+      "tags": {
+        "addr:city": "Andheri",
+        "addr:street": "Parsi Wada Road",
+        "amenity": "townhall",
+        "building": "yes",
+        "name": "Muktidham Hall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353761471,
+      "center": {
+        "lat": 19.102115,
+        "lon": 72.8524545
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400057",
+        "addr:street": "subhash road",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Mahila Sang"
+      }
+    },
+    {
+      "type": "way",
+      "id": 356531751,
+      "center": {
+        "lat": 19.1213413,
+        "lon": 72.8794797
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400059",
+        "addr:street": "Maroshi Village Road, vijay nagar LT",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Gokul maternity and Surgical home"
+      }
+    },
+    {
+      "type": "way",
+      "id": 356531771,
+      "center": {
+        "lat": 19.1206672,
+        "lon": 72.8794127
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:housenumber": "LT 3/2+3+4 Sushrut Maternity Hospital, Ground Floor, Vijay Nagar",
+        "addr:postcode": "400059",
+        "addr:street": "Marol Maroshi Village Road",
+        "amenity": "hospital",
+        "description": "The Vein Center is a chain vascular clinic located in Mumbai, India that specializes in the diagnosis and treatment of varicose vein related disorders. As a vascular interventional radiology center, it offers a range of services for the non-surgical treat",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "vascular_surgery",
+        "name": "The Vein Center Andheri",
+        "operator": "Dr Joshi Vein Center LLP",
+        "operator:type": "private",
+        "phone": "+918080866266",
+        "source": "local knowledge",
+        "start_date": "2013-01-03",
+        "website": "https://tvcm.in"
+      }
+    },
+    {
+      "type": "way",
+      "id": 576152959,
+      "center": {
+        "lat": 19.0992646,
+        "lon": 72.8662777
+      },
+      "tags": {
+        "addr:city": "andheri east",
+        "addr:postcode": "400099",
+        "addr:street": "I A Project Road",
+        "amenity": "school",
+        "building:levels": "4",
+        "grades": "jr.kg to 10",
+        "name": "Our Lady Of Health High School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628774504,
+      "center": {
+        "lat": 19.1124603,
+        "lon": 72.8754126
+      },
+      "tags": {
+        "amenity": "school",
+        "check_date": "2025-10-24",
+        "name": "St. John The Evangelist High School",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628785868,
+      "center": {
+        "lat": 19.1172237,
+        "lon": 72.8619799
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Holy Family High School",
+        "wikidata": "Q5885487",
+        "wikipedia": "en:Holy Family High School (Mumbai)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628785880,
+      "center": {
+        "lat": 19.118946,
+        "lon": 72.8673427
+      },
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "MIDC Centre Road, Near Police Station, MIDC, Andheri(E)",
+        "addr:postcode": "400093",
+        "addr:state": "Maharashtra",
+        "healthcare": "hospital",
+        "landuse": "hospital",
+        "name": "ESIC Model Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628790463,
+      "center": {
+        "lat": 19.1258725,
+        "lon": 72.8652003
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Canossa High School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628861213,
+      "center": {
+        "lat": 19.1237899,
+        "lon": 72.8885257
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628861218,
+      "center": {
+        "lat": 19.1249113,
+        "lon": 72.8833544
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400059",
+        "addr:street": "Marol Maroshi Village Road",
+        "amenity": "police",
+        "name": "Marol Police Camp",
+        "police": "barracks"
+      }
+    },
+    {
+      "type": "way",
+      "id": 632102206,
+      "center": {
+        "lat": 19.1282829,
+        "lon": 72.8866039
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Indian Educational Society School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 959553986,
+      "center": {
+        "lat": 19.1061584,
+        "lon": 72.8960299
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Nahar International School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 959572919,
+      "center": {
+        "lat": 19.1211674,
+        "lon": 72.8914389
+      },
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Tunga, Powai, Andheri East, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Nirali A M Naik Charitable Health-Care Facility",
+        "name:etymology:wikidata": "Q2121969",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1014517842,
+      "center": {
+        "lat": 19.1053899,
+        "lon": 72.862273
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400099",
+        "addr:street": "V M Shah Marg",
+        "amenity": "school",
+        "building": "school",
+        "building:levels": "4",
+        "name": "Bombay Cambridge International School",
+        "opening_hours": "Mo-Sa 08:00-07:00",
+        "website": "https://bcseast.org/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1123412915,
+      "center": {
+        "lat": 19.1214306,
+        "lon": 72.8510848
+      },
+      "tags": {
+        "addr:street": "R K Paramhans Road",
+        "amenity": "school",
+        "name": "Shri Chinai College of Commerce & Economics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1126013369,
+      "center": {
+        "lat": 19.1077603,
+        "lon": 72.8357562
+      },
+      "tags": {
+        "healthcare": "hospital",
+        "landuse": "hospital",
+        "name": "Dr. Cooper Hospital",
+        "wikidata": "Q5167777",
+        "wikipedia": "en:Hinduhridaysamrat Balasaheb Thackeray Medical College and Dr. R. N. Cooper Municipal General Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1170368734,
+      "center": {
+        "lat": 19.1216004,
+        "lon": 72.8352815
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Bai Kabibai & Hansraj Moraraji Trust Andheri Campus",
+        "website": "https://bkhm.edu.in/campus/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1170368746,
+      "center": {
+        "lat": 19.1180461,
+        "lon": 72.8408857
+      },
+      "tags": {
+        "addr:postcode": "400058",
+        "addr:street": "Juhu Lane",
+        "amenity": "school",
+        "name": "Shree Ram Welfare High School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1187638402,
+      "center": {
+        "lat": 19.1261176,
+        "lon": 72.8949091
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Passpoli Municipal School",
+        "operator": "Brihanmumbai Municipal Corporation"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1290823368,
+      "center": {
+        "lat": 19.0999736,
+        "lon": 72.8921581
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Mohili Village Municipality School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1290823369,
+      "center": {
+        "lat": 19.1055415,
+        "lon": 72.8931056
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:street": "Kherani Road",
+        "amenity": "school",
+        "ele": "1",
+        "name": "St Anthony's High School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1376379688,
+      "center": {
+        "lat": 19.0939834,
+        "lon": 72.8646586
+      },
+      "tags": {
+        "amenity": "shelter",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1376379689,
+      "center": {
+        "lat": 19.0947141,
+        "lon": 72.8639718
+      },
+      "tags": {
+        "amenity": "shelter",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1411467112,
+      "center": {
+        "lat": 19.0904101,
+        "lon": 72.8919053
+      },
+      "tags": {
+        "amenity": "police",
+        "name": "Homeguard Central Training Institute",
+        "police": "academy"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1479265653,
+      "center": {
+        "lat": 19.1121617,
+        "lon": 72.8408627
+      },
+      "tags": {
+        "amenity": "fire_station",
+        "name": "Andheri Fire Station",
+        "name:en": "Andheri Fire Station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1482662222,
+      "center": {
+        "lat": 19.1274107,
+        "lon": 72.8463626
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Saint Blaise Highschool",
+        "operator:type": "religious"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 21105810,
+      "center": {
+        "lat": 19.1095612,
+        "lon": 72.877878
+      },
+      "tags": {
+        "amenity": "fire_station",
+        "check_date": "2025-10-24",
+        "name": "Marol fire brigade",
+        "type": "multipolygon"
+      }
+    }
+  ]
+}
