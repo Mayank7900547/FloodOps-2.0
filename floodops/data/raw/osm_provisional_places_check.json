@@ -1,0 +1,2521 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T10:02:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 245672458,
+      "lat": 19.1182153,
+      "lon": 72.8506224,
+      "tags": {
+        "name": "Imperial Palace",
+        "source": "AND",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1199606539,
+      "lat": 19.1086117,
+      "lon": 72.8779699,
+      "tags": {
+        "highway": "traffic_signals",
+        "name": "Marol Naka"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1640625266,
+      "lat": 19.1205119,
+      "lon": 72.8646365,
+      "tags": {
+        "alt_name": "MIDC Industrial Estate",
+        "name": "MIDC",
+        "place": "suburb",
+        "postal_code": "400093",
+        "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1836510486,
+      "lat": 19.1178214,
+      "lon": 72.8533808,
+      "tags": {
+        "designation": "Chartered Accountant",
+        "name": "Jain Tripathi & Co.",
+        "shop": "convenience"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3175794775,
+      "lat": 19.1079463,
+      "lon": 72.8801094,
+      "tags": {
+        "name": "Marol Naka (Line 1)",
+        "name:hi": "मरोल नाका (लाइन १)",
+        "name:mr": "मरोळ नाका (लाइन १)",
+        "name:ru": "Марол Нака",
+        "network": "Mumbai Metro",
+        "operator": "MMRDA",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3175794776,
+      "lat": 19.1083663,
+      "lon": 72.8788727,
+      "tags": {
+        "name": "Marol Naka (Line 1)",
+        "name:hi": "मरोल नाका (लाइन १)",
+        "name:mr": "मरोळ नाका (लाइन १)",
+        "name:ru": "Марол Нака",
+        "network": "Mumbai Metro",
+        "operator": "MMRDA",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3708878218,
+      "lat": 19.1087864,
+      "lon": 72.8780439,
+      "tags": {
+        "highway": "traffic_signals",
+        "name": "Marol Naka"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4489891610,
+      "lat": 19.1217752,
+      "lon": 72.8637528,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400093",
+        "addr:street": ", Naveketan Industrial Estate, Mahakali Caves Road",
+        "name": "Vista Rooms",
+        "phone": "22-38591364",
+        "website": "https://vistarooms.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5787704197,
+      "lat": 19.1085041,
+      "lon": 72.878578,
+      "tags": {
+        "name": "Marol Naka",
+        "name:en": "Marol Naka",
+        "name:mr": "मरोळ नाका",
+        "network": "Mumbai Metro",
+        "official_name": "Fevicol Marol Naka",
+        "operator": "Mumbai Metro Rail Corporation Ltd",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2024-10-05",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5937381560,
+      "lat": 19.1144347,
+      "lon": 72.8776145,
+      "tags": {
+        "name": "Marol Village",
+        "place": "neighbourhood",
+        "postal_code": "400059",
+        "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+        "wikidata": "Q4933335",
+        "wikimedia_commons": "Category:Marol",
+        "wikipedia": "en:Marol"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7051589819,
+      "lat": 19.1184034,
+      "lon": 72.8525197,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "B, Vaishali Apartments, Sir M.V. Road, 1st Floor, Andheri (E)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Patel Nursing Home andheri (E)",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7068218599,
+      "lat": 19.1205043,
+      "lon": 72.8531957,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "# 1, Symphony Appts., Azad Road, Gundavli, Andheri (East)",
+        "addr:postcode": "400069",
+        "addr:state": "Maharashtra",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Mangala Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067170,
+      "lat": 19.1108771,
+      "lon": 72.8781592,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Marol Village Road, Near Miljul Housing Society, Marol",
+        "addr:postcode": "400059",
+        "addr:state": "Maharashtra",
+        "amenity": "hospital",
+        "name": "Marol Maternity Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7225067233,
+      "lat": 19.1090916,
+      "lon": 72.8607705,
+      "tags": {
+        "addr:district": "Mumbai",
+        "addr:full": "Tarun Bharat Health Post, Near Mun. School Garden, Andheri (E)",
+        "addr:postcode": "400098",
+        "addr:state": "Maharashtra",
+        "description": "Urban Health Posts",
+        "healthcare": "centre",
+        "name": "Tarun Bharat Health Post",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7663961486,
+      "lat": 19.097922,
+      "lon": 72.892138,
+      "tags": {
+        "addr:district": "Mumbai Suburban",
+        "addr:full": "Sir Mathuradas Vasanji Road, Lokmanya Tilak Nagar, Saki Naka, Mumbai",
+        "addr:postcode": "400072",
+        "addr:state": "Maharastra",
+        "amenity": "hospital",
+        "name": "Mohili Village Municipal Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9022652311,
+      "lat": 19.1221751,
+      "lon": 72.85038,
+      "tags": {
+        "building": "yes",
+        "name": "Nagardas Park"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9022668344,
+      "lat": 19.122058,
+      "lon": 72.8504952,
+      "tags": {
+        "amenity": "post_office",
+        "name": "Nagardas Road Post Office"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9024172671,
+      "lat": 19.1211124,
+      "lon": 72.8496842,
+      "tags": {
+        "name": "Books Emporium",
+        "shop": "books"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9024176819,
+      "lat": 19.1211517,
+      "lon": 72.8497485,
+      "tags": {
+        "amenity": "fast_food",
+        "name": "Swagat Mangalore Stores"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11389401162,
+      "lat": 19.1216305,
+      "lon": 72.8509955,
+      "tags": {
+        "leisure": "park",
+        "name": "chanai park"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11698040029,
+      "lat": 19.1128797,
+      "lon": 72.8961012,
+      "tags": {
+        "leisure": "garden",
+        "name": "Chandivali Mhada MCGM Garden"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12074903233,
+      "lat": 19.1082762,
+      "lon": 72.8786939,
+      "tags": {
+        "name": "Marol Naka (Line 3)",
+        "name:en": "Marol Naka (Line 3)",
+        "name:hi": "मरोल नाका (लाइन ३)",
+        "name:mr": "मरोळ नाका (लाइन ३)",
+        "network": "Mumbai Metro",
+        "operator": "Mumbai Metro Rail Corporation Ltd",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12074903234,
+      "lat": 19.1092629,
+      "lon": 72.8784321,
+      "tags": {
+        "name": "Marol Naka (Line 3)",
+        "name:mr": "मरोळ नाका",
+        "network": "Mumbai Metro",
+        "operator": "Mumbai Metro Rail Corporation Ltd",
+        "public_transport": "stop_position",
+        "railway": "stop",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13381178003,
+      "lat": 19.1080345,
+      "lon": 72.8803091,
+      "tags": {
+        "bench": "no",
+        "bus": "yes",
+        "covered": "no",
+        "name": "Marol Naka",
+        "public_transport": "platform",
+        "ref": "10202",
+        "route_ref": "185;335;359;382;392;396;409;422;424;478;A-185;",
+        "shelter": "no",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13381178009,
+      "lat": 19.1080911,
+      "lon": 72.8801896,
+      "tags": {
+        "access": "yes",
+        "entrance": "yes",
+        "name": "Marol Naka",
+        "name:hi": "मरोल नाका",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13381178010,
+      "lat": 19.1080236,
+      "lon": 72.8803649,
+      "tags": {
+        "alt_name": "Mata Ramabai Ambedkar Chowk",
+        "bench": "no",
+        "bus": "yes",
+        "covered": "no",
+        "name": "Marol Naka",
+        "public_transport": "platform",
+        "ref": "10203",
+        "route_ref": "A-22;308;326;329;332;A-332;341;365;433;",
+        "shelter": "no",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13381178014,
+      "lat": 19.1080428,
+      "lon": 72.8802767,
+      "tags": {
+        "alt_name": "Mata Ramabai Ambedkar Chowk",
+        "bench": "no",
+        "bus": "yes",
+        "covered": "no",
+        "name": "Marol Naka",
+        "public_transport": "platform",
+        "ref": "10201",
+        "route_ref": "A-226;321;331;334;A-340;410;470;488",
+        "shelter": "no",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436398801,
+      "lat": 19.1226754,
+      "lon": 72.864071,
+      "tags": {
+        "amenity": "restaurant",
+        "delivery": "yes",
+        "diet:sugar_free": "limited",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "The Bombay Grill",
+        "name:en": "The Bombay Grill",
+        "outdoor_seating": "no",
+        "panoramax": "8d74020b-d949-4c8f-9f22-f5b74c6cafc7",
+        "panoramax:0": "5162dca1-d66c-451a-b64f-f3bdaef49738",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:qr_code": "yes",
+        "toilets": "yes",
+        "toilets:access": "customers",
+        "toilets:fee": "no",
+        "toilets:gender_segregated": "no",
+        "toilets:position": "seated;urinal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436399101,
+      "lat": 19.1223022,
+      "lon": 72.8643083,
+      "tags": {
+        "air_conditioning": "yes",
+        "amenity": "fast_food",
+        "brand": "Burger King",
+        "cuisine": "burger",
+        "level": "0",
+        "name": "Burger King",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14051871701,
+      "lat": 19.1199349,
+      "lon": 72.8642899,
+      "tags": {
+        "addr:street": "Mahakali Caves Road",
+        "name": "Pinnacle Business Park",
+        "office": "company"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14125247275,
+      "lat": 19.1072103,
+      "lon": 72.8850229,
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400072",
+        "addr:street": "Mathuradas Vasanji Road (Andheri Kurla Road)",
+        "man_made": "pumping_station",
+        "name": "BMC Sakinaka Sewage Water Pumping Station",
+        "name:mr": "बृहन्मुंबई महानगरपालिका साकीनाका उदंचन केंद्र",
+        "operator": "MCGM"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14162957100,
+      "lat": 19.1199773,
+      "lon": 72.8958729,
+      "tags": {
+        "addr:city": "Powai, Mumbai",
+        "addr:district": "POWAI",
+        "addr:housenumber": "RAHEJA VIHAR",
+        "addr:postcode": "400072",
+        "addr:street": "CHANDIVALI FARM ROADF",
+        "leisure": "park",
+        "name": "MCGM PARK RAHEJA VIHAR"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14357936576,
+      "lat": 19.1102948,
+      "lon": 72.8731089,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "name": "Marol Pipeline",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14357936600,
+      "lat": 19.1087025,
+      "lon": 72.8774224,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "name": "Marol Lion's Club",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14357979738,
+      "lat": 19.1106305,
+      "lon": 72.872005,
+      "tags": {
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "name": "Marol Pipeline",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "sign": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 22857746,
+      "center": {
+        "lat": 19.1172941,
+        "lon": 72.8506537
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Teli Gali",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 27056471,
+      "center": {
+        "lat": 19.1247667,
+        "lon": 72.86241
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Sher-e-Punjab Gurudwara",
+        "religion": "sikh"
+      }
+    },
+    {
+      "type": "way",
+      "id": 49180854,
+      "center": {
+        "lat": 19.1082818,
+        "lon": 72.8647548
+      },
+      "tags": {
+        "bridge": "viaduct",
+        "colour": "blue",
+        "covered": "yes",
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1435",
+        "layer": "2",
+        "level": "2",
+        "name": "Mumbai Metro Line 1",
+        "name:mr": "मुंबई मेट्रो मार्ग १",
+        "network": "Mumbai Metro",
+        "operator": "MMRDA",
+        "railway": "subway",
+        "start_date": "2014-06-08",
+        "tracks": "1",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 83337269,
+      "center": {
+        "lat": 19.1207436,
+        "lon": 72.8517399
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "S Radahakrishnan Road (Nagardas Road);Azad Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 83337276,
+      "center": {
+        "lat": 19.122095,
+        "lon": 72.8501717
+      },
+      "tags": {
+        "highway": "secondary",
+        "name": "R K Paramhans / Old Nagardas Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102523206,
+      "center": {
+        "lat": 19.1099536,
+        "lon": 72.8837285
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Marol Cooperative Industrial Estate Rd"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102531477,
+      "center": {
+        "lat": 19.1222833,
+        "lon": 72.867415
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Road 11"
+      }
+    },
+    {
+      "type": "way",
+      "id": 102532301,
+      "center": {
+        "lat": 19.1199284,
+        "lon": 72.8609676
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Off Mahakali Caves Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 214785804,
+      "center": {
+        "lat": 19.123086,
+        "lon": 72.8525001
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "S Radahakrishnan Road (Nagardas Road)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 214785865,
+      "center": {
+        "lat": 19.120885,
+        "lon": 72.8544179
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Gamdevi Bhendi Galli"
+      }
+    },
+    {
+      "type": "way",
+      "id": 214785880,
+      "center": {
+        "lat": 19.1248021,
+        "lon": 72.8615943
+      },
+      "tags": {
+        "access": "private",
+        "highway": "residential",
+        "lanes": "2",
+        "maxheight": "default",
+        "name": "Garden Lane",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 215040185,
+      "center": {
+        "lat": 19.1128109,
+        "lon": 72.8743621
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Marol Pipeline Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 215040228,
+      "center": {
+        "lat": 19.1084256,
+        "lon": 72.8623102
+      },
+      "tags": {
+        "highway": "residential",
+        "lanes": "2",
+        "maxspeed": "20",
+        "name": "tarun bharat raod",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 215075816,
+      "center": {
+        "lat": 19.1095177,
+        "lon": 72.8855572
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Marol CHS Rd"
+      }
+    },
+    {
+      "type": "way",
+      "id": 215075817,
+      "center": {
+        "lat": 19.1113914,
+        "lon": 72.8783405
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Marol Village Rd"
+      }
+    },
+    {
+      "type": "way",
+      "id": 307958449,
+      "center": {
+        "lat": 19.1209824,
+        "lon": 72.8509188
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Azad Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 311841876,
+      "center": {
+        "lat": 19.1081525,
+        "lon": 72.8794868
+      },
+      "tags": {
+        "building": "transportation",
+        "elevation": "1",
+        "layer": "1",
+        "name": "Marol Naka",
+        "name:hi": "मरोल नाका",
+        "name:mr": "मरोळ नाका",
+        "network": "Mumbai Metro",
+        "official_name": "Fevicol Marol Naka",
+        "operator": "Mumbai Metro One",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q18127858",
+        "wikipedia": "en:Marol Naka metro station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 348492162,
+      "center": {
+        "lat": 19.113144,
+        "lon": 72.8758964
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "check_date": "2025-10-24",
+        "denomination": "roman_catholic",
+        "name": "St. John The Evangelist Church, Marol",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353158484,
+      "center": {
+        "lat": 19.1220049,
+        "lon": 72.8528718
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Laxmi Estate Co-op Hsg Society Building 1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353376250,
+      "center": {
+        "lat": 19.1204891,
+        "lon": 72.8496592
+      },
+      "tags": {
+        "addr:city": "Andheri East",
+        "addr:district": "Mumbai",
+        "addr:postcode": "400069",
+        "addr:street": "Mathuradas Vasanji Rd",
+        "building": "apartments",
+        "name": "Sajay Business Hub"
+      }
+    },
+    {
+      "type": "way",
+      "id": 353377482,
+      "center": {
+        "lat": 19.1238565,
+        "lon": 72.8610561
+      },
+      "tags": {
+        "building": "residential",
+        "name": "Bindra Classic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 356175782,
+      "center": {
+        "lat": 19.1239625,
+        "lon": 72.8658201
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Gyan Ashram"
+      }
+    },
+    {
+      "type": "way",
+      "id": 356531625,
+      "center": {
+        "lat": 19.112586,
+        "lon": 72.8753171
+      },
+      "tags": {
+        "building": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 384528523,
+      "center": {
+        "lat": 19.1179695,
+        "lon": 72.8530045
+      },
+      "tags": {
+        "alt_name": "Andheri - Kurla Road",
+        "highway": "secondary",
+        "name": "Mathuradas Vasanji Road",
+        "name:etymology:wikidata": "Q106770036",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 424037878,
+      "center": {
+        "lat": 19.1181666,
+        "lon": 72.852964
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Little Flower School Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 566154570,
+      "center": {
+        "lat": 19.1082585,
+        "lon": 72.8646811
+      },
+      "tags": {
+        "bridge": "viaduct",
+        "colour": "blue",
+        "covered": "yes",
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1435",
+        "layer": "2",
+        "level": "2",
+        "name": "Mumbai Metro Line 1",
+        "name:mr": "मुंबई मेट्रो मार्ग १",
+        "network": "Mumbai Metro",
+        "operator": "MMRDA",
+        "railway": "subway",
+        "start_date": "2014-06-08",
+        "tracks": "1",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628774504,
+      "center": {
+        "lat": 19.1124603,
+        "lon": 72.8754126
+      },
+      "tags": {
+        "amenity": "school",
+        "check_date": "2025-10-24",
+        "name": "St. John The Evangelist High School",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628785873,
+      "center": {
+        "lat": 19.1195139,
+        "lon": 72.8612263
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "MIDC Industrial Estate"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628787493,
+      "center": {
+        "lat": 19.1211442,
+        "lon": 72.8671299
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Indian Institute of Packaging - IIP Mumbai"
+      }
+    },
+    {
+      "type": "way",
+      "id": 628787494,
+      "center": {
+        "lat": 19.1223537,
+        "lon": 72.8627479
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "MIDC Industrial Estate"
+      }
+    },
+    {
+      "type": "way",
+      "id": 666061004,
+      "center": {
+        "lat": 19.1082629,
+        "lon": 72.8791837
+      },
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "name": "Marol Naka Metro Stn",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 666061007,
+      "center": {
+        "lat": 19.1079344,
+        "lon": 72.8800777
+      },
+      "tags": {
+        "bridge": "yes",
+        "highway": "path",
+        "layer": "1",
+        "name": "Marol Naka Metro Stn",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 666090416,
+      "center": {
+        "lat": 19.120044,
+        "lon": 72.8477309
+      },
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "name": "Railway-Subway Connection",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 666092079,
+      "center": {
+        "lat": 19.1213498,
+        "lon": 72.8477257
+      },
+      "tags": {
+        "bridge": "yes",
+        "highway": "footway",
+        "layer": "1",
+        "name": "BMC FOB Metro Andheri",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 775937835,
+      "center": {
+        "lat": 19.1211587,
+        "lon": 72.8654736
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Cross Road A"
+      }
+    },
+    {
+      "type": "way",
+      "id": 911875199,
+      "center": {
+        "lat": 19.1204376,
+        "lon": 72.8487756
+      },
+      "tags": {
+        "building": "transportation",
+        "description": "Andheri Metro Station",
+        "layer": "1",
+        "name": "Andheri M1",
+        "name:mr": "अंधेरी",
+        "public_transport": "station",
+        "wikidata": "Q17512034",
+        "wikipedia": "en:Andheri metro station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 959572917,
+      "center": {
+        "lat": 19.1222554,
+        "lon": 72.8942978
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "MCGM Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1014379014,
+      "center": {
+        "lat": 19.1004649,
+        "lon": 72.868558
+      },
+      "tags": {
+        "access": "yes",
+        "addr:city": "andheri",
+        "addr:place": "sahar",
+        "addr:postcode": "400099",
+        "leisure": "playground",
+        "name": "BMC Ground",
+        "playground:theme": "playground",
+        "surface": "ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1014519732,
+      "center": {
+        "lat": 19.1059967,
+        "lon": 72.862534
+      },
+      "tags": {
+        "addr:city": "Mumbai",
+        "addr:postcode": "400059",
+        "addr:street": "V M Shah Marg",
+        "leisure": "park",
+        "name": "MCGM Playground",
+        "opening_hours": "Mo-Sa 05:00-19:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1054980473,
+      "center": {
+        "lat": 19.1195946,
+        "lon": 72.863619
+      },
+      "tags": {
+        "highway": "secondary",
+        "name": "Mahakali Caves Road",
+        "name:etymology:wikidata": "Q6732862"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1108409758,
+      "center": {
+        "lat": 19.0916835,
+        "lon": 72.885748
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Kajupada BMC Hindi Medium School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1122281531,
+      "center": {
+        "lat": 19.1242039,
+        "lon": 72.8472669
+      },
+      "tags": {
+        "highway": "secondary",
+        "maxheight": "2.3"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1123412915,
+      "center": {
+        "lat": 19.1214306,
+        "lon": 72.8510848
+      },
+      "tags": {
+        "addr:street": "R K Paramhans Road",
+        "amenity": "school",
+        "name": "Shri Chinai College of Commerce & Economics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1146876191,
+      "center": {
+        "lat": 19.1184207,
+        "lon": 72.8519552
+      },
+      "tags": {
+        "highway": "secondary",
+        "name": "Mathuradas Vasanji Road",
+        "name:etymology:wikidata": "Q106770036",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1187638402,
+      "center": {
+        "lat": 19.1261176,
+        "lon": 72.8949091
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Passpoli Municipal School",
+        "operator": "Brihanmumbai Municipal Corporation"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1218173800,
+      "center": {
+        "lat": 19.1211496,
+        "lon": 72.8604543
+      },
+      "tags": {
+        "highway": "service",
+        "name": "Datta Jagdamba Mandir Marg"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1266806621,
+      "center": {
+        "lat": 19.1071428,
+        "lon": 72.8839028
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Marol Cooperative Industrial Estate Rd"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1290823368,
+      "center": {
+        "lat": 19.0999736,
+        "lon": 72.8921581
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Mohili Village Municipality School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1294741994,
+      "center": {
+        "lat": 19.1084788,
+        "lon": 72.8697531
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "Marol Pipeline Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410384273,
+      "center": {
+        "lat": 19.1126557,
+        "lon": 72.8728589
+      },
+      "tags": {
+        "building": "school",
+        "name": "Marol pragatik school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410906714,
+      "center": {
+        "lat": 19.1228097,
+        "lon": 72.8628786
+      },
+      "tags": {
+        "landuse": "commercial",
+        "name": "Fab Hotel Royal International"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1411140893,
+      "center": {
+        "lat": 19.120776,
+        "lon": 72.8530831
+      },
+      "tags": {
+        "landuse": "residential",
+        "name": "Veesita Residency",
+        "residential": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1411383237,
+      "center": {
+        "lat": 19.1204984,
+        "lon": 72.8547345
+      },
+      "tags": {
+        "landuse": "residential",
+        "name": "Mahakali Darshan Society",
+        "residential": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1413450270,
+      "center": {
+        "lat": 19.1214149,
+        "lon": 72.8518471
+      },
+      "tags": {
+        "landuse": "residential",
+        "name": "Laxmi Estate Building No 8",
+        "residential": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1414037748,
+      "center": {
+        "lat": 19.1190268,
+        "lon": 72.8524748
+      },
+      "tags": {
+        "landuse": "residential",
+        "name": "Vishal CHS",
+        "residential": "apartments"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1430795201,
+      "center": {
+        "lat": 19.1198074,
+        "lon": 72.854269
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Gamdevi Bhendi Galli"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1430795202,
+      "center": {
+        "lat": 19.1220077,
+        "lon": 72.8544567
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Gundivali Cross Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1430800495,
+      "center": {
+        "lat": 19.12101,
+        "lon": 72.8626589
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Paper Box Lane"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1469120530,
+      "center": {
+        "lat": 19.1190888,
+        "lon": 72.8509571
+      },
+      "tags": {
+        "highway": "tertiary",
+        "name": "S Radahakrishnan Road (Nagardas Road);Azad Road"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1469120531,
+      "center": {
+        "lat": 19.119735,
+        "lon": 72.8500844
+      },
+      "tags": {
+        "alt_name": "Andheri - Kurla Road",
+        "highway": "secondary",
+        "name": "Mathuradas Vasanji Road",
+        "name:etymology:wikidata": "Q106770036",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1469120532,
+      "center": {
+        "lat": 19.1192103,
+        "lon": 72.8510716
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "S Radahakrishnan Road (Nagardas Road);Azad Road",
+        "oneway": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 3808111,
+      "center": {
+        "lat": 19.1083947,
+        "lon": 72.8632399
+      },
+      "tags": {
+        "colour": "blue",
+        "from": "Versova",
+        "interval": "5",
+        "name": "Line 1 (Versova → Ghatkopar)",
+        "name:mr": "लाईन १ (वर्सोवा → घाटकोपर)",
+        "network": "Mumbai Metro",
+        "network:wikidata": "Q646414",
+        "opening_hours": "5:30-24:00",
+        "operator": "MMRDA",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Ghatkopar",
+        "type": "route",
+        "wikidata": "Q6553099",
+        "wikipedia": "en:Line 1 (Mumbai Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4176572,
+      "center": {
+        "lat": 19.1081525,
+        "lon": 72.8794551
+      },
+      "tags": {
+        "colour": "blue",
+        "name": "Marol Naka (Line 1)",
+        "name:hi": "मरोल नाका (लाइन १)",
+        "name:mr": "मरोळ नाका (लाइन १)",
+        "name:ru": "Марол Нака",
+        "network": "Mumbai Metro",
+        "operator": "MMRDA",
+        "public_transport": "stop_area",
+        "type": "public_transport"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5274822,
+      "center": {
+        "lat": 19.1212218,
+        "lon": 72.8496786
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Matadin Gauri Shankar Bhavan",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 7684032,
+      "center": {
+        "lat": 19.1083707,
+        "lon": 72.8631829
+      },
+      "tags": {
+        "colour": "blue",
+        "from": "Ghatkopar",
+        "interval": "5",
+        "name": "Line 1 (Ghatkopar → Versova)",
+        "name:mr": "लाईन १ (घाटकोपर → वर्सोवा)",
+        "network": "Mumbai Metro",
+        "network:wikidata": "Q646414",
+        "opening_hours": "5:30-24:00",
+        "operator": "MMRDA",
+        "public_transport:version": "2",
+        "ref": "1",
+        "route": "subway",
+        "to": "Versova",
+        "type": "route",
+        "wikidata": "Q6553099",
+        "wikipedia": "en:Line 1 (Mumbai Metro)"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 7885379,
+      "center": {
+        "lat": 19.1126193,
+        "lon": 72.8667489
+      },
+      "tags": {
+        "admin_level": "10",
+        "boundary": "administrative",
+        "name": "K/E Ward",
+        "type": "boundary"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16907775,
+      "center": {
+        "lat": 19.0363453,
+        "lon": 72.8593776
+      },
+      "tags": {
+        "from": "Marol Maroshi Bus Station",
+        "name": "Bus 22LTD: Marol Maroshi Bus Station => Vijay Vallabh Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "22LTD",
+        "route": "bus",
+        "to": "Vijay Vallabh Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16907776,
+      "center": {
+        "lat": 19.0363453,
+        "lon": 72.8591885
+      },
+      "tags": {
+        "from": "Vijay Vallabh Chowk",
+        "name": "Bus 22LTD: Vijay Vallabh Chowk => Marol Maroshi Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "22LTD",
+        "route": "bus",
+        "to": "Marol Maroshi Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17231766,
+      "center": {
+        "lat": 19.1163627,
+        "lon": 72.8934213
+      },
+      "tags": {
+        "from": "Kannamwar Nagar",
+        "name": "Bus A-185: Kannamwar Nagar => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-185",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17231767,
+      "center": {
+        "lat": 19.1165852,
+        "lon": 72.8933942
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-185: Agarkar Chowk => Kannamwar Nagar",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-185",
+        "route": "bus",
+        "to": "Kannamwar Nagar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17231810,
+      "center": {
+        "lat": 19.1244477,
+        "lon": 72.8740828
+      },
+      "tags": {
+        "from": "Vihar Lake",
+        "name": "Bus A-186: Vihar Lake => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-186",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17231811,
+      "center": {
+        "lat": 19.1244634,
+        "lon": 72.8740557
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-186: Agarkar Chowk => Vihar Lake",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-186",
+        "route": "bus",
+        "to": "Vihar Lake",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17258541,
+      "center": {
+        "lat": 19.1630277,
+        "lon": 72.864864
+      },
+      "tags": {
+        "from": "Prabodhankar Thakare Nagar Bus Station",
+        "name": "Bus 226: Prabodhankar Thakare Nagar Bus Station => Barve Nagar",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "226",
+        "route": "bus",
+        "to": "Barve Nagar",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17258542,
+      "center": {
+        "lat": 19.1629066,
+        "lon": 72.8661597
+      },
+      "tags": {
+        "from": "Barve Nagar",
+        "name": "Bus 226: Barve Nagar => Prabodhankar Thakare Nagar Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "226",
+        "route": "bus",
+        "to": "Prabodhankar Thakare Nagar Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17363608,
+      "center": {
+        "lat": 19.1611947,
+        "lon": 72.8577191
+      },
+      "tags": {
+        "from": "Poisar Depot",
+        "name": "Bus 290LTD: Poisar Depot => Marol Maroshi Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "290LTD",
+        "route": "bus",
+        "to": "Marol Maroshi Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17363609,
+      "center": {
+        "lat": 19.1607617,
+        "lon": 72.859065
+      },
+      "tags": {
+        "from": "Marol Maroshi Bus Station",
+        "name": "Bus 290LTD: Marol Maroshi Bus Station => Poisar Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "290LTD",
+        "route": "bus",
+        "to": "Poisar Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17376484,
+      "center": {
+        "lat": 19.1099813,
+        "lon": 72.8720258
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus 308: Majas Depot => Vidyavihar Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "308",
+        "route": "bus",
+        "to": "Vidyavihar Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17391295,
+      "center": {
+        "lat": 19.0817049,
+        "lon": 72.8595581
+      },
+      "tags": {
+        "from": "SEEPZ Bus Station",
+        "name": "Bus 312: SEEPZ Bus Station => Pratiksha Nagar Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "312",
+        "route": "bus",
+        "to": "Pratiksha Nagar Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17391296,
+      "center": {
+        "lat": 19.0813878,
+        "lon": 72.8594104
+      },
+      "tags": {
+        "from": "Pratiksha Nagar Depot",
+        "name": "Bus 312: Pratiksha Nagar Depot => SEEPZ Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "312",
+        "route": "bus",
+        "to": "SEEPZ Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17395541,
+      "center": {
+        "lat": 19.1032733,
+        "lon": 72.8760408
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus 319: Majas Depot => Kurla Bus Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "319",
+        "route": "bus",
+        "to": "Kurla Bus Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17395542,
+      "center": {
+        "lat": 19.1032019,
+        "lon": 72.8749145
+      },
+      "tags": {
+        "from": "Kurla Bus Station W",
+        "name": "Bus 319: Kurla Bus Station W => Majas Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "319",
+        "route": "bus",
+        "to": "Majas Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403271,
+      "center": {
+        "lat": 19.1032733,
+        "lon": 72.8684528
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus A-332: Majas Depot => Kurla Bus Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-332",
+        "route": "bus",
+        "to": "Kurla Bus Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403272,
+      "center": {
+        "lat": 19.1032019,
+        "lon": 72.8673471
+      },
+      "tags": {
+        "from": "Kurla Bus Station W",
+        "name": "Bus A-332: Kurla Bus Station W => Majas Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-332",
+        "route": "bus",
+        "to": "Majas Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403273,
+      "center": {
+        "lat": 19.1032733,
+        "lon": 72.8684528
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus 332: Majas Depot => Kurla Bus Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "332",
+        "route": "bus",
+        "to": "Kurla Bus Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403274,
+      "center": {
+        "lat": 19.1032019,
+        "lon": 72.8673471
+      },
+      "tags": {
+        "from": "Kurla Bus Station W",
+        "name": "Bus 332: Kurla Bus Station W => Majas Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "332",
+        "route": "bus",
+        "to": "Majas Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403290,
+      "center": {
+        "lat": 19.1173102,
+        "lon": 72.8602291
+      },
+      "tags": {
+        "from": "Mahakali Caves",
+        "name": "Bus 333: Mahakali Caves => Maharushi Valmiki Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "333",
+        "route": "bus",
+        "to": "Maharushi Valmiki Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403291,
+      "center": {
+        "lat": 19.1173102,
+        "lon": 72.8601787
+      },
+      "tags": {
+        "from": "Maharushi Valmiki Chowk",
+        "name": "Bus 333: Maharushi Valmiki Chowk => Mahakali Caves",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "333",
+        "route": "bus",
+        "to": "Mahakali Caves",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403312,
+      "center": {
+        "lat": 19.1063621,
+        "lon": 72.8882652
+      },
+      "tags": {
+        "from": "Marol Depot",
+        "name": "Bus 334: Marol Depot => Ghatkopar Railway Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "334",
+        "route": "bus",
+        "to": "Ghatkopar Railway Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403313,
+      "center": {
+        "lat": 19.1054731,
+        "lon": 72.8882598
+      },
+      "tags": {
+        "from": "Ghatkopar Railway Station W",
+        "name": "Bus 334: Ghatkopar Railway Station W => Marol Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "334",
+        "route": "bus",
+        "to": "Marol Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403314,
+      "center": {
+        "lat": 19.1063621,
+        "lon": 72.8882652
+      },
+      "tags": {
+        "from": "Marol Depot",
+        "name": "Bus A-334: Marol Depot => Ghatkopar Railway Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-334",
+        "route": "bus",
+        "to": "Ghatkopar Railway Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403315,
+      "center": {
+        "lat": 19.1054731,
+        "lon": 72.8882598
+      },
+      "tags": {
+        "from": "Ghatkopar Railway Station W",
+        "name": "Bus A-334: Ghatkopar Railway Station W => Marol Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-334",
+        "route": "bus",
+        "to": "Marol Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403330,
+      "center": {
+        "lat": 19.1122368,
+        "lon": 72.8746261
+      },
+      "tags": {
+        "from": "Sangharsh Nagar Chandivali",
+        "name": "Bus 335: Sangharsh Nagar Chandivali => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "335",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403331,
+      "center": {
+        "lat": 19.1126117,
+        "lon": 72.8745991
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus 335: Agarkar Chowk => Sangharsh Nagar Chandivali",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "335",
+        "route": "bus",
+        "to": "Sangharsh Nagar Chandivali",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403432,
+      "center": {
+        "lat": 19.1147722,
+        "lon": 72.8488358
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus 339: Majas Depot => Juhu Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "339",
+        "route": "bus",
+        "to": "Juhu Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403475,
+      "center": {
+        "lat": 19.1037268,
+        "lon": 72.8784719
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus 340: Agarkar Chowk => Ghatkopar Railway Station W",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "340",
+        "route": "bus",
+        "to": "Ghatkopar Railway Station W",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17403476,
+      "center": {
+        "lat": 19.102575,
+        "lon": 72.878499
+      },
+      "tags": {
+        "from": "Ghatkopar Railway Station W",
+        "name": "Bus 340: Ghatkopar Railway Station W => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "340",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17496955,
+      "center": {
+        "lat": 19.1207565,
+        "lon": 72.8871011
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus 392: Majas Depot => Vikhroli Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "392",
+        "route": "bus",
+        "to": "Vikhroli Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17496956,
+      "center": {
+        "lat": 19.1207195,
+        "lon": 72.8868428
+      },
+      "tags": {
+        "from": "Vikhroli Depot",
+        "name": "Bus 392: Vikhroli Depot => Majas Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "392",
+        "route": "bus",
+        "to": "Majas Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17497037,
+      "center": {
+        "lat": 19.1437264,
+        "lon": 72.901792
+      },
+      "tags": {
+        "from": "Mulund W Check Naka",
+        "name": "Bus A-396: Mulund W Check Naka => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-396",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17497038,
+      "center": {
+        "lat": 19.1438386,
+        "lon": 72.9017649
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-396: Agarkar Chowk => Mulund W Check Naka",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-396",
+        "route": "bus",
+        "to": "Mulund W Check Naka",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17502050,
+      "center": {
+        "lat": 19.1456868,
+        "lon": 72.9081018
+      },
+      "tags": {
+        "from": "Mhada Colony Mulund East",
+        "name": "Bus A-403: Mhada Colony Mulund East => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-403",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17502051,
+      "center": {
+        "lat": 19.1456142,
+        "lon": 72.9080747
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-403: Agarkar Chowk => Mhada Colony Mulund East",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-403",
+        "route": "bus",
+        "to": "Mhada Colony Mulund East",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17511266,
+      "center": {
+        "lat": 19.1079976,
+        "lon": 72.8897964
+      },
+      "tags": {
+        "from": "Mahakali Caves",
+        "name": "Bus 410: Mahakali Caves => Vikhroli Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "410",
+        "route": "bus",
+        "to": "Vikhroli Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17511267,
+      "center": {
+        "lat": 19.1079976,
+        "lon": 72.8897696
+      },
+      "tags": {
+        "from": "Vikhroli Depot",
+        "name": "Bus 410: Vikhroli Depot => Mahakali Caves",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "410",
+        "route": "bus",
+        "to": "Mahakali Caves",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17559883,
+      "center": {
+        "lat": 19.1273286,
+        "lon": 72.8629652
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus A-415: Majas Depot => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-415",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17559884,
+      "center": {
+        "lat": 19.1273354,
+        "lon": 72.8622158
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-415: Agarkar Chowk => Majas Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-415",
+        "route": "bus",
+        "to": "Majas Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17747138,
+      "center": {
+        "lat": 19.1190458,
+        "lon": 72.8675713
+      },
+      "tags": {
+        "from": "Bamandaya Pada",
+        "name": "Bus A-434: Bamandaya Pada => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-434",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17747139,
+      "center": {
+        "lat": 19.1191479,
+        "lon": 72.8675443
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-434: Agarkar Chowk => Bamandaya Pada",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-434",
+        "route": "bus",
+        "to": "Bamandaya Pada",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17747220,
+      "center": {
+        "lat": 19.1294396,
+        "lon": 72.8595457
+      },
+      "tags": {
+        "from": "Majas Depot",
+        "name": "Bus A-441: Majas Depot => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-441",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17764523,
+      "center": {
+        "lat": 19.1154671,
+        "lon": 72.8675713
+      },
+      "tags": {
+        "from": "Bamandaya Pada",
+        "name": "Bus A-443: Bamandaya Pada => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-443",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17764524,
+      "center": {
+        "lat": 19.1158889,
+        "lon": 72.8675443
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus A-443: Agarkar Chowk => Bamandaya Pada",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "A-443",
+        "route": "bus",
+        "to": "Bamandaya Pada",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17780624,
+      "center": {
+        "lat": 19.1593459,
+        "lon": 72.8867436
+      },
+      "tags": {
+        "from": "Borivali Station E",
+        "name": "Bus 470LTD: Borivali Station E => Ghatkopar Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "470LTD",
+        "route": "bus",
+        "to": "Ghatkopar Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17780625,
+      "center": {
+        "lat": 19.1577404,
+        "lon": 72.8866472
+      },
+      "tags": {
+        "from": "Ghatkopar Bus Station",
+        "name": "Bus 470LTD: Ghatkopar Bus Station => Borivali Station E",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "470LTD",
+        "route": "bus",
+        "to": "Borivali Station E",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17780657,
+      "center": {
+        "lat": 19.1665785,
+        "lon": 72.8918603
+      },
+      "tags": {
+        "from": "Borivali Station E",
+        "name": "Bus 478LTD: Borivali Station E => Vikhroli Depot",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "478LTD",
+        "route": "bus",
+        "to": "Vikhroli Depot",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17780658,
+      "center": {
+        "lat": 19.1661865,
+        "lon": 72.8918216
+      },
+      "tags": {
+        "from": "Vikhroli Depot",
+        "name": "Bus 478LTD: Vikhroli Depot => Borivali Station E",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "478LTD",
+        "route": "bus",
+        "to": "Borivali Station E",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17804758,
+      "center": {
+        "lat": 19.1516011,
+        "lon": 72.9059087
+      },
+      "tags": {
+        "from": "Marathon Chowk",
+        "name": "Bus 496LTD: Marathon Chowk => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "496LTD",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17804759,
+      "center": {
+        "lat": 19.1517607,
+        "lon": 72.9058816
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus 496LTD: Agarkar Chowk => Marathon Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "496LTD",
+        "route": "bus",
+        "to": "Marathon Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17876773,
+      "center": {
+        "lat": 19.1088581,
+        "lon": 72.8787937
+      },
+      "tags": {
+        "colour": "#00FFFF",
+        "name": "Marol Naka (Line 3)",
+        "name:mr": "मरोळ नाका",
+        "network": "Mumbai Metro",
+        "operator": "Mumbai Metro Rail Corporation Ltd",
+        "public_transport": "stop_area",
+        "subway": "yes",
+        "type": "public_transport"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17925383,
+      "center": {
+        "lat": 19.0857135,
+        "lon": 72.9305533
+      },
+      "tags": {
+        "from": "Vashi Sector 19",
+        "name": "Bus 533LTD: Vashi Sector 19 => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "533LTD",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17925384,
+      "center": {
+        "lat": 19.0861832,
+        "lon": 72.9305992
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus 533LTD: Agarkar Chowk => Vashi Sector 19",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "533LTD",
+        "route": "bus",
+        "to": "Vashi Sector 19",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17925386,
+      "center": {
+        "lat": 19.1358014,
+        "lon": 72.9238579
+      },
+      "tags": {
+        "from": "Airoli Bus Station",
+        "name": "Bus 545LTD: Airoli Bus Station => Agarkar Chowk",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "545LTD",
+        "route": "bus",
+        "to": "Agarkar Chowk",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17925387,
+      "center": {
+        "lat": 19.1359737,
+        "lon": 72.9238308
+      },
+      "tags": {
+        "from": "Agarkar Chowk",
+        "name": "Bus 545LTD: Agarkar Chowk => Airoli Bus Station",
+        "network": "BEST",
+        "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+        "public_transport:version": "2",
+        "ref": "545LTD",
+        "route": "bus",
+        "to": "Airoli Bus Station",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 21105810,
+      "center": {
+        "lat": 19.1095612,
+        "lon": 72.877878
+      },
+      "tags": {
+        "amenity": "fire_station",
+        "check_date": "2025-10-24",
+        "name": "Marol fire brigade",
+        "type": "multipolygon"
+      }
+    }
+  ]
+}

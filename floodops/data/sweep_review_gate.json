@@ -1,0 +1,1845 @@
+[
+ {
+  "scenario": "r30_b0.75_binary_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.75,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 14,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "eligible",
+   "zone_seepz": "eligible",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "eligible",
+   "zone_saki_naka": "eligible"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "stress": {
+   "library_size": 14,
+   "cases_evaluated": 14,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r30_b0.75_binary_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.75,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 14,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "eligible",
+   "zone_seepz": "eligible",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "eligible",
+   "zone_saki_naka": "eligible"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "stress": {
+   "library_size": 14,
+   "cases_evaluated": 14,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r30_b0.75_graded-0.33_u10_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.75,
+   "style": "graded-0.33",
+   "d_free_m": 0.2475,
+   "units": 10,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1"
+  ],
+  "slowed_links": {
+   "bridge_2": 0.487,
+   "marol_naka__marol_pipeline": 0.487,
+   "depot_marol_fire_brigade__marol_naka": 0.487,
+   "bridge_3": 0.487,
+   "detour_bridge_2": 0.487
+  },
+  "stress_library_size": 14,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "eligible",
+   "zone_seepz": "eligible",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "eligible",
+   "zone_saki_naka": "eligible"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "stress": {
+   "library_size": 14,
+   "cases_evaluated": 14,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r30_b0.75_graded-0.33_u10_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.75,
+   "style": "graded-0.33",
+   "d_free_m": 0.2475,
+   "units": 10,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1"
+  ],
+  "slowed_links": {
+   "bridge_2": 0.487,
+   "marol_naka__marol_pipeline": 0.487,
+   "bridge_3": 0.487,
+   "detour_bridge_2": 0.487
+  },
+  "stress_library_size": 14,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "eligible",
+   "zone_seepz": "eligible",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "eligible",
+   "zone_saki_naka": "eligible"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_chakala",
+    "zone_jb_nagar",
+    "zone_marol",
+    "zone_saki_naka",
+    "zone_seepz"
+   ],
+   "routes": {
+    "zone_chakala": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz",
+     "midc_marol",
+     "chakala"
+    ],
+    "zone_seepz": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "seepz"
+    ],
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ],
+    "zone_jb_nagar": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "kondivita",
+     "jb_nagar"
+    ],
+    "zone_saki_naka": [
+     "depot_marol_fire_brigade",
+     "marol_naka",
+     "saki_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.572,
+   "B": 0.4817,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "served",
+    "zone_seepz": "served",
+    "zone_marol": "served",
+    "zone_jb_nagar": "served",
+    "zone_saki_naka": "served"
+   }
+  },
+  "stress": {
+   "library_size": 14,
+   "cases_evaluated": 14,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r30_b0.5_binary_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.5,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_2",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 9,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 9,
+   "cases_evaluated": 9,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r30_b0.5_binary_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 30,
+   "d_block_m": 0.5,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 0.88,
+   "zone_chakala": 0.15,
+   "zone_seepz": 0.15,
+   "zone_marol": 0.57,
+   "zone_jb_nagar": 0.15,
+   "zone_saki_naka": 0.15
+  },
+  "demand": {
+   "zone_subway": 22.76,
+   "zone_chakala": 4.15,
+   "zone_seepz": 4.06,
+   "zone_marol": 13.89,
+   "zone_jb_nagar": 3.81,
+   "zone_saki_naka": 4.51
+  },
+  "total_demand": 53.18,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "detour_bridge_2",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 10,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 1,
+   "A": 0.2612,
+   "B": 0.2351,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 1,
+   "A": 0.2612,
+   "B": 0.2351,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 10,
+   "cases_evaluated": 10,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r45_b0.5_binary_u5_t15_k10",
+  "params": {
+   "rainfall_mm_hr": 45,
+   "d_block_m": 0.5,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 5,
+   "service_time_min": 15,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 1.72,
+   "zone_chakala": 0.26,
+   "zone_seepz": 0.15,
+   "zone_marol": 1.21,
+   "zone_jb_nagar": 0.46,
+   "zone_saki_naka": 0.33
+  },
+  "demand": {
+   "zone_subway": 60.75,
+   "zone_chakala": 4.2,
+   "zone_seepz": 3.43,
+   "zone_marol": 28.78,
+   "zone_jb_nagar": 8.61,
+   "zone_saki_naka": 4.95
+  },
+  "total_demand": 110.72,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_2",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 9,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 9,
+   "cases_evaluated": 9,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r45_b0.5_binary_u5_t15_k10",
+  "params": {
+   "rainfall_mm_hr": 45,
+   "d_block_m": 0.5,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 5,
+   "service_time_min": 15,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 1.72,
+   "zone_chakala": 0.26,
+   "zone_seepz": 0.15,
+   "zone_marol": 1.21,
+   "zone_jb_nagar": 0.46,
+   "zone_saki_naka": 0.33
+  },
+  "demand": {
+   "zone_subway": 60.75,
+   "zone_chakala": 4.2,
+   "zone_seepz": 3.43,
+   "zone_marol": 28.78,
+   "zone_jb_nagar": 8.61,
+   "zone_saki_naka": 4.95
+  },
+  "total_demand": 110.72,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "detour_bridge_2",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 10,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 2,
+   "A": 0.2599,
+   "B": 0.2339,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 2,
+   "A": 0.2599,
+   "B": 0.2339,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 10,
+   "cases_evaluated": 10,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r60_b0.3_graded-0.33_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 60,
+   "d_block_m": 0.3,
+   "style": "graded-0.33",
+   "d_free_m": 0.099,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 2.55,
+   "zone_chakala": 0.55,
+   "zone_seepz": 0.4,
+   "zone_marol": 1.84,
+   "zone_jb_nagar": 0.82,
+   "zone_saki_naka": 0.64
+  },
+  "demand": {
+   "zone_subway": 97.72,
+   "zone_chakala": 10.86,
+   "zone_seepz": 6.52,
+   "zone_marol": 59.07,
+   "zone_jb_nagar": 16.11,
+   "zone_saki_naka": 11.94
+  },
+  "total_demand": 202.22,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 0,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 0,
+   "cases_evaluated": 0,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r60_b0.3_graded-0.33_u10_t20_k10",
+  "params": {
+   "rainfall_mm_hr": 60,
+   "d_block_m": 0.3,
+   "style": "graded-0.33",
+   "d_free_m": 0.099,
+   "units": 10,
+   "service_time_min": 20,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 2.55,
+   "zone_chakala": 0.55,
+   "zone_seepz": 0.4,
+   "zone_marol": 1.84,
+   "zone_jb_nagar": 0.82,
+   "zone_saki_naka": 0.64
+  },
+  "demand": {
+   "zone_subway": 97.72,
+   "zone_chakala": 10.86,
+   "zone_seepz": 6.52,
+   "zone_marol": 59.07,
+   "zone_jb_nagar": 16.11,
+   "zone_saki_naka": 11.94
+  },
+  "total_demand": 202.22,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 1,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 3,
+   "A": 0.2921,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 3,
+   "A": 0.2921,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 1,
+   "cases_evaluated": 1,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r60_b0.75_graded-0.67_u15_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 60,
+   "d_block_m": 0.75,
+   "style": "graded-0.67",
+   "d_free_m": 0.5025,
+   "units": 15,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 2.55,
+   "zone_chakala": 0.55,
+   "zone_seepz": 0.4,
+   "zone_marol": 1.84,
+   "zone_jb_nagar": 0.82,
+   "zone_saki_naka": 0.64
+  },
+  "demand": {
+   "zone_subway": 97.72,
+   "zone_chakala": 10.86,
+   "zone_seepz": 6.52,
+   "zone_marol": 59.07,
+   "zone_jb_nagar": 16.11,
+   "zone_saki_naka": 11.94
+  },
+  "total_demand": 202.22,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_2",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {
+   "gundavali__chakala": 0.846,
+   "chakala__midc_marol": 0.846,
+   "gundavali__jb_nagar": 0.846,
+   "detour_bridge_1": 0.846
+  },
+  "stress_library_size": 7,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 7,
+   "cases_evaluated": 7,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r60_b0.75_graded-0.67_u15_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 60,
+   "d_block_m": 0.75,
+   "style": "graded-0.67",
+   "d_free_m": 0.5025,
+   "units": 15,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 2.55,
+   "zone_chakala": 0.55,
+   "zone_seepz": 0.4,
+   "zone_marol": 1.84,
+   "zone_jb_nagar": 0.82,
+   "zone_saki_naka": 0.64
+  },
+  "demand": {
+   "zone_subway": 97.72,
+   "zone_chakala": 10.86,
+   "zone_seepz": 6.52,
+   "zone_marol": 59.07,
+   "zone_jb_nagar": 16.11,
+   "zone_saki_naka": 11.94
+  },
+  "total_demand": 202.22,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "detour_bridge_2",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline"
+  ],
+  "slowed_links": {
+   "gundavali__chakala": 0.846,
+   "chakala__midc_marol": 0.846,
+   "gundavali__jb_nagar": 0.846,
+   "detour_bridge_1": 0.846
+  },
+  "stress_library_size": 8,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 3,
+   "A": 0.2921,
+   "B": 0.2556,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 3,
+   "A": 0.2921,
+   "B": 0.2556,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 8,
+   "cases_evaluated": 8,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r75_b0.15_graded-0.67_u5_t15_k10",
+  "params": {
+   "rainfall_mm_hr": 75,
+   "d_block_m": 0.15,
+   "style": "graded-0.67",
+   "d_free_m": 0.1005,
+   "units": 5,
+   "service_time_min": 15,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 3.39,
+   "zone_chakala": 0.84,
+   "zone_seepz": 0.66,
+   "zone_marol": 2.47,
+   "zone_jb_nagar": 1.17,
+   "zone_saki_naka": 0.95
+  },
+  "demand": {
+   "zone_subway": 133.09,
+   "zone_chakala": 14.12,
+   "zone_seepz": 11.49,
+   "zone_marol": 87.45,
+   "zone_jb_nagar": 28.6,
+   "zone_saki_naka": 21.0
+  },
+  "total_demand": 295.75,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 0,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 0,
+   "cases_evaluated": 0,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r75_b0.15_graded-0.67_u5_t15_k10",
+  "params": {
+   "rainfall_mm_hr": 75,
+   "d_block_m": 0.15,
+   "style": "graded-0.67",
+   "d_free_m": 0.1005,
+   "units": 5,
+   "service_time_min": 15,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 3.39,
+   "zone_chakala": 0.84,
+   "zone_seepz": 0.66,
+   "zone_marol": 2.47,
+   "zone_jb_nagar": 1.17,
+   "zone_saki_naka": 0.95
+  },
+  "demand": {
+   "zone_subway": 133.09,
+   "zone_chakala": 14.12,
+   "zone_seepz": 11.49,
+   "zone_marol": 87.45,
+   "zone_jb_nagar": 28.6,
+   "zone_saki_naka": 21.0
+  },
+  "total_demand": 295.75,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 1,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.2957,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 5,
+   "A": 0.2957,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 1,
+   "cases_evaluated": 1,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ },
+ {
+  "scenario": "r90_b0.75_binary_u15_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 90,
+   "d_block_m": 0.75,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 15,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": false,
+  "zone_depths_m": {
+   "zone_subway": 3.6,
+   "zone_chakala": 1.13,
+   "zone_seepz": 0.91,
+   "zone_marol": 3.11,
+   "zone_jb_nagar": 1.53,
+   "zone_saki_naka": 1.27
+  },
+  "demand": {
+   "zone_subway": 142.04,
+   "zone_chakala": 21.29,
+   "zone_seepz": 14.85,
+   "zone_marol": 106.96,
+   "zone_jb_nagar": 33.66,
+   "zone_saki_naka": 25.72
+  },
+  "total_demand": 344.52,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "depot_marol_fire_brigade__marol_naka",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 0,
+  "depot_isolated": true,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "unreachable",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "part2": {
+   "status": "no_access",
+   "served": {},
+   "units_used": 0,
+   "A": 0.0,
+   "B": 0.0
+  },
+  "stress": {
+   "library_size": 0,
+   "cases_evaluated": 0,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0,
+   "note": "depot isolated: both plans empty"
+  }
+ },
+ {
+  "scenario": "r90_b0.75_binary_u15_t30_k10",
+  "params": {
+   "rainfall_mm_hr": 90,
+   "d_block_m": 0.75,
+   "style": "binary",
+   "d_free_m": null,
+   "units": 15,
+   "service_time_min": 30,
+   "capacity_divisor": 10,
+   "intervention": "none"
+  },
+  "depot_access_exempt": true,
+  "zone_depths_m": {
+   "zone_subway": 3.6,
+   "zone_chakala": 1.13,
+   "zone_seepz": 0.91,
+   "zone_marol": 3.11,
+   "zone_jb_nagar": 1.53,
+   "zone_saki_naka": 1.27
+  },
+  "demand": {
+   "zone_subway": 142.04,
+   "zone_chakala": 21.29,
+   "zone_seepz": 14.85,
+   "zone_marol": 106.96,
+   "zone_jb_nagar": 33.66,
+   "zone_saki_naka": 25.72
+  },
+  "total_demand": 344.52,
+  "d_ref": 202.22,
+  "capacity_per_unit": 20.222,
+  "closed_links": [
+   "andheri_station_e__andheri_subway",
+   "bridge_1",
+   "bridge_2",
+   "bridge_3",
+   "chakala__midc_marol",
+   "detour_bridge_1",
+   "detour_bridge_2",
+   "gundavali__chakala",
+   "gundavali__jb_nagar",
+   "gundavali__seepz",
+   "jb_nagar__sahar",
+   "kondivita__jb_nagar",
+   "marol_naka__marol_pipeline",
+   "midc_marol__seepz",
+   "seepz__kondivita"
+  ],
+  "slowed_links": {},
+  "stress_library_size": 1,
+  "depot_isolated": false,
+  "zone_states": {
+   "zone_subway": "unreachable",
+   "zone_chakala": "unreachable",
+   "zone_seepz": "unreachable",
+   "zone_marol": "eligible",
+   "zone_jb_nagar": "unreachable",
+   "zone_saki_naka": "unreachable"
+  },
+  "part1": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 6,
+   "A": 0.3105,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "part2": {
+   "status": "solved_optimal",
+   "served": [
+    "zone_marol"
+   ],
+   "routes": {
+    "zone_marol": [
+     "depot_marol_fire_brigade",
+     "marol_naka"
+    ]
+   },
+   "units_used": 6,
+   "A": 0.3105,
+   "B": 0.0,
+   "zone_states": {
+    "zone_subway": "unreachable",
+    "zone_chakala": "unreachable",
+    "zone_seepz": "unreachable",
+    "zone_marol": "served",
+    "zone_jb_nagar": "unreachable",
+    "zone_saki_naka": "unreachable"
+   }
+  },
+  "stress": {
+   "library_size": 1,
+   "cases_evaluated": 1,
+   "excluded": []
+  },
+  "comparison": {
+   "outcome": "tie",
+   "A_diff_pp": 0.0,
+   "B_diff_pp": 0.0
+  }
+ }
+]
