@@ -6,6 +6,14 @@ FloodOps explores how a simplified flood simulation, machine-learning estimates,
 
 > **Project status: research prototype / work in progress.** This repository contains implemented engine modules and tests, but it is not a finished operational product. There is no deployed operations dashboard, no live sensor integration, and no validated real-world dispatch capability.
 
+## Interactive Prototype
+
+**[Launch the FloodOps 2.0 Drainage Intervention Simulator](https://mayank7900547.github.io/FloodOps-2.0/)**
+
+An illustrative, interactive demonstration of the drainage-intervention module, showcasing modeled intervention scenarios and their simulated flood-depth changes.
+
+> This is a module demonstration, not the complete FloodOps 2.0 system.
+
 ## The problem
 
 During urban flooding, road accessibility and emergency demand can change. A response plan that was feasible before a road disruption may no longer be useful. FloodOps investigates a workflow that models a flood scenario, estimates zone-level impact, generates response assignments and evaluates how plans behave under additional network disruptions.
