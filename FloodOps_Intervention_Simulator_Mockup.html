@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloodOps — Intervention Simulator (Illustrative Mockup)</title>
+    <meta name="description" content="Illustrative mockup of the FloodOps 2.0 Drainage Simulation module: drainage intervention scenarios and simulated flood-depth changes. Module demonstration, not the final deliverable.">
+    <style>
+        /* ================================================================
+           FLOODOPS — FINAL PROFESSIONAL DESIGN SYSTEM
+           Engineering consultancy / infrastructure-proposal aesthetic
+           Optimised for projector and large-screen jury presentation
+           ================================================================ */
+
+        :root {
+            /* --- Page & surface colours (warm architectural off-white) --- */
+            --c-page:         #EDEAE4;
+            --c-card:         #FFFFFF;
+            --c-card-dim:     #F6F4F0;
+            --c-surface:      #EDE9E3;
+
+            /* --- Typography --- */
+            --c-text-hi:      #1A232C;   /* headings & primary values  */
+            --c-text-md:      #384550;   /* body / labels              */
+            --c-text-lo:      #6B7F8C;   /* secondary / muted          */
+
+            /* --- Borders --- */
+            --c-border:       #C8CDD4;
+            --c-border-str:   #A8B4BC;
+            --c-border-act:   #1C5B94;
+
+            /* --- Brand / Active --- */
+            --c-blue:         #1C5B94;
+            --c-blue-mid:     #2C78C0;
+            --c-blue-tint:    #E4EFF8;
+            --c-blue-xlight:  #EEF6FC;
+
+            /* --- Status palette (restrained, professional) --- */
+            --c-green:        #1B6B3A;
+            --c-green-tint:   #E6F3EC;
+            --c-red:          #B03030;
+            --c-red-tint:     #FBECEC;
+            --c-amber:        #C07A18;
+            --c-amber-tint:   #FDF3E2;
+
+            /* --- Shadows --- */
+            --shadow-sm:  0 1px 3px rgba(20,35,48,0.07);
+            --shadow-md:  0 3px 10px rgba(20,35,48,0.09);
+            --shadow-lg:  0 6px 24px rgba(20,35,48,0.11);
+
+            /* --- Geometry --- */
+            --r-sm: 5px;
+            --r-md: 9px;
+            --r-lg: 14px;
+
+            /* --- Typography --- */
+            --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            --mono: 'SF Mono', 'Consolas', 'Liberation Mono', monospace;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: var(--font);
+            background: var(--c-page);
+            color: var(--c-text-md);
+            -webkit-font-smoothing: antialiased;
+            padding: 20px 24px 36px;
+            min-height: 100vh;
+        }
+
+        .app-wrapper {
+            max-width: 1580px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .card {
+            background: var(--c-card);
+            border: 1px solid var(--c-border);
+            border-radius: var(--r-lg);
+            box-shadow: var(--shadow-md);
+            padding: 18px 22px;
+        }
+
+        /* ── auto-play progress bar ────────────────────────────────── */
+        .autoplay-bar {
+            height: 3px;
+            width: 0%;
+            background: var(--c-blue-mid);
+            position: fixed;
+            top: 0; left: 0;
+            transition: width 0.1s linear;
+            z-index: 9999;
+        }
+
+        /* ================================================================
+           HEADER
+           ================================================================ */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding: 16px 22px;
+        }
+
+        .brand-block { display: flex; align-items: center; gap: 14px; }
+
+        .brand-logo {
+            width: 42px; height: 42px;
+            border-radius: 9px;
+            background: var(--c-blue);
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .brand-logo svg {
+            width: 21px; height: 21px;
+            stroke: #fff; fill: none;
+            stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+        }
+
+        .brand-eyebrow {
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--c-blue-mid);
+            margin-bottom: 3px;
+        }
+
+        h1.header-title {
+            font-size: 1.45rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            color: var(--c-text-hi);
+            line-height: 1.15;
+        }
+
+        .header-subtitle {
+            font-size: 0.84rem;
+            color: var(--c-text-lo);
+            margin-top: 2px;
+        }
+
+        /* ── mockup labelling: badge + module-demonstration notice ───── */
+        .title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .mockup-badge {
+            display: inline-block;
+            padding: 3px 9px;
+            font-size: 0.64rem; font-weight: 800;
+            letter-spacing: 0.10em; text-transform: uppercase;
+            color: var(--c-amber); background: var(--c-amber-tint);
+            border: 1px solid #DFBA7A; border-radius: 999px;
+            white-space: nowrap;
+        }
+        .mockup-notice {
+            background: var(--c-amber-tint);
+            border: 1px solid #DFBA7A;
+            border-left: 5px solid var(--c-amber);
+            border-radius: var(--r-md);
+            padding: 12px 16px;
+            margin-top: 10px;
+        }
+        .mockup-notice-flag {
+            font-size: 0.74rem; font-weight: 800;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            color: var(--c-amber); margin-bottom: 4px;
+        }
+        .mockup-notice p {
+            font-size: 0.84rem; line-height: 1.5;
+            color: var(--c-text-md);
+        }
+
+        /* ── toolbar buttons ────────────────────────────────────────── */
+        .toolbar { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 13px;
+            font-size: 0.80rem;
+            font-weight: 600;
+            font-family: var(--font);
+            border-radius: var(--r-md);
+            border: 1px solid var(--c-border);
+            background: var(--c-card);
+            color: var(--c-text-md);
+            cursor: pointer;
+            transition: background 0.15s, border-color 0.15s;
+            user-select: none;
+            box-shadow: var(--shadow-sm);
+            white-space: nowrap;
+        }
+        .btn:hover { background: var(--c-card-dim); border-color: var(--c-border-str); }
+
+        .btn-primary {
+            background: var(--c-blue);
+            color: #fff;
+            border-color: var(--c-blue);
+            box-shadow: 0 2px 8px rgba(28,91,148,0.28);
+        }
+        .btn-primary:hover { background: var(--c-blue-mid); border-color: var(--c-blue-mid); }
+
+        .btn-active {
+            background: var(--c-blue-xlight);
+            border-color: var(--c-blue-mid);
+            color: var(--c-blue);
+        }
+
+        .btn svg {
+            width: 14px; height: 14px;
+            stroke: currentColor; fill: none;
+            stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+        }
+
+        /* ================================================================
+           SCENARIO SELECTOR TABS
+           ================================================================ */
+        .scenarios-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 11px;
+        }
+        @media (max-width: 1100px) { .scenarios-grid { grid-template-columns: repeat(3,1fr); } }
+        @media (max-width: 680px)  { .scenarios-grid { grid-template-columns: 1fr 1fr; } }
+
+        .scenario-card {
+            background: var(--c-card);
+            border: 1.5px solid var(--c-border);
+            border-radius: var(--r-md);
+            padding: 13px 13px 11px;
+            cursor: pointer;
+            transition: border-color 0.20s, box-shadow 0.20s, background 0.20s;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            min-height: 118px;
+            overflow: hidden;
+        }
+
+        /* Left accent bar */
+        .scenario-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 3px; height: 100%;
+            background: transparent;
+            border-radius: var(--r-md) 0 0 var(--r-md);
+            transition: background 0.20s;
+        }
+        .scenario-card.active::before { background: var(--c-blue); }
+        .scenario-card:hover { border-color: var(--c-border-str); box-shadow: var(--shadow-md); }
+        .scenario-card.active {
+            border-color: var(--c-blue);
+            background: var(--c-blue-xlight);
+            box-shadow: 0 0 0 2px rgba(28,91,148,0.10), var(--shadow-md);
+        }
+
+        .scenario-header {
+            display: flex; align-items: center;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .scenario-num {
+            width: 24px; height: 24px;
+            border-radius: 6px;
+            background: var(--c-surface);
+            border: 1px solid var(--c-border);
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 800; font-size: 0.78rem;
+            font-family: var(--mono);
+            color: var(--c-text-lo);
+            flex-shrink: 0;
+        }
+        .scenario-card.active .scenario-num {
+            background: var(--c-blue); border-color: var(--c-blue); color: #fff;
+        }
+
+        .depth-tag {
+            font-size: 0.62rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.06em;
+            color: var(--c-text-lo);
+            background: var(--c-surface); border: 1px solid var(--c-border);
+            padding: 2px 6px; border-radius: 4px;
+        }
+        .scenario-card.active .depth-tag {
+            background: var(--c-blue-tint); border-color: #94BBD9; color: var(--c-blue);
+        }
+
+        .scenario-title {
+            font-weight: 800; font-size: 0.80rem;
+            text-transform: uppercase; letter-spacing: 0.04em;
+            color: var(--c-text-hi); margin-bottom: 3px; line-height: 1.25;
+        }
+
+        .scenario-desc {
+            font-size: 0.72rem; color: var(--c-text-lo);
+            line-height: 1.35; flex-grow: 1;
+        }
+
+        .scenario-footer {
+            display: flex; align-items: flex-end;
+            justify-content: space-between;
+            margin-top: 9px; padding-top: 8px;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .reduction-val {
+            font-size: 1.22rem; font-weight: 800;
+            font-family: var(--mono); color: var(--c-green);
+        }
+        .scenario-card.active .reduction-val { color: var(--c-blue); }
+
+        .reduction-lbl {
+            font-size: 0.58rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.06em;
+            color: var(--c-text-lo);
+        }
+
+        /* ================================================================
+           SIMULATOR VIEWPORT
+           ================================================================ */
+        .simulator-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            /* Warm architectural grey sky-tone base — visible through SVG transparency */
+            background: #B8CED8;
+            border-radius: var(--r-lg);
+            overflow: hidden;
+            border: 1px solid var(--c-border-str);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .simulator-svg { width: 100%; height: 100%; display: block; }
+
+        /* ── HUD overlay — info panel top-left ── */
+        .sim-hud {
+            position: absolute;
+            top: 16px; left: 16px;
+            background: rgba(255,255,255,0.94);
+            border: 1px solid rgba(180,200,215,0.75);
+            border-radius: var(--r-md);
+            padding: 12px 15px;
+            box-shadow: 0 4px 16px rgba(20,35,48,0.14);
+            max-width: 305px;
+            pointer-events: none;
+            z-index: 10;
+            backdrop-filter: blur(8px);
+        }
+
+        .hud-title-row {
+            display: flex; align-items: center;
+            justify-content: space-between; gap: 8px;
+            margin-bottom: 2px;
+        }
+
+        .hud-title {
+            font-size: 0.88rem; font-weight: 800;
+            color: var(--c-text-hi); letter-spacing: -0.01em;
+        }
+
+        .hud-depth-badge {
+            font-size: 0.60rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.06em;
+            padding: 2px 7px; border-radius: 4px;
+            background: var(--c-blue-tint);
+            border: 1px solid #94BBD9;
+            color: var(--c-blue);
+            white-space: nowrap;
+        }
+
+        .hud-sub {
+            font-size: 0.72rem; color: var(--c-text-lo);
+        }
+
+        .hud-metrics {
+            display: grid; grid-template-columns: repeat(3,1fr);
+            gap: 9px; margin-top: 9px; padding-top: 9px;
+            border-top: 1px solid var(--c-border);
+        }
+
+        .hud-metric { display: flex; flex-direction: column; }
+
+        .hud-val {
+            font-size: 1.0rem; font-weight: 800;
+            font-family: var(--mono); color: var(--c-blue); line-height: 1;
+        }
+
+        .hud-lbl {
+            font-size: 0.58rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.06em;
+            color: var(--c-text-lo); margin-top: 3px;
+        }
+
+        /* ── Status chips top-right ── */
+        .sim-chips {
+            position: absolute; top: 16px; right: 16px;
+            display: flex; gap: 7px;
+            z-index: 10; pointer-events: none;
+        }
+
+        .chip {
+            background: rgba(255,255,255,0.90);
+            border: 1px solid rgba(175,200,218,0.75);
+            border-radius: var(--r-sm);
+            padding: 5px 11px;
+            font-size: 0.70rem; font-weight: 700;
+            color: var(--c-text-md);
+            display: flex; align-items: center; gap: 5px;
+            box-shadow: 0 1px 6px rgba(20,35,48,0.09);
+            backdrop-filter: blur(4px);
+        }
+        .chip-dot {
+            width: 6px; height: 6px; border-radius: 50%;
+            background: var(--c-green);
+        }
+
+        /* ================================================================
+           LEGEND
+           ================================================================ */
+        .legend-bar {
+            display: flex; align-items: center;
+            justify-content: center; gap: 20px;
+            flex-wrap: wrap; padding: 9px 20px;
+        }
+
+        .legend-item {
+            display: flex; align-items: center; gap: 6px;
+            font-size: 0.76rem; font-weight: 600;
+            color: var(--c-text-md);
+        }
+
+        .leg-sw {
+            width: 13px; height: 13px;
+            border-radius: 3px; flex-shrink: 0;
+        }
+        .leg-water   { background: rgba(44,120,192,0.70); }
+        .leg-open    { background: var(--c-green); }
+        .leg-blocked { background: var(--c-red); }
+        .leg-reloc   { border: 2px dashed var(--c-amber); background: var(--c-amber-tint); }
+        .leg-closed  { background: #5C6E7A; }
+
+        /* ================================================================
+           BOTTOM COMPARISON + INSIGHTS
+           ================================================================ */
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 14px; align-items: stretch;
+        }
+        @media (max-width: 1000px) { .bottom-grid { grid-template-columns: 1fr; } }
+
+        .section-label {
+            font-size: 0.68rem; font-weight: 800;
+            text-transform: uppercase; letter-spacing: 0.10em;
+            color: var(--c-text-lo); margin-bottom: 12px;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .section-label svg {
+            width: 14px; height: 14px; stroke: var(--c-text-lo);
+            fill: none; stroke-width: 2;
+            stroke-linecap: round; stroke-linejoin: round;
+        }
+
+        /* Chart */
+        .chart-card { display: flex; flex-direction: column; }
+
+        .chart-stage {
+            display: grid;
+            grid-template-columns: 76px repeat(5,1fr);
+            gap: 8px; align-items: flex-end;
+            height: 196px; padding-bottom: 10px;
+            border-bottom: 2px solid var(--c-border);
+        }
+
+        .chart-y-labels {
+            display: flex; flex-direction: column;
+            justify-content: space-between;
+            height: 100%; padding-right: 9px;
+            border-right: 1px solid var(--c-border);
+            font-size: 0.63rem; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 0.04em;
+            color: var(--c-text-lo);
+        }
+
+        .chart-col {
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: flex-end;
+            height: 100%; cursor: pointer;
+        }
+
+        .chart-bar {
+            width: 70%;
+            background: var(--c-blue-tint);
+            border: 1.5px solid #94BBD9;
+            border-radius: 4px 4px 0 0;
+            transition: height 0.50s cubic-bezier(0.4,0,0.2,1);
+            position: relative; display: flex; justify-content: center;
+            overflow: hidden;
+        }
+        .chart-col.active .chart-bar {
+            background: var(--c-blue);
+            border-color: var(--c-blue);
+        }
+
+        .chart-human-mini {
+            position: absolute; bottom: 0;
+            width: 20px; height: 56px;
+            opacity: 0.85; pointer-events: none;
+        }
+
+        .chart-pct {
+            font-size: 1.0rem; font-weight: 800;
+            font-family: var(--mono); color: var(--c-text-hi);
+            margin-bottom: 3px;
+        }
+
+        .chart-lbl {
+            font-size: 0.65rem; font-weight: 700;
+            color: var(--c-text-lo); margin-top: 5px;
+            text-align: center; line-height: 1.2;
+        }
+
+        /* Insight + disclaimer */
+        .side-stack { display: flex; flex-direction: column; gap: 10px; }
+
+        .insight-card {
+            background: var(--c-blue-xlight);
+            border: 1px solid #94BBD9;
+            border-radius: var(--r-md);
+            padding: 14px; display: flex; gap: 11px; flex: 1;
+        }
+        .insight-icon {
+            width: 36px; height: 36px; border-radius: 8px;
+            background: var(--c-blue-tint); border: 1px solid #94BBD9;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0; color: var(--c-blue);
+        }
+        .insight-icon svg {
+            width: 18px; height: 18px; stroke: currentColor;
+            fill: none; stroke-width: 2;
+        }
+        .insight-content h4 {
+            font-size: 0.78rem; font-weight: 800;
+            color: var(--c-blue); text-transform: uppercase;
+            letter-spacing: 0.05em; margin-bottom: 4px;
+        }
+        .insight-content p {
+            font-size: 0.78rem; color: var(--c-text-md); line-height: 1.50;
+        }
+
+        .disclaimer-card {
+            background: var(--c-amber-tint);
+            border: 1px solid #DFBA7A;
+            border-radius: var(--r-md);
+            padding: 11px 13px;
+            display: flex; align-items: center; gap: 9px;
+        }
+        .disclaimer-card svg {
+            width: 16px; height: 16px;
+            stroke: var(--c-amber); fill: none; stroke-width: 2;
+            flex-shrink: 0;
+        }
+        .disclaimer-txt {
+            font-size: 0.70rem; font-weight: 700;
+            color: var(--c-amber); letter-spacing: 0.04em; text-transform: uppercase;
+        }
+
+        /* ================================================================
+           PRESENTATION MODE
+           ================================================================ */
+        body.presentation-mode { background: #10181F; padding: 8px; }
+        body.presentation-mode .app-wrapper { max-width: 100%; }
+        body.presentation-mode .hide-in-pres { display: none !important; }
+
+        /* ================================================================
+           TOAST
+           ================================================================ */
+        .toast {
+            position: fixed; bottom: 22px; right: 22px;
+            background: var(--c-blue); color: #fff;
+            padding: 10px 18px; border-radius: var(--r-md);
+            font-size: 0.82rem; font-weight: 700;
+            box-shadow: 0 6px 20px rgba(28,91,148,0.36);
+            z-index: 99999;
+            transform: translateY(70px); opacity: 0;
+            transition: transform 0.26s cubic-bezier(0.4,0,0.2,1), opacity 0.26s ease;
+        }
+        .toast.show { transform: translateY(0); opacity: 1; }
+
+        /* ================================================================
+           SVG ANIMATION KEYFRAMES
+           ================================================================ */
+        @keyframes waveScroll {
+            0%   { transform: translateX(0); }
+            100% { transform: translateX(-50px); }
+        }
+        .anim-wave { animation: waveScroll 3.5s linear infinite; }
+
+        @keyframes flowDash {
+            0%   { stroke-dashoffset: 18; }
+            100% { stroke-dashoffset: 0; }
+        }
+        .anim-flow {
+            stroke-dasharray: 6 5;
+            animation: flowDash 1.0s linear infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="autoplay-bar" id="autoPlayBar"></div>
+
+    <div class="app-wrapper">
+
+        <!-- ═══════════════════════════════════════════
+             HEADER
+             ═══════════════════════════════════════════ -->
+        <header class="card">
+            <div class="brand-block">
+                <div class="brand-logo">
+                    <svg viewBox="0 0 24 24"><path d="M12 2v6m0 4v10M5 9l7 7 7-7M2 18h20"/></svg>
+                </div>
+                <div>
+                    <div class="brand-eyebrow">Urban Drainage Intervention Study</div>
+                    <div class="title-row">
+                        <h1 class="header-title">FloodOps — Intervention Simulator</h1>
+                        <span class="mockup-badge">Illustrative Mockup</span>
+                    </div>
+                    <p class="header-subtitle">Illustrative demonstration of drainage intervention scenarios and simulated flood-depth changes</p>
+                </div>
+            </div>
+
+            <div class="toolbar">
+                <button class="btn" id="btnAutoPlay" onclick="toggleAutoPlay()">
+                    <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>Auto-Play</span>
+                </button>
+                <button class="btn" id="btnPresentation" onclick="togglePresentationMode()">
+                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    <span>Presentation View</span>
+                </button>
+                <button class="btn" onclick="toggleFullscreen()">
+                    <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+                    <span>Fullscreen</span>
+                </button>
+                <button class="btn btn-primary" onclick="exportCurrentPNG(4)">
+                    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Export 4K PNG</span>
+                </button>
+                <button class="btn" onclick="exportAllPNGs()">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                    <span>Batch Export (5)</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ═══════════════════════════════════════════
+             MODULE DEMONSTRATION NOTICE (stays visible in Presentation View)
+             ═══════════════════════════════════════════ -->
+        <section class="mockup-notice" role="note" aria-label="Module demonstration notice">
+            <div class="mockup-notice-flag">Module Demonstration — Not the Final Deliverable</div>
+            <p>This interactive mockup demonstrates the core intervention logic of the Drainage Simulation module, one of five components of FloodOps 2.0. A more comprehensive drainage simulator, alongside the other four components, is under development for the final integrated, city-scale prototype, targeted for completion by 20 December 2026.</p>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             SCENARIO SELECTOR TABS
+             ═══════════════════════════════════════════ -->
+        <nav class="scenarios-grid" id="scenariosGrid">
+            <!-- Rendered by JS -->
+        </nav>
+
+        <!-- ═══════════════════════════════════════════
+             MAIN SIMULATOR VIEWPORT
+             ═══════════════════════════════════════════ -->
+        <main class="simulator-wrapper" id="simulatorFrame">
+
+            <!-- HUD — top left -->
+            <div class="sim-hud">
+                <div class="hud-title-row">
+                    <span class="hud-title" id="hudScenarioTitle">Scenario 0 — Baseline</span>
+                    <span class="hud-depth-badge" id="hudDepthBadge">Chest Level</span>
+                </div>
+                <div class="hud-sub" id="hudScenarioSub">Drain A: 40% blocked</div>
+                <div class="hud-metrics">
+                    <div class="hud-metric">
+                        <span class="hud-val" id="hudReduction">0%</span>
+                        <span class="hud-lbl">Flood Reduction</span>
+                    </div>
+                    <div class="hud-metric">
+                        <span class="hud-val" id="hudCapacity">140 L/s</span>
+                        <span class="hud-lbl">Discharge Rate</span>
+                    </div>
+                    <div class="hud-metric">
+                        <span class="hud-val" id="hudRisk" style="color:var(--c-red)">CRITICAL</span>
+                        <span class="hud-lbl">Risk Level</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status chips — top right -->
+            <div class="sim-chips">
+                <div class="chip">
+                    <span class="chip-dot"></span>
+                    Hydraulic Engine Active
+                </div>
+                <div class="chip" style="font-family:var(--mono);color:var(--c-blue);">
+                    1920 × 1080
+                </div>
+            </div>
+
+            <!-- ════════════════════════════════════
+                 SVG — 2.5D URBAN SCENE
+                 viewBox: 0 0 1200 675
+                 Y=0–415   above ground (sky+environment)
+                 Y=415–675 underground cutaway
+                 ════════════════════════════════════ -->
+            <svg class="simulator-svg" id="simSvg"
+                 viewBox="0 0 1200 675"
+                 preserveAspectRatio="xMidYMid meet"
+                 xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <!-- SKY: clear daylight, distinct from buildings -->
+                    <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#6FA8C8"/>
+                        <stop offset="40%"  stop-color="#9EC8DC"/>
+                        <stop offset="75%"  stop-color="#C2D9E5"/>
+                        <stop offset="100%" stop-color="#D8E7EE"/>
+                    </linearGradient>
+
+                    <!-- WATER: semi-translucent professional blue — clearly reads as water -->
+                    <linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#2C78C0" stop-opacity="0.58"/>
+                        <stop offset="50%"  stop-color="#1C5B94" stop-opacity="0.72"/>
+                        <stop offset="100%" stop-color="#0E3E6C" stop-opacity="0.84"/>
+                    </linearGradient>
+
+                    <!-- BUILDING FACADES: slate-grey concrete, 2.5D perspective -->
+                    <linearGradient id="gBldgLMain" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#6E8594"/>
+                        <stop offset="100%" stop-color="#8EA4B0"/>
+                    </linearGradient>
+                    <linearGradient id="gBldgRMain" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#8EA4B0"/>
+                        <stop offset="100%" stop-color="#5E7888"/>
+                    </linearGradient>
+
+                    <!-- ROAD: dark charcoal asphalt, clearly distinct from sky+buildings -->
+                    <linearGradient id="gRoad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#3C4A54"/>
+                        <stop offset="100%" stop-color="#2E3A42"/>
+                    </linearGradient>
+
+                    <!-- PIPE SECTION: gunmetal engineering style -->
+                    <linearGradient id="gPipe" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#5E717C"/>
+                        <stop offset="35%"  stop-color="#8EA4B0"/>
+                        <stop offset="100%" stop-color="#3A4E58"/>
+                    </linearGradient>
+
+                    <!-- PIPE WATER FLOW: hydraulic blue -->
+                    <linearGradient id="gPipeFlow" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#2C78C0"/>
+                        <stop offset="50%"  stop-color="#4A98D8"/>
+                        <stop offset="100%" stop-color="#2C78C0"/>
+                    </linearGradient>
+
+                    <!-- SOIL: warm earth tones (not black) -->
+                    <linearGradient id="gSoilTop" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#7A6448"/>
+                        <stop offset="100%" stop-color="#5C4A30"/>
+                    </linearGradient>
+                    <linearGradient id="gSoilDeep" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#4E3E28"/>
+                        <stop offset="100%" stop-color="#3A2C1A"/>
+                    </linearGradient>
+
+                    <!-- ══════════════════════════════════════════════════
+                         UNIFIED TECHNICAL BADGE SYSTEM — Phase 2
+                         Every status pill (Drain A/B, Closed, Relocated)
+                         pulls fill from these gradients so the whole label
+                         system reads as one consistent material.
+                         Hierarchy: red=blocked/closed  green=cleared/added/relocated
+                                    blue=water measurement  orange=reference/annotation
+                         ══════════════════════════════════════════════════ -->
+                    <linearGradient id="gBadgeRed" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#C23D3D"/>
+                        <stop offset="100%" stop-color="#9E2B2B"/>
+                    </linearGradient>
+                    <linearGradient id="gBadgeGreen" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#238049"/>
+                        <stop offset="100%" stop-color="#14572E"/>
+                    </linearGradient>
+                    <linearGradient id="gBadgeBlue" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#2C78C0"/>
+                        <stop offset="100%" stop-color="#194E80"/>
+                    </linearGradient>
+
+                    <!-- Subtle badge drop-shadow — keeps pills lifted off the vault
+                         without looking like flat vector stickers -->
+                    <filter id="fBadgeShadow" x="-60%" y="-80%" width="220%" height="280%">
+                        <feDropShadow dx="0" dy="1.5" stdDeviation="1.6"
+                                      flood-color="#0A1620" flood-opacity="0.38"/>
+                    </filter>
+
+                    <!-- ══════════════════════════════════════════════════
+                         PHASE 3 — GRATE BAR + PIPE JOINT MATERIALS
+                         ══════════════════════════════════════════════════ -->
+                    <!-- Grate bar cross-section: lit from top, matches active drain state -->
+                    <linearGradient id="gGrateBarRed" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#FFC2C2"/>
+                        <stop offset="45%"  stop-color="#E8898C"/>
+                        <stop offset="100%" stop-color="#9E2B2B"/>
+                    </linearGradient>
+                    <linearGradient id="gGrateBarGreen" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#B6F2CE"/>
+                        <stop offset="45%"  stop-color="#5FBE87"/>
+                        <stop offset="100%" stop-color="#14572E"/>
+                    </linearGradient>
+                    <!-- Riveted flange collar — where a drop pipe meets the trunk, or
+                         where the trunk itself is cut at each end -->
+                    <linearGradient id="gJointCollar" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#8CA0AC"/>
+                        <stop offset="50%"  stop-color="#5E717C"/>
+                        <stop offset="100%" stop-color="#3A4E58"/>
+                    </linearGradient>
+                    <!-- Soft depth wash for distant buildings only — never touches
+                         road, water, or the underground system -->
+                    <linearGradient id="gHazeWash" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#D2E4EE" stop-opacity="0.22"/>
+                        <stop offset="100%" stop-color="#D2E4EE" stop-opacity="0.05"/>
+                    </linearGradient>
+                    <!-- Full-frame vignette — transparent over the drainage system,
+                         gently darkened toward the corners for cinematic depth -->
+                    <radialGradient id="gVignette" cx="50%" cy="56%" r="78%">
+                        <stop offset="0%"   stop-color="#050A10" stop-opacity="0"/>
+                        <stop offset="55%"  stop-color="#050A10" stop-opacity="0"/>
+                        <stop offset="100%" stop-color="#050A10" stop-opacity="0.24"/>
+                    </radialGradient>
+                    <!-- Soft blurred contact shadow — used under the human figure -->
+                    <filter id="fSoftShadow" x="-80%" y="-80%" width="260%" height="260%">
+                        <feGaussianBlur stdDeviation="2.2"/>
+                    </filter>
+
+                    <!-- ══════════════════════════════════════════════════
+                         PHASE 4 — FINAL POLISH MATERIALS
+                         Water sheen/reflection, ambient occlusion for
+                         buildings + vault, human-figure shading. Purely
+                         additive decoration layered on the locked geometry
+                         — no scenario logic, positions, or camera touched.
+                         ══════════════════════════════════════════════════ -->
+                    <!-- Glossy surface highlight riding the top of the water body -->
+                    <linearGradient id="gWaterSheen" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#FFFFFF" stop-opacity="0.42"/>
+                        <stop offset="35%"  stop-color="#EAF4FA" stop-opacity="0.16"/>
+                        <stop offset="100%" stop-color="#EAF4FA" stop-opacity="0"/>
+                    </linearGradient>
+                    <!-- Faint cool reflection streaks (sky/buildings mirrored on the surface) -->
+                    <linearGradient id="gWaterReflect" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#DCEBF4" stop-opacity="0"/>
+                        <stop offset="50%"  stop-color="#DCEBF4" stop-opacity="0.30"/>
+                        <stop offset="100%" stop-color="#DCEBF4" stop-opacity="0"/>
+                    </linearGradient>
+                    <!-- Contact ambient-occlusion for building bases meeting the street -->
+                    <linearGradient id="gBaseAO" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#0A1620" stop-opacity="0"/>
+                        <stop offset="100%" stop-color="#0A1620" stop-opacity="0.30"/>
+                    </linearGradient>
+                    <!-- Curb-line contact shadow where sidewalk meets road -->
+                    <linearGradient id="gCurbAO" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#0A1620" stop-opacity="0.26"/>
+                        <stop offset="100%" stop-color="#0A1620" stop-opacity="0"/>
+                    </linearGradient>
+                    <!-- Vault corner ambient occlusion — softens the concrete box into a
+                         real enclosed volume instead of a flat-shaded rectangle -->
+                    <radialGradient id="gVaultCornerAO" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%"   stop-color="#050A10" stop-opacity="0.32"/>
+                        <stop offset="60%"  stop-color="#050A10" stop-opacity="0.10"/>
+                        <stop offset="100%" stop-color="#050A10" stop-opacity="0"/>
+                    </radialGradient>
+                    <clipPath id="clipVaultInner">
+                        <rect x="422" y="424" width="644" height="242" rx="5"/>
+                    </clipPath>
+                    <!-- Vault ceiling rim light — soft light gradient along the top -->
+                    <linearGradient id="gVaultRim" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%"   stop-color="#8AA4B2" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#8AA4B2" stop-opacity="0"/>
+                    </linearGradient>
+                    <!-- Human figure — side-lit shading so jacket/trousers read as
+                         volumetric fabric rather than flat silhouettes -->
+                    <linearGradient id="gJacketShade" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#1E3454"/>
+                        <stop offset="55%"  stop-color="#162840"/>
+                        <stop offset="100%" stop-color="#0D1B2E"/>
+                    </linearGradient>
+                    <linearGradient id="gTrouserShade" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#2C3A4A"/>
+                        <stop offset="55%"  stop-color="#222E3C"/>
+                        <stop offset="100%" stop-color="#161E28"/>
+                    </linearGradient>
+                    <linearGradient id="gHeadShade" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%"   stop-color="#DCAE78"/>
+                        <stop offset="60%"  stop-color="#C89860"/>
+                        <stop offset="100%" stop-color="#A87A48"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- ══ 1. SKY (0–415) ══ -->
+                <rect x="0" y="0" width="1200" height="415" fill="url(#gSky)"/>
+
+                <!-- Subtle cloud shapes — not distracting, adds natural daylight feel -->
+                <ellipse cx="350" cy="70"  rx="90"  ry="22" fill="rgba(255,255,255,0.30)"/>
+                <ellipse cx="310" cy="66"  rx="55"  ry="16" fill="rgba(255,255,255,0.22)"/>
+                <ellipse cx="800" cy="55"  rx="110" ry="25" fill="rgba(255,255,255,0.28)"/>
+                <ellipse cx="760" cy="52"  rx="60"  ry="17" fill="rgba(255,255,255,0.20)"/>
+
+                <!-- ══ 2. DISTANT SKYLINE — very muted, far-field context ══ -->
+                <path d="M 452 178 L 452 158 L 476 158 L 476 146 L 506 146 L 506 178
+                         L 694 178 L 694 150 L 716 150 L 716 164 L 733 164 L 733 178 Z"
+                      fill="#8EA4B0" opacity="0.45"/>
+
+                <!-- ══ 3. LEFT BUILDING COMPLEX (2.5D perspective) ══ -->
+                <!-- Receding side face -->
+                <polygon points="0,42 480,178 480,240 0,415" fill="url(#gBldgLMain)"/>
+                <!-- Front face — noticeably darker for depth separation -->
+                <polygon points="0,42 164,88 164,415 0,415" fill="#4E6270"/>
+                <!-- Roofline cap — lighter highlight -->
+                <polygon points="0,42 164,88 150,83 0,36" fill="#A4BCc8"/>
+
+                <!-- Left windows — warm amber (lit from inside), straight grid on the front face -->
+                <g fill="#F0DC8A" opacity="0.78">
+                    <!-- front face windows: 3 even columns x 3 even rows, axis-aligned -->
+                    <rect x="20"  y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="67"  y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="114" y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="20"  y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="67"  y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="114" y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="20"  y="220" width="30" height="34" rx="1.5"/>
+                    <rect x="67"  y="220" width="30" height="34" rx="1.5"/>
+                    <rect x="114" y="220" width="30" height="34" rx="1.5"/>
+                    <!-- receding face windows: smaller, muted, evenly spaced along the perspective edge -->
+                    <rect x="196" y="184" width="22" height="16" opacity="0.6"/>
+                    <rect x="254" y="192" width="22" height="16" opacity="0.6"/>
+                    <rect x="310" y="199" width="22" height="16" opacity="0.6"/>
+                    <rect x="364" y="205" width="22" height="16" opacity="0.6"/>
+                    <rect x="416" y="211" width="20" height="14" opacity="0.6"/>
+                </g>
+
+                <!-- ══ 4. RIGHT BUILDING COMPLEX (2.5D perspective) ══ -->
+                <polygon points="1200,42 720,178 720,240 1200,415" fill="url(#gBldgRMain)"/>
+                <polygon points="1200,42 1036,88 1036,415 1200,415" fill="#3E5262"/>
+                <polygon points="1200,42 1036,88 1050,83 1200,36" fill="#96B0BC"/>
+
+                <!-- Right windows — straight grid, mirrored -->
+                <g fill="#F0DC8A" opacity="0.78">
+                    <!-- front face windows: 3 even columns x 3 even rows, axis-aligned -->
+                    <rect x="1150" y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="1103" y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="1056" y="108" width="30" height="34" rx="1.5"/>
+                    <rect x="1150" y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="1103" y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="1056" y="164" width="30" height="34" rx="1.5"/>
+                    <rect x="1150" y="220" width="30" height="34" rx="1.5"/>
+                    <rect x="1103" y="220" width="30" height="34" rx="1.5"/>
+                    <rect x="1056" y="220" width="30" height="34" rx="1.5"/>
+                    <!-- receding face windows: smaller, muted, evenly spaced along the perspective edge -->
+                    <rect x="982" y="184" width="22" height="16" opacity="0.6"/>
+                    <rect x="924" y="192" width="22" height="16" opacity="0.6"/>
+                    <rect x="868" y="199" width="22" height="16" opacity="0.6"/>
+                    <rect x="814" y="205" width="22" height="16" opacity="0.6"/>
+                    <rect x="764" y="211" width="20" height="14" opacity="0.6"/>
+                </g>
+
+                <!-- ══ ATMOSPHERIC HAZE — subtle depth wash, buildings only ══
+                     A soft cool wash over the receding + front building faces only,
+                     giving atmospheric perspective. Never touches the road, water,
+                     human figure, or the underground system below. -->
+                <polygon points="0,42 480,178 480,240 0,415"       fill="url(#gHazeWash)"/>
+                <polygon points="0,42 164,88 164,415 0,415"         fill="url(#gHazeWash)" opacity="0.6"/>
+                <polygon points="1200,42 720,178 720,240 1200,415" fill="url(#gHazeWash)"/>
+                <polygon points="1200,42 1036,88 1036,415 1200,415" fill="url(#gHazeWash)" opacity="0.6"/>
+
+                <!-- ══ PHASE 4 — building-base ambient occlusion ══
+                     Grounds each building where it meets the street; front faces only,
+                     road/water/underground system untouched. -->
+                <rect x="0"    y="345" width="164"  height="70" fill="url(#gBaseAO)"/>
+                <rect x="1036" y="345" width="164"  height="70" fill="url(#gBaseAO)"/>
+
+                <!-- ══ 5. ROAD & SIDEWALKS ══ -->
+                <!-- Charcoal road surface — clearly distinct from everything -->
+                <polygon points="480,178 720,178 1200,415 0,415" fill="url(#gRoad)"/>
+                <!-- Left sidewalk: noticeably lighter than road -->
+                <polygon points="480,178 522,178 222,415 0,415" fill="#7090A0"/>
+                <!-- Left kerb edge — bright line defines boundary -->
+                <polygon points="522,178 528,178 234,415 222,415" fill="#8CAABA"/>
+                <!-- Right sidewalk -->
+                <polygon points="720,178 678,178 978,415 1200,415" fill="#7090A0"/>
+                <!-- Right kerb edge -->
+                <polygon points="678,178 672,178 966,415 978,415" fill="#8CAABA"/>
+
+                <!-- PHASE 4 — curb contact shadows, softening sidewalk-to-road seam -->
+                <polygon points="522,178 528,178 234,415 222,415" fill="url(#gCurbAO)" opacity="0.5"/>
+                <polygon points="678,178 672,178 966,415 978,415" fill="url(#gCurbAO)" opacity="0.5" transform="scale(-1,1) translate(-1200,0)"/>
+
+                <!-- Lane centre markings — white dashed -->
+                <polygon points="597,178 603,178 605,204 595,204" fill="#FFFFFF" opacity="0.55"/>
+                <polygon points="594,228 606,228 608,268 592,268" fill="#FFFFFF" opacity="0.55"/>
+                <polygon points="590,294 610,294 613,342 587,342" fill="#FFFFFF" opacity="0.55"/>
+                <polygon points="582,372 618,372 622,415 578,415" fill="#FFFFFF" opacity="0.55"/>
+
+                <!-- ══ 6. STREET TREES ══ -->
+                <!-- Left near -->
+                <rect x="428" y="236" width="6" height="21" fill="#4A3010"/>
+                <ellipse cx="431" cy="226" rx="16" ry="12" fill="#3A5C2E"/>
+                <ellipse cx="431" cy="220" rx="11" ry="9"  fill="#4E7840"/>
+                <!-- Left far -->
+                <rect x="288" y="316" width="11" height="36" fill="#4A3010"/>
+                <ellipse cx="293" cy="297" rx="28" ry="22" fill="#2E4E24"/>
+                <ellipse cx="293" cy="287" rx="20" ry="16" fill="#3A5C2E"/>
+                <!-- Right near -->
+                <rect x="758" y="236" width="6" height="21" fill="#4A3010"/>
+                <ellipse cx="761" cy="226" rx="16" ry="12" fill="#3A5C2E"/>
+                <ellipse cx="761" cy="220" rx="11" ry="9"  fill="#4E7840"/>
+                <!-- Right far -->
+                <rect x="888" y="316" width="11" height="36" fill="#4A3010"/>
+                <ellipse cx="893" cy="297" rx="28" ry="22" fill="#2E4E24"/>
+                <ellipse cx="893" cy="287" rx="20" ry="16" fill="#3A5C2E"/>
+
+                <!-- ══ 7. HUMAN SCALE REFERENCE FIGURE ══
+                     translate(358,235) → feet at absolute Y=409
+                     Figure height = 174px across viewBox
+                     Chosen for HIGH CONTRAST: dark jacket, dark trousers
+                     Warm skin head stays visible above all water levels
+                     Dark clothing remains a distinct shape through translucent water -->
+                <g id="humanScaleGroup" transform="translate(358, 235)">
+                    <!-- Ground shadow — softened + slightly stronger for better grounding -->
+                    <ellipse cx="20" cy="173" rx="18" ry="5.5" fill="#0F1820" opacity="0.30" filter="url(#fSoftShadow)"/>
+
+                    <!-- HEAD — warm skin, side-lit gradient + rim light so it reads as
+                         a rounded form immediately, high contrast against buildings/sky -->
+                    <circle  cx="20" cy="13"  r="11" fill="url(#gHeadShade)"/>
+                    <path d="M 10.5 6 A 11 11 0 0 1 12 3.5" fill="none" stroke="#F0D8B0" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+                    <!-- hair -->
+                    <path d="M 10 8 Q 20 0 30 8" fill="#2A1808" stroke="none"/>
+
+                    <!-- NECK -->
+                    <rect x="17" y="23" width="6" height="8" fill="#B07840"/>
+
+                    <!-- TORSO — dark navy professional jacket, side-lit for volume
+                         Stays clearly visible as a dark shape even underwater -->
+                    <path d="M 6 31 L 34 31 L 32 90 L 8 90 Z" fill="url(#gJacketShade)"/>
+                    <!-- shoulder highlight -->
+                    <path d="M 8 31 L 15 31 L 13.5 40 L 8.5 40 Z" fill="#2C4868" opacity="0.55"/>
+
+                    <!-- COLLAR / LAPEL — tiny detail, white shirt -->
+                    <polygon points="17,31 20,38 20,31" fill="#E8E4DC" opacity="0.80"/>
+                    <polygon points="23,31 20,38 20,31" fill="#E8E4DC" opacity="0.80"/>
+
+                    <!-- ARMS -->
+                    <path d="M 6 31 L 0 70 L 6 72 L 10 34 Z"  fill="#102030"/>
+                    <path d="M 34 31 L 40 70 L 34 72 L 30 34 Z" fill="#182838"/>
+
+                    <!-- BELT LINE -->
+                    <rect x="8" y="90" width="24" height="5" fill="#0C1820"/>
+
+                    <!-- TROUSERS — dark charcoal, side-lit gradient, high contrast against grey road -->
+                    <path d="M 8 95 L 18 95 L 17 168 L 10 168 Z" fill="url(#gTrouserShade)"/>
+                    <path d="M 22 95 L 32 95 L 31 168 L 23 168 Z" fill="url(#gTrouserShade)"/>
+
+                    <!-- SHOES -->
+                    <path d="M 7 168 L 18 168 L 18 174 L 5 174 Z"  fill="#0C1820"/>
+                    <path d="M 22 168 L 33 168 L 35 174 L 22 174 Z" fill="#0C1820"/>
+                </g>
+
+                <!-- ══ 8. WATER DEPTH RULER ══
+                     The entire ruler sits on a frosted white backing panel
+                     so labels are ALWAYS legible — even when fully submerged.
+                     The backing is outside the water rect's z-order (renders after water),
+                     so it floats above the water surface visually. -->
+
+                <!-- Water depth ruler group — rendered AFTER water (later in SVG) so it's on top -->
+                <!-- We define this here, but the frosted panel is drawn later -->
+                <!-- ruler tick and label constants — all relative to translate(178, 235) -->
+                <!--
+                    CHEST     Y+35  → absolute 270  (scenario 0 waterY)
+                    WAIST     Y+68  → absolute 303  (scenario 1 waterY)
+                    STOMACH   Y+90  → absolute 325  (scenario 2 waterY)
+                    KNEE      Y+125 → absolute 360  (scenario 3 waterY)
+                    LOWER LEG Y+150 → absolute 385  (scenario 4 waterY)
+                -->
+
+                <!-- ══ 9. FLOODWATER OVERLAY ══
+                     Semi-translucent: road + human figure remain visible beneath
+                     Rendered before the ruler so ruler labels always appear on top -->
+                <g id="floodWaterGroup">
+                    <rect id="waterRect"
+                          x="0" y="270" width="1200" height="145"
+                          fill="url(#gWater)"
+                          style="transition: y 0.55s cubic-bezier(0.4,0,0.2,1),
+                                             height 0.55s cubic-bezier(0.4,0,0.2,1);"/>
+                    <!-- Wave surface -->
+                    <g id="waterWaveLine"
+                       transform="translate(0, 270)"
+                       style="transition: transform 0.55s cubic-bezier(0.4,0,0.2,1);">
+                        <path d="M -50 0 Q -25 -6 0 0 T 50 0 Q 75 -6 100 0 T 150 0
+                                 Q 175 -6 200 0 T 250 0 Q 275 -6 300 0 T 350 0
+                                 Q 375 -6 400 0 T 450 0 Q 475 -6 500 0 T 550 0
+                                 Q 575 -6 600 0 T 650 0 Q 675 -6 700 0 T 750 0
+                                 Q 775 -6 800 0 T 850 0 Q 875 -6 900 0 T 950 0
+                                 Q 975 -6 1000 0 T 1050 0 Q 1075 -6 1100 0 T 1150 0
+                                 Q 1175 -6 1200 0 T 1250 0"
+                              fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="2"
+                              class="anim-wave"/>
+                        <!-- Secondary, subtler wave below -->
+                        <path d="M -30 8 Q -5 3 20 8 T 70 8 Q 95 3 120 8 T 170 8
+                                 Q 195 3 220 8 T 270 8 Q 295 3 320 8 T 370 8
+                                 Q 395 3 420 8 T 470 8 Q 495 3 520 8 T 570 8
+                                 Q 595 3 620 8 T 670 8 Q 695 3 720 8 T 770 8
+                                 Q 795 3 820 8 T 870 8 Q 895 3 920 8 T 970 8
+                                 Q 995 3 1020 8 T 1070 8 Q 1095 3 1120 8 T 1170 8 T 1220 8"
+                              fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"
+                              class="anim-wave"/>
+
+                        <!-- PHASE 4 — glossy surface sheen: rides the top of the water
+                             body via the same transform, gives depth to the translucent
+                             blue fill without touching the y/height animation logic -->
+                        <rect x="-50" y="0" width="1300" height="34" fill="url(#gWaterSheen)" pointer-events="none"/>
+                        <!-- Soft mirrored reflection streaks — faint, restrained -->
+                        <rect x="60"  y="4" width="220" height="5" rx="2.5" fill="url(#gWaterReflect)" opacity="0.7"/>
+                        <rect x="430" y="7" width="300" height="4" rx="2"   fill="url(#gWaterReflect)" opacity="0.55"/>
+                        <rect x="840" y="3" width="260" height="5" rx="2.5" fill="url(#gWaterReflect)" opacity="0.6"/>
+                    </g>
+                </g>
+
+                <!-- ══ 8 (continued). DEPTH RULER — rendered AFTER water so it always floats on top ══ -->
+                <g id="waterDepthRuler" transform="translate(178, 235)">
+                    <!-- FROSTED PANEL — always sits above the water, keeps labels legible -->
+                    <rect x="4" y="26" width="154" height="168" rx="6"
+                          fill="rgba(255,255,255,0.86)"
+                          stroke="rgba(160,190,210,0.55)" stroke-width="1"/>
+
+                    <!-- Vertical guide line -->
+                    <line x1="120" y1="35" x2="120" y2="165"
+                          stroke="#1C5B94" stroke-width="1.5"
+                          stroke-dasharray="3 4" opacity="0.55"/>
+
+                    <!-- Tick + Label: CHEST — Y+35 → abs 270 -->
+                    <line x1="112" y1="35" x2="128" y2="35" stroke="#1C5B94" stroke-width="2"/>
+                    <text x="108" y="40" font-size="10.5" font-weight="800"
+                          font-family="Arial,sans-serif" fill="#1A232C" text-anchor="end">CHEST</text>
+
+                    <!-- Tick + Label: WAIST — Y+68 → abs 303 -->
+                    <line x1="112" y1="68" x2="128" y2="68" stroke="#1C5B94" stroke-width="2"/>
+                    <text x="108" y="73" font-size="10.5" font-weight="800"
+                          font-family="Arial,sans-serif" fill="#1A232C" text-anchor="end">WAIST</text>
+
+                    <!-- Tick + Label: STOMACH — Y+90 → abs 325 -->
+                    <line x1="112" y1="90" x2="128" y2="90" stroke="#1C5B94" stroke-width="2"/>
+                    <text x="108" y="95" font-size="10.5" font-weight="800"
+                          font-family="Arial,sans-serif" fill="#1A232C" text-anchor="end">STOMACH</text>
+
+                    <!-- Tick + Label: KNEE — Y+125 → abs 360 -->
+                    <line x1="112" y1="125" x2="128" y2="125" stroke="#1C5B94" stroke-width="2"/>
+                    <text x="108" y="130" font-size="10.5" font-weight="800"
+                          font-family="Arial,sans-serif" fill="#1A232C" text-anchor="end">KNEE</text>
+
+                    <!-- Tick + Label: LOWER LEG — Y+150 → abs 385 -->
+                    <line x1="112" y1="150" x2="128" y2="150" stroke="#1C5B94" stroke-width="2"/>
+                    <text x="108" y="155" font-size="10.5" font-weight="800"
+                          font-family="Arial,sans-serif" fill="#1A232C" text-anchor="end">LOWER LEG</text>
+
+                    <!-- Active level pointer — solid blue pill, always on top of water
+                         Unified badge system: gBadgeBlue fill + fBadgeShadow, rx=5,
+                         width sized to fit the longest state ("LOWER LEG LEVEL") so the
+                         pill never resizes as scenarios change. -->
+                    <g id="rulerActivePointer"
+                       transform="translate(128, 35)"
+                       style="transition: transform 0.55s cubic-bezier(0.4,0,0.2,1);"
+                       filter="url(#fBadgeShadow)">
+                        <!-- Arrow pointing left toward ruler line -->
+                        <polygon points="0,0 12,-6 12,6" fill="#1C5B94"/>
+                        <!-- Label pill -->
+                        <rect x="12" y="-11" width="118" height="22" rx="5"
+                              fill="url(#gBadgeBlue)" stroke="#123E64" stroke-width="1"/>
+                        <text id="rulerPointerText" x="71" y="4"
+                              font-size="9.5" font-weight="800" fill="#FFFFFF"
+                              letter-spacing="0.03em"
+                              text-anchor="middle" font-family="Arial,sans-serif">CHEST LEVEL</text>
+                    </g>
+                </g>
+
+                <!-- ══ 10. UNDERGROUND CUTAWAY — Y 415–675 ══
+                     DESIGN INTENT: professional engineering section diagram.
+                     Warm earth tones (not black). Clean concrete vault.
+                     Clear pipe hierarchy. Minimal decoration.
+                     The section cut line at Y=413 is visually crisp. -->
+
+                <!-- TOPSOIL band — thin -->
+                <rect x="0" y="413" width="1200" height="10" fill="#8C7050"/>
+                <!-- SUB-SOIL body -->
+                <rect x="0" y="423" width="1200" height="252" fill="url(#gSoilTop)"/>
+                <!-- Deeper stratum — subtle tone shift shows depth -->
+                <rect x="0" y="500" width="1200" height="175" fill="url(#gSoilDeep)"/>
+                <!-- Ground surface edge — sharp coping line -->
+                <rect x="0" y="410" width="1200" height="4" fill="#A08050"/>
+
+                <!-- CONCRETE VAULT CHAMBER
+                     Outer shell: reinforced concrete grey -->
+                <rect x="416" y="418" width="656" height="254" fill="#3E5060" rx="7"/>
+                <!-- Inner chamber — slightly lighter, shows void -->
+                <rect x="422" y="424" width="644" height="242" fill="#2E3E4C" rx="5"/>
+                <!-- Vault ceiling highlight — concrete surface detail -->
+                <rect x="422" y="424" width="644" height="5"   fill="#566A76" rx="3"/>
+                <!-- Vault ceiling rim light — soft glow reinforcing the highlight above -->
+                <rect x="422" y="424" width="644" height="16"  fill="url(#gVaultRim)"/>
+                <!-- Vault floor — slightly lighter than walls -->
+                <rect x="422" y="658" width="644" height="8"   fill="#485A68"/>
+
+                <!-- PHASE 4 — vault corner ambient occlusion, reads the chamber as a
+                     real enclosed volume rather than a flat-shaded box. Clipped to the
+                     inner chamber rect so it never spills onto the concrete shell/soil. -->
+                <g clip-path="url(#clipVaultInner)">
+                    <ellipse cx="422"  cy="424" rx="110" ry="80" fill="url(#gVaultCornerAO)"/>
+                    <ellipse cx="1066" cy="424" rx="110" ry="80" fill="url(#gVaultCornerAO)"/>
+                    <ellipse cx="422"  cy="666" rx="110" ry="80" fill="url(#gVaultCornerAO)"/>
+                    <ellipse cx="1066" cy="666" rx="110" ry="80" fill="url(#gVaultCornerAO)"/>
+                </g>
+
+                <!-- Engineering section crosshatch on vault walls (subtle) -->
+                <line x1="416" y1="418" x2="422" y2="418" stroke="#566A76" stroke-width="1"/>
+                <line x1="416" y1="672" x2="422" y2="672" stroke="#566A76" stroke-width="1"/>
+                <line x1="1066" y1="418" x2="1072" y2="418" stroke="#566A76" stroke-width="1"/>
+
+                <!-- PHASE 4 FIX — Vault chamber title, top-right corner. This slice of
+                     the vault (X≈920–1066 at catch-basin height) is clear of every
+                     drain box, badge, and the relocation/closed marker in all five
+                     scenarios, so the title reads as a fixed section-drawing header
+                     instead of getting covered by whichever drain renders last. -->
+                <text x="1058" y="446" font-size="9.5" font-weight="700"
+                      font-family="Arial,sans-serif" fill="#7E96A3"
+                      text-anchor="end" letter-spacing="0.07em">CONCRETE VAULT</text>
+                <text x="1058" y="460" font-size="9.5" font-weight="700"
+                      font-family="Arial,sans-serif" fill="#7E96A3"
+                      text-anchor="end" letter-spacing="0.07em">DRAINAGE CHAMBER</text>
+
+                <!-- MAIN TRUNK PIPE (horizontal) — Y=562–618 -->
+                <!-- PHASE 4 — soft contact shadow grounding the pipe against the floor -->
+                <ellipse cx="744" cy="620" rx="310" ry="7" fill="#050A10" opacity="0.28" filter="url(#fSoftShadow)"/>
+                <!-- Outer pipe wall -->
+                <rect x="440" y="560" width="608" height="56" fill="url(#gPipe)" rx="7"/>
+                <!-- Pipe bore — interior -->
+                <rect x="440" y="567" width="608" height="42" fill="#233040"/>
+                <!-- Water flowing through bore -->
+                <rect x="440" y="572" width="608" height="32" fill="url(#gPipeFlow)" opacity="0.90"/>
+                <!-- Flow direction animation -->
+                <line x1="454" y1="588" x2="1036" y2="588"
+                      stroke="rgba(255,255,255,0.36)" stroke-width="3"
+                      class="anim-flow"/>
+
+                <!-- Pipe label — below -->
+                <text x="744" y="635" font-size="9" font-weight="700"
+                      font-family="Arial,sans-serif" fill="#6E8898"
+                      text-anchor="middle" letter-spacing="0.06em">MAIN OUTFALL TRUNK PIPE — HYDRAULIC CONVEYANCE</text>
+
+                <!-- Section cut hatch marks + riveted end-cap flanges at pipe ends -->
+                <line x1="440" y1="560" x2="440" y2="616" stroke="#6E8898" stroke-width="2"/>
+                <line x1="1048" y1="560" x2="1048" y2="616" stroke="#6E8898" stroke-width="2"/>
+                <g transform="translate(440, 588)">
+                    <rect x="-4" y="-30" width="8" height="60" rx="2.5"
+                          fill="url(#gJointCollar)" stroke="#233040" stroke-width="1"/>
+                    <circle cx="0" cy="-19" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="-6.5" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="6.5" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="19" r="1.3" fill="#152128"/>
+                    <line x1="-2" y1="-28" x2="-2" y2="28" stroke="rgba(255,255,255,0.28)" stroke-width="0.9"/>
+                </g>
+                <g transform="translate(1048, 588)">
+                    <rect x="-4" y="-30" width="8" height="60" rx="2.5"
+                          fill="url(#gJointCollar)" stroke="#233040" stroke-width="1"/>
+                    <circle cx="0" cy="-19" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="-6.5" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="6.5" r="1.3" fill="#152128"/>
+                    <circle cx="0" cy="19" r="1.3" fill="#152128"/>
+                    <line x1="-2" y1="-28" x2="-2" y2="28" stroke="rgba(255,255,255,0.28)" stroke-width="0.9"/>
+                </g>
+
+                <!-- ══ DRAIN A — ORIGINAL POSITION (X≈521) ══ -->
+                <g id="drainA_Original_Group" style="transition: opacity 0.45s ease;">
+
+                    <!-- Vertical drop pipe -->
+                    <rect x="507" y="450" width="28" height="114" fill="url(#gPipe)"/>
+                    <!-- Pipe bore interior -->
+                    <rect x="512" y="450" width="18" height="114" fill="#233040"/>
+                    <!-- Water in pipe -->
+                    <rect id="drainA_orig_pipeWater" x="512" y="450" width="18" height="114" fill="url(#gPipeFlow)" opacity="0.90"/>
+                    <!-- Flow animation -->
+                    <line x1="521" y1="450" x2="521" y2="562"
+                          stroke="rgba(255,255,255,0.36)" stroke-width="2"
+                          class="anim-flow"/>
+
+                    <!-- Riveted flange collar — drop pipe meets the trunk -->
+                    <g transform="translate(521, 562)">
+                        <rect x="-20" y="-7" width="40" height="14" rx="4"
+                              fill="url(#gJointCollar)" stroke="#233040" stroke-width="1"/>
+                        <circle cx="-13" cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="-4"  cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="4"   cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="13"  cy="0" r="1.4" fill="#152128"/>
+                        <line x1="-18" y1="-5.5" x2="18" y2="-5.5" stroke="rgba(255,255,255,0.30)" stroke-width="0.9"/>
+                    </g>
+
+                    <!-- CATCH BASIN BOX — coloured by state (JS changes fill) -->
+                    <rect id="drainA_orig_box" x="492" y="418" width="58" height="38"
+                          fill="#B03030" rx="4" stroke="#7A1A1A" stroke-width="1.5"/>
+                    <!-- Grate surface -->
+                    <rect id="drainA_orig_grate" x="494" y="412" width="54" height="9"
+                          fill="#661414" rx="2"/>
+                    <!-- Recessed inner shadow along the top lip of the grate housing -->
+                    <line x1="495" y1="413" x2="547" y2="413" stroke="#0A0404" stroke-width="0.8" opacity="0.5"/>
+                    <!-- Grate bars — beveled rounded bars (rounded metal rod cross-section,
+                         lit from top). Colour switches red/green via JS with the drain state. -->
+                    <g id="drainA_orig_bars">
+                        <rect x="501.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarRed)"/>
+                        <rect x="510.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarRed)"/>
+                        <rect x="519.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarRed)"/>
+                        <rect x="528.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarRed)"/>
+                        <rect x="537.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarRed)"/>
+                        <!-- specular top glints -->
+                        <line x1="503" y1="413.2" x2="503" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                        <line x1="512" y1="413.2" x2="512" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                        <line x1="521" y1="413.2" x2="521" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                        <line x1="530" y1="413.2" x2="530" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                        <line x1="539" y1="413.2" x2="539" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    </g>
+
+                    <!-- BLOCKAGE GRAPHIC (opacity controlled by JS) -->
+                    <g id="drainA_blockageGraphic" opacity="1">
+                        <ellipse cx="512" cy="432" rx="8" ry="5.5" fill="#5C3010"/>
+                        <ellipse cx="527" cy="435" rx="7" ry="5"   fill="#3E2008"/>
+                        <ellipse cx="521" cy="443" rx="6" ry="4"   fill="#5C3010"/>
+                        <!-- Blockage tag — secondary tier: light tinted chip (not a solid
+                             pill) so it reads as a sub-annotation beneath the primary
+                             DRAIN A status badge, while still following the red=blocked
+                             hierarchy and the same corner-radius/font system. -->
+                        <rect x="467" y="461" width="108" height="18" rx="5"
+                              fill="rgba(251,236,236,0.95)" stroke="#D9A0A0" stroke-width="1"/>
+                        <text x="521" y="474" font-size="9.5" font-weight="800"
+                              font-family="Arial,sans-serif" fill="#B03030"
+                              letter-spacing="0.03em"
+                              text-anchor="middle">BLOCKED — 40%</text>
+                    </g>
+
+                    <!-- DRAIN A LABEL BADGE — unified pill: fixed width sized to the
+                         widest state text ("DRAIN A — BLOCKED 40%") so the badge never
+                         changes size between states, only colour + copy. Leader line
+                         anchors it visually to the catch-basin grate below. -->
+                    <g id="drainA_orig_badge" transform="translate(521, 393)" filter="url(#fBadgeShadow)">
+                        <line x1="0" y1="10" x2="0" y2="19" id="drainA_badge_leader" stroke="#9E2B2B" stroke-width="1.5"/>
+                        <circle cx="0" cy="19" r="1.8" id="drainA_badge_dot" fill="#9E2B2B"/>
+                        <rect x="-90" y="-11" width="180" height="22" rx="5"
+                              id="drainA_badge_bg" fill="url(#gBadgeRed)" stroke="#7A1A1A" stroke-width="1"/>
+                        <text x="0" y="4" font-size="10.5" font-weight="800"
+                              letter-spacing="0.03em"
+                              font-family="Arial,sans-serif" fill="#FFFFFF"
+                              text-anchor="middle" id="drainA_badge_txt">DRAIN A — BLOCKED</text>
+                    </g>
+                </g>
+
+                <!-- ══ DRAIN A — RELOCATED (X≈721) ══ -->
+                <g id="drainA_Relocated_Group" opacity="0" style="transition: opacity 0.45s ease;">
+                    <rect x="707" y="450" width="28" height="114" fill="url(#gPipe)"/>
+                    <rect x="712" y="450" width="18" height="114" fill="#233040"/>
+                    <rect x="712" y="450" width="18" height="114" fill="url(#gPipeFlow)" opacity="0.90"/>
+                    <line x1="721" y1="450" x2="721" y2="562"
+                          stroke="rgba(255,255,255,0.36)" stroke-width="2"
+                          class="anim-flow"/>
+
+                    <!-- Riveted flange collar — drop pipe meets the trunk -->
+                    <g transform="translate(721, 562)">
+                        <rect x="-20" y="-7" width="40" height="14" rx="4"
+                              fill="url(#gJointCollar)" stroke="#233040" stroke-width="1"/>
+                        <circle cx="-13" cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="-4"  cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="4"   cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="13"  cy="0" r="1.4" fill="#152128"/>
+                        <line x1="-18" y1="-5.5" x2="18" y2="-5.5" stroke="rgba(255,255,255,0.30)" stroke-width="0.9"/>
+                    </g>
+
+                    <rect x="692" y="418" width="58" height="38"
+                          fill="#1B6B3A" rx="4" stroke="#0E4425" stroke-width="1.5"/>
+                    <rect x="694" y="412" width="54" height="9"
+                          fill="#0A3018" rx="2"/>
+                    <line x1="695" y1="413" x2="747" y2="413" stroke="#040E08" stroke-width="0.8" opacity="0.5"/>
+                    <!-- Grate bars — beveled rounded bars, permanently green (relocated = good state) -->
+                    <rect x="701.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="710.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="719.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="728.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="737.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <line x1="703" y1="413.2" x2="703" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="712" y1="413.2" x2="712" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="721" y1="413.2" x2="721" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="730" y1="413.2" x2="730" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="739" y1="413.2" x2="739" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+
+                    <g transform="translate(721, 393)" filter="url(#fBadgeShadow)">
+                        <line x1="0" y1="10" x2="0" y2="19" stroke="#14572E" stroke-width="1.5"/>
+                        <circle cx="0" cy="19" r="1.8" fill="#14572E"/>
+                        <rect x="-86" y="-11" width="172" height="22" rx="5"
+                              fill="url(#gBadgeGreen)" stroke="#0E4425" stroke-width="1"/>
+                        <text x="0" y="4" font-size="10.5" font-weight="800"
+                              letter-spacing="0.03em"
+                              font-family="Arial,sans-serif" fill="#FFFFFF"
+                              text-anchor="middle">DRAIN A — RELOCATED</text>
+                    </g>
+                </g>
+
+                <!-- ══ DRAIN B — ADDED (X≈891) ══ -->
+                <g id="drainB_Group" opacity="0" style="transition: opacity 0.45s ease;">
+                    <rect x="877" y="450" width="28" height="114" fill="url(#gPipe)"/>
+                    <rect x="882" y="450" width="18" height="114" fill="#233040"/>
+                    <rect x="882" y="450" width="18" height="114" fill="url(#gPipeFlow)" opacity="0.90"/>
+                    <line x1="891" y1="450" x2="891" y2="562"
+                          stroke="rgba(255,255,255,0.36)" stroke-width="2"
+                          class="anim-flow"/>
+
+                    <!-- Riveted flange collar — drop pipe meets the trunk -->
+                    <g transform="translate(891, 562)">
+                        <rect x="-20" y="-7" width="40" height="14" rx="4"
+                              fill="url(#gJointCollar)" stroke="#233040" stroke-width="1"/>
+                        <circle cx="-13" cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="-4"  cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="4"   cy="0" r="1.4" fill="#152128"/>
+                        <circle cx="13"  cy="0" r="1.4" fill="#152128"/>
+                        <line x1="-18" y1="-5.5" x2="18" y2="-5.5" stroke="rgba(255,255,255,0.30)" stroke-width="0.9"/>
+                    </g>
+
+                    <rect x="862" y="418" width="58" height="38"
+                          fill="#1B6B3A" rx="4" stroke="#0E4425" stroke-width="1.5"/>
+                    <rect x="864" y="412" width="54" height="9"
+                          fill="#0A3018" rx="2"/>
+                    <line x1="865" y1="413" x2="917" y2="413" stroke="#040E08" stroke-width="0.8" opacity="0.5"/>
+                    <!-- Grate bars — beveled rounded bars, permanently green (added = good state) -->
+                    <rect x="871.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="880.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="889.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="898.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <rect x="907.7" y="412.5" width="2.6" height="8" rx="1" fill="url(#gGrateBarGreen)"/>
+                    <line x1="873" y1="413.2" x2="873" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="882" y1="413.2" x2="882" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="891" y1="413.2" x2="891" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="900" y1="413.2" x2="900" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+                    <line x1="909" y1="413.2" x2="909" y2="415" stroke="rgba(255,255,255,0.6)" stroke-width="0.9" stroke-linecap="round"/>
+
+                    <g transform="translate(891, 393)" filter="url(#fBadgeShadow)">
+                        <line x1="0" y1="10" x2="0" y2="19" stroke="#14572E" stroke-width="1.5"/>
+                        <circle cx="0" cy="19" r="1.8" fill="#14572E"/>
+                        <rect x="-72" y="-11" width="144" height="22" rx="5"
+                              fill="url(#gBadgeGreen)" stroke="#0E4425" stroke-width="1"/>
+                        <text x="0" y="4" font-size="10.5" font-weight="800"
+                              letter-spacing="0.03em"
+                              font-family="Arial,sans-serif" fill="#FFFFFF"
+                              text-anchor="middle">DRAIN B — ADDED</text>
+                    </g>
+                </g>
+
+                <!-- ══ RELOCATION ARC + CLOSED MARKER ══ -->
+                <g id="relocationArcGroup" opacity="0" style="transition: opacity 0.45s ease;">
+                    <!-- Dashed arc: old position → new position -->
+                    <path d="M 521 390 Q 621 330 721 390"
+                          fill="none" stroke="#C07A18" stroke-width="2.5"
+                          stroke-dasharray="8 5"/>
+                    <!-- Arrowhead at new position -->
+                    <polygon points="716,386 727,391 718,398" fill="#C07A18"/>
+
+                    <!-- X overlay on old location -->
+                    <g transform="translate(521, 418)">
+                        <rect x="-30" y="-4" width="60" height="40"
+                              fill="rgba(30,40,50,0.86)" rx="4"/>
+                        <line x1="-17" y1="6"  x2="17" y2="32"
+                              stroke="#E06060" stroke-width="4" stroke-linecap="round"/>
+                        <line x1="17"  y1="6"  x2="-17" y2="32"
+                              stroke="#E06060" stroke-width="4" stroke-linecap="round"/>
+                    </g>
+                    <!-- Closed badge -->
+                    <g transform="translate(521, 393)" filter="url(#fBadgeShadow)">
+                        <line x1="0" y1="10" x2="0" y2="19" stroke="#9E2B2B" stroke-width="1.5"/>
+                        <circle cx="0" cy="19" r="1.8" fill="#9E2B2B"/>
+                        <rect x="-95" y="-11" width="190" height="22" rx="5"
+                              fill="url(#gBadgeRed)" stroke="#7A1A1A" stroke-width="1"/>
+                        <text x="0" y="4" font-size="10.5" font-weight="800"
+                              letter-spacing="0.03em"
+                              font-family="Arial,sans-serif" fill="#FFFFFF"
+                              text-anchor="middle">OLD LOCATION — CLOSED</text>
+                    </g>
+                </g>
+
+                <!-- ══ ENGINEERING DIMENSION LINE — left edge of underground ══
+                     Reinforces this is a technical section drawing -->
+                <line x1="396" y1="413" x2="396" y2="618" stroke="#6E8898" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+                <line x1="390" y1="413" x2="402" y2="413" stroke="#6E8898" stroke-width="1.5" opacity="0.55"/>
+                <line x1="390" y1="618" x2="402" y2="618" stroke="#6E8898" stroke-width="1.5" opacity="0.55"/>
+                <text x="384" y="520" font-size="9.5" font-weight="700"
+                      font-family="Arial,sans-serif" fill="#6E8898"
+                      text-anchor="middle" transform="rotate(-90 384 520)"
+                      letter-spacing="0.06em">SUBSURFACE</text>
+
+                <!-- GROUND LEVEL LABEL -->
+                <text x="1070" y="408" font-size="9.5" font-weight="700"
+                      font-family="Arial,sans-serif" fill="#A08050"
+                      text-anchor="end" letter-spacing="0.06em">GROUND LEVEL ▼</text>
+
+                <!-- ══ ATMOSPHERIC VIGNETTE — full-frame, painted last ══
+                     Fully transparent over the drainage system and centre of frame;
+                     only gently darkens the far corners for cinematic depth.
+                     pointer-events disabled so it never blocks interaction. -->
+                <rect x="0" y="0" width="1200" height="675" fill="url(#gVignette)" pointer-events="none"/>
+
+            </svg><!-- end SVG -->
+        </main>
+
+        <!-- ═══════════════════════════════════════════
+             LEGEND
+             ═══════════════════════════════════════════ -->
+        <div class="card legend-bar">
+            <div class="legend-item">
+                <span class="leg-sw leg-water"></span>Flood Water
+            </div>
+            <div class="legend-item">
+                <span class="leg-sw leg-open"></span>Open / Active Drain
+            </div>
+            <div class="legend-item">
+                <span class="leg-sw leg-blocked"></span>Blocked Drain (40%)
+            </div>
+            <div class="legend-item">
+                <span class="leg-sw leg-reloc"></span>Relocated Drain
+            </div>
+            <div class="legend-item">
+                <span class="leg-sw leg-closed"></span>Closed Location
+            </div>
+            <div class="legend-item" style="margin-left:14px; color:var(--c-text-lo); font-size:0.70rem;">
+                Human silhouette = 1.75 m scale reference
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════════
+             COMPARISON CHART + KEY INSIGHTS
+             ═══════════════════════════════════════════ -->
+        <section class="bottom-grid">
+
+            <div class="card chart-card">
+                <div class="section-label">
+                    <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                    Comparative Flood Depth Reduction — Five Intervention Scenarios
+                </div>
+                <div class="chart-stage" id="chartStage">
+                    <div class="chart-y-labels">
+                        <span>Chest</span>
+                        <span>Waist</span>
+                        <span>Stomach</span>
+                        <span>Knee</span>
+                        <span>Lower Leg</span>
+                    </div>
+                    <!-- JS renders chart columns -->
+                </div>
+            </div>
+
+            <div class="side-stack">
+                <div class="insight-card">
+                    <div class="insight-icon">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                    </div>
+                    <div class="insight-content">
+                        <h4>Key Engineering Insight</h4>
+                        <p id="insightText">Relocating Drain A and adding Drain B produces the largest flood depth reduction (45%), safely lowering floodwaters from chest level to lower leg level.</p>
+                    </div>
+                </div>
+
+                <div class="disclaimer-card">
+                    <svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <div class="disclaimer-txt">Illustrative Values — Not a certified hydrodynamic model</div>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- end .app-wrapper -->
+
+    <div class="toast" id="toast">Exported successfully.</div>
+    <canvas id="exportCanvas" style="display:none;"></canvas>
+
+    <!-- ═══════════════════════════════════════════════════════
+         JAVASCRIPT ENGINE — PRESERVED EXACTLY AS AUTHORED
+         Scenarios · state machine · SVG transitions · export
+         ═══════════════════════════════════════════════════════ -->
+    <script>
+        /**
+         * FLOODOPS DATA ENGINE — single source of truth for all scenarios
+         */
+        const SCENARIOS = [
+            {
+                id: 0,
+                title: "BASELINE",
+                subtitle: "Drain A: 40% blocked",
+                desc: "Drain A is 40% blocked. Drain B is absent.",
+                reductionPct: 0,
+                capacity: "140 L/s",
+                risk: "CRITICAL",
+                riskColor: "var(--c-red)",
+                waterDepthLabel: "CHEST",
+                waterY: 270, waterHeight: 145,
+                rulerPointerY: 35,
+                drainA_state: "blocked",
+                drainB_state: "absent",
+                insight: "Baseline scenario: severe flooding to chest level due to 40% debris blockage in Drain A and absence of secondary drainage."
+            },
+            {
+                id: 1,
+                title: "CLEAR DRAIN A",
+                subtitle: "Drain A cleared (0% blockage)",
+                desc: "Drain A cleared from 40% blockage to 0%. Drain B absent.",
+                reductionPct: 30,
+                capacity: "320 L/s",
+                risk: "HIGH",
+                riskColor: "var(--c-amber)",
+                waterDepthLabel: "WAIST",
+                waterY: 303, waterHeight: 112,
+                rulerPointerY: 68,
+                drainA_state: "open",
+                drainB_state: "absent",
+                insight: "Clearing Drain A blockage achieves a 30% flood reduction, lowering water from chest to waist level without additional infrastructure."
+            },
+            {
+                id: 2,
+                title: "CLEAR A + ADD B",
+                subtitle: "Drain A cleared, Drain B added",
+                desc: "Drain A cleared. Drain B added alongside.",
+                reductionPct: 35,
+                capacity: "390 L/s",
+                risk: "MODERATE",
+                riskColor: "var(--c-amber)",
+                waterDepthLabel: "STOMACH",
+                waterY: 325, waterHeight: 90,
+                rulerPointerY: 90,
+                drainA_state: "open",
+                drainB_state: "added",
+                insight: "Adding Drain B alongside the cleared Drain A increases conveyance capacity, bringing water down to stomach level (35% total reduction)."
+            },
+            {
+                id: 3,
+                title: "RELOCATE DRAIN A",
+                subtitle: "Drain A relocated to optimal position",
+                desc: "Drain A relocated to optimal hydraulic position. Old location closed. Drain B absent.",
+                reductionPct: 40,
+                capacity: "430 L/s",
+                risk: "LOW",
+                riskColor: "var(--c-green)",
+                waterDepthLabel: "KNEE",
+                waterY: 360, waterHeight: 55,
+                rulerPointerY: 125,
+                drainA_state: "relocated",
+                drainB_state: "absent",
+                insight: "Relocating Drain A to a hydraulically optimal position outperforms adding a second drain, achieving 40% flood reduction down to knee level."
+            },
+            {
+                id: 4,
+                title: "RELOCATE A + ADD B",
+                subtitle: "Drain A relocated + Drain B added",
+                desc: "Drain A relocated, Drain B added. Maximum hydraulic performance.",
+                reductionPct: 45,
+                capacity: "510 L/s",
+                risk: "SAFE",
+                riskColor: "var(--c-green)",
+                waterDepthLabel: "LOWER LEG",
+                waterY: 385, waterHeight: 30,
+                rulerPointerY: 150,
+                drainA_state: "relocated",
+                drainB_state: "added",
+                insight: "Relocating Drain A and adding Drain B delivers peak performance: 45% flood reduction, bringing water down from chest to lower leg level."
+            }
+        ];
+
+        let currentScenarioId = 0;
+        let autoPlayInterval  = null;
+        let autoPlayTimer     = 0;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderScenarioTabs();
+            renderComparisonChart();
+            loadScenario(0);
+        });
+
+        function renderScenarioTabs() {
+            const grid = document.getElementById('scenariosGrid');
+            grid.innerHTML = SCENARIOS.map(s => `
+                <div class="scenario-card ${s.id === currentScenarioId ? 'active' : ''}"
+                     id="tab-${s.id}"
+                     onclick="loadScenario(${s.id})">
+                    <div class="scenario-header">
+                        <span class="scenario-num">${s.id}</span>
+                        <span class="depth-tag">${s.waterDepthLabel}</span>
+                    </div>
+                    <div class="scenario-title">${s.title}</div>
+                    <div class="scenario-desc">${s.subtitle}</div>
+                    <div class="scenario-footer">
+                        <span class="reduction-val">${s.reductionPct}%</span>
+                        <span class="reduction-lbl">Reduction</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderComparisonChart() {
+            const stage = document.getElementById('chartStage');
+            stage.querySelectorAll('.chart-col').forEach(c => c.remove());
+
+            const barHeights = [100, 70, 55, 35, 18];
+
+            SCENARIOS.forEach((s, i) => {
+                const col = document.createElement('div');
+                col.className = `chart-col ${s.id === currentScenarioId ? 'active' : ''}`;
+                col.id = `chart-col-${s.id}`;
+                col.onclick = () => loadScenario(s.id);
+
+                col.innerHTML = `
+                    <div class="chart-pct">${s.reductionPct}%</div>
+                    <div class="chart-bar" style="height:${barHeights[i]}%;">
+                        <svg class="chart-human-mini" viewBox="0 0 40 100">
+                            <circle cx="20" cy="10" r="7" fill="#FFFFFF" opacity="0.92"/>
+                            <path d="M 10 22 L 30 22 L 28 58 L 12 58 Z" fill="#FFFFFF" opacity="0.92"/>
+                            <path d="M 12 60 L 17 60 L 17 96 L 13 96 Z" fill="#FFFFFF" opacity="0.92"/>
+                            <path d="M 23 60 L 28 60 L 27 96 L 23 96 Z" fill="#FFFFFF" opacity="0.92"/>
+                        </svg>
+                    </div>
+                    <div class="chart-lbl">${s.title}</div>
+                `;
+                stage.appendChild(col);
+            });
+        }
+
+        function loadScenario(id) {
+            currentScenarioId = id;
+            const s = SCENARIOS[id];
+
+            /* 1 – Update scenario tabs */
+            document.querySelectorAll('.scenario-card').forEach((card, idx) => {
+                card.classList.toggle('active', idx === id);
+            });
+
+            /* 2 – Update chart columns */
+            document.querySelectorAll('.chart-col').forEach((col, idx) => {
+                col.classList.toggle('active', idx === id);
+            });
+
+            /* 3 – Update HUD panel */
+            document.getElementById('hudScenarioTitle').innerText = `Scenario ${s.id} — ${s.title}`;
+            document.getElementById('hudScenarioSub').innerText   = s.subtitle;
+            document.getElementById('hudDepthBadge').innerText    = `${s.waterDepthLabel} Level`;
+            document.getElementById('hudReduction').innerText     = `${s.reductionPct}%`;
+            document.getElementById('hudCapacity').innerText      = s.capacity;
+            const riskEl = document.getElementById('hudRisk');
+            riskEl.innerText   = s.risk;
+            riskEl.style.color = s.riskColor;
+
+            /* 4 – Update insight text */
+            document.getElementById('insightText').innerText = s.insight;
+
+            /* 5 – Animate SVG water level */
+            const waterRect     = document.getElementById('waterRect');
+            const waterWaveLine = document.getElementById('waterWaveLine');
+            waterRect.setAttribute('y',      s.waterY);
+            waterRect.setAttribute('height', s.waterHeight);
+            waterWaveLine.setAttribute('transform', `translate(0, ${s.waterY})`);
+
+            /* 6 – Animate depth ruler pointer */
+            document.getElementById('rulerActivePointer')
+                    .setAttribute('transform', `translate(128, ${s.rulerPointerY})`);
+            document.getElementById('rulerPointerText')
+                    .textContent = `${s.waterDepthLabel} LEVEL`;
+
+            /* 7 – Drain A & B SVG states */
+            const drainA_Orig     = document.getElementById('drainA_Original_Group');
+            const drainA_Reloc    = document.getElementById('drainA_Relocated_Group');
+            const drainB          = document.getElementById('drainB_Group');
+            const relocationArc   = document.getElementById('relocationArcGroup');
+
+            const drainA_box       = document.getElementById('drainA_orig_box');
+            const drainA_grate     = document.getElementById('drainA_orig_grate');
+            const drainA_bars      = document.getElementById('drainA_orig_bars');
+            const drainA_badge_bg  = document.getElementById('drainA_badge_bg');
+            const drainA_badge_txt = document.getElementById('drainA_badge_txt');
+            const drainA_leader    = document.getElementById('drainA_badge_leader');
+            const drainA_dot       = document.getElementById('drainA_badge_dot');
+            const blockageGraphic  = document.getElementById('drainA_blockageGraphic');
+
+            if (s.drainA_state === 'blocked') {
+                drainA_Orig.style.opacity = '1';
+                drainA_box.setAttribute('fill', '#B03030');
+                drainA_grate.setAttribute('fill', '#661414');
+                drainA_bars.querySelectorAll('rect').forEach(r => r.setAttribute('fill', 'url(#gGrateBarRed)'));
+                drainA_badge_bg.setAttribute('fill', 'url(#gBadgeRed)');
+                drainA_badge_bg.setAttribute('stroke', '#7A1A1A');
+                drainA_leader.setAttribute('stroke', '#9E2B2B');
+                drainA_dot.setAttribute('fill', '#9E2B2B');
+                drainA_badge_txt.textContent = 'DRAIN A — BLOCKED 40%';
+                blockageGraphic.style.opacity = '1';
+                drainA_Reloc.style.opacity  = '0';
+                relocationArc.style.opacity = '0';
+
+            } else if (s.drainA_state === 'open') {
+                drainA_Orig.style.opacity = '1';
+                drainA_box.setAttribute('fill', '#1B6B3A');
+                drainA_grate.setAttribute('fill', '#0A3018');
+                drainA_bars.querySelectorAll('rect').forEach(r => r.setAttribute('fill', 'url(#gGrateBarGreen)'));
+                drainA_badge_bg.setAttribute('fill', 'url(#gBadgeGreen)');
+                drainA_badge_bg.setAttribute('stroke', '#0E4425');
+                drainA_leader.setAttribute('stroke', '#14572E');
+                drainA_dot.setAttribute('fill', '#14572E');
+                drainA_badge_txt.textContent = 'DRAIN A — CLEARED';
+                blockageGraphic.style.opacity = '0';
+                drainA_Reloc.style.opacity  = '0';
+                relocationArc.style.opacity = '0';
+
+            } else if (s.drainA_state === 'relocated') {
+                drainA_Orig.style.opacity   = '0';
+                drainA_Reloc.style.opacity  = '1';
+                relocationArc.style.opacity = '1';
+            }
+
+            drainB.style.opacity = (s.drainB_state === 'added') ? '1' : '0';
+        }
+
+        function togglePresentationMode() {
+            document.body.classList.toggle('presentation-mode');
+            const btn = document.getElementById('btnPresentation');
+            btn.classList.toggle('btn-active', document.body.classList.contains('presentation-mode'));
+            showToast(document.body.classList.contains('presentation-mode')
+                      ? 'Presentation View enabled' : 'Presentation View off');
+        }
+
+        function toggleFullscreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen();
+            } else {
+                document.exitFullscreen && document.exitFullscreen();
+            }
+        }
+
+        function toggleAutoPlay() {
+            const btn = document.getElementById('btnAutoPlay');
+            const bar = document.getElementById('autoPlayBar');
+            if (autoPlayInterval) {
+                clearInterval(autoPlayInterval);
+                autoPlayInterval = null;
+                btn.classList.remove('btn-active');
+                bar.style.width = '0%';
+                showToast('Auto-Play stopped');
+            } else {
+                btn.classList.add('btn-active');
+                showToast('Auto-Play running (4 s per scenario)');
+                autoPlayTimer = 0;
+                autoPlayInterval = setInterval(() => {
+                    autoPlayTimer += 100;
+                    bar.style.width = `${(autoPlayTimer / 4000) * 100}%`;
+                    if (autoPlayTimer >= 4000) {
+                        autoPlayTimer = 0;
+                        loadScenario((currentScenarioId + 1) % SCENARIOS.length);
+                    }
+                }, 100);
+            }
+        }
+
+        function exportCurrentPNG(scale = 2) {
+            const svgEl  = document.getElementById('simSvg');
+            const canvas = document.getElementById('exportCanvas');
+            const ctx    = canvas.getContext('2d');
+
+            canvas.width  = 1920 * (scale / 2);
+            canvas.height = 1080 * (scale / 2);
+
+            const svgStr  = new XMLSerializer().serializeToString(svgEl);
+            const blob    = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+            const blobURL = (window.URL || window.webkitURL || window).createObjectURL(blob);
+
+            const img = new Image();
+            img.onload = () => {
+                ctx.fillStyle = '#EDEAE4';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                const s = SCENARIOS[currentScenarioId];
+                const link = document.createElement('a');
+                link.download = `FloodOps_Scenario_${s.id}_${s.title.replace(/\s+/g,'_')}.png`;
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+                showToast('PNG exported');
+            };
+            img.src = blobURL;
+        }
+
+        function exportAllPNGs() {
+            showToast('Exporting all 5 scenarios…');
+            let delay = 0;
+            SCENARIOS.forEach(s => {
+                setTimeout(() => {
+                    loadScenario(s.id);
+                    setTimeout(() => exportCurrentPNG(2), 350);
+                }, delay);
+                delay += 900;
+            });
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.innerText = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+    </script>
+</body>
+</html>
