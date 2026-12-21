@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# large rasters and media: never commit (GitHub limit is 100 MB per file)
+*.tif
+*.tiff
+GHS_POP*
+WP_*
+*.webm
+*.mp4
+# generated dashboards: attach to a GitHub Release instead of committing every version
+FloodOps_Dashboard_*.html
+FloodOps_Drainage_Simulation.html
+release_artifacts/
+# runtime state
+drainage_events.jsonl
+scenario_state.json
+*.bundle
+*.patch

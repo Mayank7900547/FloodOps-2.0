@@ -1,0 +1,9 @@
+# Resource Allocation map: design notes
+
+- **Zones**: six nearest-centre (Voronoi) cells around the six zone nodes. Approximate scenario zones, not surveyed boundaries. Clipped to the six-zone study area (zone centres + margin, widened to the map's aspect ratio); far hospitals do not enter the fit.
+- **Colours**: `RISK_CLASSES` (Very High >= 40, High 20-39, Medium 10-19, Low < 10) is the single function behind the polygon colours and the legend. Display classification only; the optimizer does not use it. Fill opacity `ALLOC_FILL` keeps the roads visible.
+- **Hospitals**: all 14 verified shortlist hospitals keep a red-cross marker, tooltip and click popup with the full name. SevenHills stays excluded (pin ~914 m off). Holy Spirit Hospital is a verified OSM hospital way (19.1283, 72.8662) but lies north of the study area and is not in the shortlist; not added. SRL Diagnostics (MIDC) is not labelled as a hospital.
+- **Permanent hospital names** (geography only, never scenario demand): farthest-point sample (start: westernmost) of hospitals in view with names <= 26 characters, accepted while the label avoids zone labels, map controls, the depot, other markers/labels and the map edge. Cap 4 at the initial zoom, 8 one level in, 14 two levels in.
+- **Depot**: real Marol Fire Brigade coordinate; permanent label "Response Depot"; tooltip "Marol Fire Brigade — Simulated Response Depot".
+- **Layers**: basemap (online tiles, or bundled OSM roads offline) < zone polygons (+ borders) < markers/labels. Only one basemap is drawn at a time. No bridge symbols or routes on this map.
+- **Road filtering** (unchanged): of 5,933 OSM ways, drawn classes are motorway/trunk/primary (major), secondary, tertiary, residential/unclassified/living_street (minor). Not drawn: service (1,448), footway (196), steps (102), path (36), pedestrian (4), construction/track/corridor, and rail ways.

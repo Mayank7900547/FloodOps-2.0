@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "config_version": "drainage-synthetic-1",
+    "synthetic": true,
+    "not_driven_by_simulator": true,
+    "description": "Independent, synthetic drainage-intervention demonstration for FloodOps 2.0. It is NOT produced by floodops.simulator and its golden tests; it is a scenario-based model with scalar zone water levels. It does not move water between zones, conserve volume or run hydraulics.",
+    "overall_aggregation": "arithmetic mean of the six zone water levels (no documented area weights exist, so zones are weighted equally)"
+  },
+  "baseline": {
+    "study_area": "Andheri East, Mumbai",
+    "rainfall_mm_hr": 45,
+    "drain_a": {
+      "status": "existing",
+      "blockage_pct": 40,
+      "relocated": false
+    },
+    "drain_b": {
+      "status": "proposed",
+      "installed": false
+    },
+    "zones": {
+      "Z1": {
+        "name": "Andheri Subway / Gundavali",
+        "level_m": 3.1
+      },
+      "Z2": {
+        "name": "Chakala / MIDC",
+        "level_m": 3.42
+      },
+      "Z3": {
+        "name": "SEEPZ / Kondivita",
+        "level_m": 3.36
+      },
+      "Z4": {
+        "name": "Marol Naka / Marol Pipeline",
+        "level_m": 3.18
+      },
+      "Z5": {
+        "name": "J.B. Nagar / Sahar",
+        "level_m": 3.07
+      },
+      "Z6": {
+        "name": "Saki Naka",
+        "level_m": 3.21
+      }
+    }
+  },
+  "approved_combined_outputs_m": {
+    "note": "Approved illustrative zone levels for scenario 4 (Relocate Drain A + Add Drain B). Scenarios 1-3 are derived from these, see effect_fraction.",
+    "Z1": 1.62,
+    "Z2": 1.28,
+    "Z3": 1.47,
+    "Z4": 1.54,
+    "Z5": 1.31,
+    "Z6": 1.36
+  },
+  "effect_fraction": {
+    "method": "Each scenario applies a configured fraction of the scenario-4 reduction to every zone: level_k = baseline - f_k * (baseline - level_4). f_k is taken from the proportions of the approved reference overall levels: f_k = (R0 - Rk) / (R0 - R4). The same fraction is applied to all zones because the project holds no data on which zones each drain serves. Per-zone overrides are allowed via zone_fraction_override and are empty by default.",
+    "zone_fraction_override": {}
+  },
+  "scenarios": [
+    {
+      "id": 0,
+      "name": "Baseline (Current)",
+      "short": "Baseline",
+      "explanation": "No intervention; Drain A is 40% blocked.",
+      "drain_a": {
+        "blockage_pct": 40,
+        "relocated": false
+      },
+      "drain_b": {
+        "installed": false
+      },
+      "reference_overall_level_m": 3.25,
+      "reference_label_pct": 0
+    },
+    {
+      "id": 1,
+      "name": "Clear Drain A",
+      "short": "Clear A",
+      "explanation": "Remove blockage from Drain A (40% → 0%).",
+      "drain_a": {
+        "blockage_pct": 0,
+        "relocated": false
+      },
+      "drain_b": {
+        "installed": false
+      },
+      "reference_overall_level_m": 2.55,
+      "reference_label_pct": 30
+    },
+    {
+      "id": 2,
+      "name": "Clear Drain A + Add Drain B",
+      "short": "Clear A + Add B",
+      "explanation": "Clear Drain A and add a new Drain B.",
+      "drain_a": {
+        "blockage_pct": 0,
+        "relocated": false
+      },
+      "drain_b": {
+        "installed": true
+      },
+      "reference_overall_level_m": 2.3,
+      "reference_label_pct": 35
+    },
+    {
+      "id": 3,
+      "name": "Relocate Drain A",
+      "short": "Relocate A",
+      "explanation": "Relocate Drain A to a higher-capacity location (a configured modelled assignment, not a discovered optimal site).",
+      "drain_a": {
+        "blockage_pct": 40,
+        "relocated": true
+      },
+      "drain_b": {
+        "installed": false
+      },
+      "reference_overall_level_m": 1.7,
+      "reference_label_pct": 40
+    },
+    {
+      "id": 4,
+      "name": "Relocate Drain A + Add Drain B",
+      "short": "Relocate A + Add B",
+      "explanation": "Relocate Drain A and add a new Drain B.",
+      "drain_a": {
+        "blockage_pct": 40,
+        "relocated": true
+      },
+      "drain_b": {
+        "installed": true
+      },
+      "reference_overall_level_m": null,
+      "reference_label_pct": 45
+    }
+  ],
+  "reference_labels_provenance": "The 30/35/40/45 labels in the reference are NOT water-level reductions and no independent flood-risk-reduction calculation or source has been established for them. They are kept here only as reference_label_pct, are never displayed as a reduction, and nothing computes from them.",
+  "reference_overall_levels_note": "The reference overall levels (3.25, 2.55, 2.30, 1.70, 1.20) are used ONLY to calibrate effect_fraction. Displayed overall levels are always the mean of the zone levels.",
+  "road_rules": {
+    "synthetic": true,
+    "note": "Demonstration thresholds, not surveyed engineering standards. open_max_m is set between the highest 'Open' (1.47 m) and lowest 'Partially Open' (1.54 m) zone in the approved scenario-4 table; partial_max_m is the 2.0 m flood-depth legend boundary.",
+    "open_max_m": 1.5,
+    "partial_max_m": 2.0,
+    "roads_open_counts_partial": false
+  },
+  "flood_depth_classes_m": [
+    0.5,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "flood_risk_bands": {
+    "synthetic": true,
+    "low_below_m": 1.0,
+    "medium_below_m": 2.0
+  },
+  "critical_locations": {
+    "source": "the project's configured critical facilities: the 14 OSM hospitals plus the 2 emergency shelters in floodops.geography, each assigned to the nearest of the six zone points",
+    "kinds": [
+      "hospital",
+      "shelter"
+    ],
+    "affected_above_m": 2.0,
+    "affected_definition": "a critical location counts as affected when the modeled water level of its zone is above affected_above_m (the zone's roads are then in the 'blocked' class)"
+  },
+  "drain_assets": {
+    "synthetic": true,
+    "note": "Positions are synthetic demonstration placements chosen by documented rules from existing project data. The project holds no surveyed drain locations or drain-network connectivity, so these do not claim where real drains are.",
+    "drain_a": {
+      "label": "Drain A",
+      "node": "andheri_subway",
+      "capacity_l_s": 220,
+      "relocated_node": "seepz",
+      "basis": "Drain A sits at the Andheri Subway node: the project's drain record for that zone (DRAIN_SEGMENTS) carries the 0.40 blockage and 220 L/s capacity used as the approved baseline.",
+      "relocation_rule": "SYNTHETIC: relocate to the project's highest-capacity drain segment (zone_seepz, 300 L/s), at the SEEPZ junction. A modeled assignment, not an engineered or optimal site."
+    },
+    "drain_b": {
+      "label": "Drain B",
+      "node": "chakala",
+      "capacity_l_s": null,
+      "basis": "SYNTHETIC placement: the junction of the zone with the highest baseline modeled level other than Drain A's zone (Z2, Chakala / MIDC). Capacity is not specified."
+    }
+  }
+}

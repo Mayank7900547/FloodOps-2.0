@@ -1,147 +1,85 @@
 # FloodOps 2.0
 
-**An AI-assisted urban flood-response planning research prototype for Andheri East, Mumbai.**
+**An AI-assisted urban flood mitigation and adaptive emergency-response planning research prototype for Andheri East, Mumbai.**
 
-FloodOps explores how a simplified flood simulation, machine-learning estimates, road-network analysis and constrained optimization can support emergency-response planning when urban flooding disrupts access.
+FloodOps explores how simplified flood and drainage scenarios, machine-learning estimates, road-network analysis, constrained resource allocation and operator approval can support emergency-response planning when flooding disrupts access.
 
-> **Project status: research prototype / work in progress.** This repository contains implemented engine modules and tests, but it is not a finished operational product. There is no deployed operations dashboard, no live sensor integration, and no validated real-world dispatch capability.
+> **Research prototype — simulated data.** FloodOps is not an operational emergency-management product. It has no live municipal sensor feed, incident feed or emergency-dispatch integration, and its flood and network assumptions have not been validated for real-world operations.
 
-## Interactive Prototype
+## Interactive dashboards
 
-**[Launch the FloodOps 2.0 Drainage Intervention Simulator](https://mayank7900547.github.io/FloodOps-2.0/)**
+- **[Open the integrated FloodOps 2.0 dashboard](https://mayank7900547.github.io/FloodOps-2.0/FloodOps_Dashboard_final.html)** — static, single-file demonstration of the integrated dashboard and its embedded synthetic scenario outputs. On GitHub Pages it does not connect to a remote Python backend.
+- **[Open the original Drainage Intervention Simulator](https://mayank7900547.github.io/FloodOps-2.0/)** — the earlier standalone module demonstration retained at `index.html`.
 
-An illustrative, interactive demonstration of the drainage-intervention module, showcasing modeled intervention scenarios and their simulated flood-depth changes.
+For locally served, engine-backed workflows, clone the repository and follow the setup instructions below. The local server and the static GitHub Pages dashboard have different execution modes; do not assume that a static Pages session is connected to the local Python engine.
 
-> This is a module demonstration, not the complete FloodOps 2.0 system.
+## Modules
 
-## The problem
+| Module | Purpose |
+|---|---|
+| Drainage Simulation | Explores five synthetic drainage-intervention scenarios and their modeled zone-level water-level and road-accessibility effects. |
+| ML Predictions | Displays flood-impact and zone-demand estimates, road flood-block risk, stress-test comparisons and a separate approved reference-demo view. |
+| Bridge Scenario | Demonstrates the event timeline across initial Plan A, bridge disruptions, adapted planning, contingency preparation and operator approval. |
+| Resource Allocation | Demonstrates zone-wise allocation of ambulance and fire-brigade fleets under modeled availability and response-time constraints. |
+| Adaptation & Validation | Shows modeled state updates, plan checks and validation information. |
 
-During urban flooding, road accessibility and emergency demand can change. A response plan that was feasible before a road disruption may no longer be useful. FloodOps investigates a workflow that models a flood scenario, estimates zone-level impact, generates response assignments and evaluates how plans behave under additional network disruptions.
+The dashboard is a decision-support demonstration. Module outputs have different provenance: the Drainage Simulation is an independent synthetic scenario model and is not produced by the flood simulator used by the other engine modules.
 
-## System workflow
+## Engine and source code
 
-1. **Scenario and world model** — represents zones, facilities, drainage assets and a simplified road network for the Andheri East study area.
-2. **Drainage / residual flood simulation** — applies modeled drainage interventions and estimates zone-level residual flood conditions.
-3. **ML impact prediction** — estimates flood severity and emergency demand from simulator-generated scenarios.
-4. **Response optimization** — assigns response resources to reachable zones under modeled network constraints.
-5. **Plan repair and validation** — checks and repairs plans after modeled link failures, and evaluates fixed plans under additional stress cases.
-6. **Operator-facing dashboard** — planned; not implemented in this repository snapshot.
+The Python project is in [`floodops/`](floodops/). Important areas include:
 
-The architecture diagram is currently available in the FloodOps presentation deck. It has not been recreated as a standalone repository asset yet.
+- `src/floodops/` — flood simulation, geography, ML impact estimation, optimization and Stage 4 response/adaptation workflows.
+- `src/floodops/drainage/` — independent synthetic drainage model and scenario configuration.
+- `dashboard/` — dashboard templates, map assets, mode logic and build/patch scripts.
+- `scripts/` — build and local server entry points.
+- `tests/` — unit, model, dashboard and event-ledger tests.
+- `data/` — source manifests, OpenStreetMap extracts and supporting scenario inputs.
+- `docs/` — data/design notes, pipeline notes, reference screenshots and known issues.
 
-## Current code areas
+## Run locally
 
-| Area | Main files | Purpose |
-|---|---|---|
-| Flood / drainage simulation | `src/floodops/simulator.py`, `world/residual.py` | Modeled drainage interventions and residual zone conditions |
-| Geographic and road model | `src/floodops/geography.py`, `roadgraph.py`, `world/` | Study-area representation, graph and world-state construction |
-| ML prediction | `src/floodops/ml_prediction.py`, `impact_prediction.py` | Simulator-trained prediction of impact and demand |
-| Response optimization | `src/floodops/optimization.py`, `stage4/planning.py`, `stage4/allocation.py` | Resource-to-zone planning under modeled constraints |
-| Adaptation / repair logic | `src/floodops/stage4/repair.py` | Plan repair logic for modeled disruptions; this is not a complete live operational adaptation service |
-| Integrated drainage-to-response scenario | `src/floodops/stage4/integrated.py` | Synthetic scenario in which a drainage intervention changes residual flooding, ML impact estimates, road closures and the Plan A optimization |
-| Operational state and adaptation engine | `src/floodops/stage4/operational_state.py` | Folds modeled updates (link failures, rainfall, units, forecasts, predicted risk) into a confirmed / predicted state with history; prototype, it does not plan |
-| Response workflow | `src/floodops/stage4/response.py` | `respond()` reads the state and chooses Plan A, an adapted Plan A or a contingency Plan B, and prepares contingency plans in advance; prototype |
-| Stress testing and sequence checks | `src/floodops/validation.py`, `src/floodops/stage4/` | Fixed-plan stress evaluation, scenario runners and sequence checks |
-| Tests | `tests/` | Automated checks for individual modules and workflows |
-| Data provenance | `data/manifest.json`, `data/DATA_LICENSE.md` | Source notes, status and licensing information for included data |
+Use Python 3.10 or later. From the `floodops/` directory:
 
-## Important modeling assumptions and limitations
-
-- **Synthetic / provisional model inputs:** drainage capacities, blockages, resource availability, some facilities and parts of the road graph are modeled assumptions. They are not a verified operational inventory.
-- **Simplified flood model:** the drainage simulator is a proxy, not a calibrated hydraulic or hydrodynamic model. Do not interpret its zone-level values as measured flood depths or claim that it physically routes water between zones.
-- **ML training data:** model labels are generated by this project's simulator, not by a comprehensive dataset of observed flood incidents. Predictions therefore reflect the simulator's assumptions and require validation against real observations.
-- **Depot:** the depot is real in location only (location real, role and fleet simulated).
-- **Geographic accuracy:** the study-area representation is provisional. The data manifest and data notes identify source status; downloaded or checked data should not be described as integrated into the engines unless the code actually uses it.
-- **No live operations:** no live municipal sensor feed, incident feed, emergency dispatch integration or production dashboard is included.
-- **Decision support only:** this work is an experimental planning prototype, not an autonomous dispatch system or a substitute for emergency-management authorities.
-
-## Repository structure
-
-```text
-floodops/
-├── src/floodops/       # simulation, ML, optimization and validation modules
-│   ├── world/          # modeled world and residual flood state
-│   └── stage4/         # planning, repair, stress evaluation and sequence checks
-├── tests/              # automated tests
-├── data/               # data manifest, source extracts and model inputs
-├── docs/               # design notes and Stage 4 contract
-├── scripts/            # supporting data / grid scripts
-├── requirements.txt
-└── README.md
-```
-
-## Setup
-
-Use Python 3.10 or later (the project has not yet been packaged as an installable application).
-
-```bash
-git clone https://github.com/Mayank7900547/FloodOps-2.0.git
-cd FloodOps-2.0/floodops
+```powershell
 python -m venv .venv
-```
-
-Activate the environment, then install dependencies:
-
-```bash
-# Windows PowerShell
 .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-
-# macOS / Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-## Running the current demo
-
-From the `floodops/` folder (the one that contains `src/` and `tests/`):
-
-```bash
-# macOS / Linux
-PYTHONPATH=src python -m floodops.demo
-
-# Windows PowerShell
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
 $env:PYTHONPATH = "src"
-python -m floodops.demo
 ```
 
-The demo exercises the current engine workflow using modeled inputs. Its outputs are simulation results, not real-world forecasts or field-validated response recommendations.
+On Windows, the launch scripts are:
 
-## Running tests
+- `Start-FloodOps.bat` — starts the local dashboard service on `127.0.0.1:8765`.
+- `Start-Drainage.bat` — starts the standalone drainage demonstration.
 
-```bash
-# macOS / Linux
-PYTHONPATH=src python -m pytest tests/ -q
+The dashboard build and service details are documented in [`floodops/README.md`](floodops/README.md), [`floodops/docs/PIPELINE.md`](floodops/docs/PIPELINE.md) and [`floodops/docs/RUN_LOCAL.md`](floodops/docs/RUN_LOCAL.md).
 
-# Windows PowerShell
+## Tests and known issues
+
+Run the drainage model tests:
+
+```powershell
 $env:PYTHONPATH = "src"
-python -m pytest tests/ -q
+python -m pytest tests/test_drainage_model.py -q
 ```
 
-Tests cover individual components and selected integrated workflows (618 tests at the time of writing). Passing tests demonstrate software behavior against the included assumptions; they do not establish real-world predictive accuracy or operational readiness.
+The hand-over notes record known stale dashboard tests and the current limits of the reproducible final-dashboard build pipeline. Review [`floodops/docs/KNOWN_ISSUES.md`](floodops/docs/KNOWN_ISSUES.md) before treating the entire suite or build chain as clean. Passing tests verify behavior against the included synthetic assumptions; they do not establish real-world accuracy.
 
-Project Presentation
+## Modeling assumptions and limitations
 
-The FloodOps 2.0 project presentation provides an overview of the problem statement, system architecture, proposed methodology, optimization workflow, and development roadmap
+- Drainage capacities, blockage values, water levels, intervention effects, fleet availability and some road/facility attributes are modeled or provisional assumptions.
+- The drainage model is a scalar zone-level scenario model, not a calibrated hydraulic or hydrodynamic solver. It does not move water between zones or conserve physical water volume.
+- ML labels are generated from simulator scenarios rather than a comprehensive dataset of observed flood incidents. Outputs require validation against real observations.
+- Road-failure and bridge-disruption scenarios are simulated inputs; predicted flood-block risk is not a structural bridge-failure forecast.
+- Population and demand figures are estimates, not verified headcounts.
+- The operator-facing workflow is a prototype. Human approval remains part of the demonstrated decision process; the project does not dispatch real emergency services.
 
-## Roadmap
+## Data attribution and licences
 
-- Connect rainfall and forecast updates to demand and road-closure changes (today they are recorded in the operational state only).
-- Add an ML link-failure-risk predictor and calibrate the provisional re-planning trigger threshold.
-- Build the coordinator that connects state updates to `respond()`, and an exporter of dashboard-ready snapshots.
-- Review provisional geography, facilities, road links and drainage assumptions against authoritative sources.
-- Validate the flood model and ML outputs against observed incident data.
-- Build the operator dashboard using actual engine outputs.
-- Add reproducible scenario examples, result artifacts and deployment guidance only after those workflows are verified.
-
-## Data and attribution
-
-Review [`data/DATA_LICENSE.md`](data/DATA_LICENSE.md) and [`data/manifest.json`](data/manifest.json) before redistributing data. Where OpenStreetMap data is included, attribution and Open Database Licence requirements apply: © OpenStreetMap contributors.
-
-## Contributing / status
-
-This is an actively evolving prototype. Interfaces, assumptions and scenario definitions may change. Issues and pull requests should identify the relevant module, scenario and reproducible test case.
+The code licence is in the repository-root [`LICENSE`](LICENSE) file. Data and derived datasets have separate licensing conditions; review [`floodops/data/DATA_LICENSE.md`](floodops/data/DATA_LICENSE.md) and [`floodops/data/manifest.json`](floodops/data/manifest.json). OpenStreetMap data requires attribution: **© OpenStreetMap contributors** and is subject to ODbL terms. The MIT code licence does not override external data licences.
 
 ---
 
-**FloodOps 2.0 — research prototype.** Built to explore adaptive flood-response planning, not to claim deployment-ready emergency operations.
+**FloodOps 2.0 — simulated decision-support research prototype.**

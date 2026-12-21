@@ -314,7 +314,7 @@ def test_no_link_id_is_hardcoded_in_response(R):
 
 
 def test_the_risk_threshold_is_one_labelled_provisional_constant():
-    assert RS.RISK_THRESHOLD == 0.7 and RS.ResponseSettings(20, 1.0).risk_threshold == RS.RISK_THRESHOLD
+    assert RS.RISK_THRESHOLD == 0.5 and RS.ResponseSettings(20, 1.0).risk_threshold == RS.RISK_THRESHOLD
     assert "PROVISIONAL" in (STAGE4 / "response.py").read_text(encoding="utf-8")
 
 

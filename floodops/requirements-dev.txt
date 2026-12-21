@@ -1,0 +1,4 @@
+pytest>=8.0
+pytest-xdist>=3.5
+playwright>=1.45   # UI tests: run "playwright install chromium" once
+shapely>=2.0        # only for tools/export_study_area.py

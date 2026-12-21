@@ -1,0 +1,38 @@
+.mlmode{display:inline-flex;background:var(--card);border:1px solid var(--line2);border-radius:9px;padding:2px;gap:2px;flex:none}
+.mlmode button{border:0;background:none;padding:4px 10px;border-radius:7px;font-weight:800;font-size:11px;white-space:nowrap;color:#26466f;cursor:pointer}
+.mlmode button[aria-pressed=true]{background:#2F80D8;color:#fff}
+.mlhead .refbanner{font-size:11.5px;font-weight:800;color:#8A4B00;background:#FFF1D6;border:1px solid #E9B35A;border-radius:6px;padding:1px 8px;display:inline-block;margin-top:2px}
+.unmet{background:#FDECEA;border:1px solid #D43F3A;color:#7A1C18;border-radius:8px;padding:3px 10px;font-size:10.8px;line-height:1.25;flex:none}
+.brfit .unmet{margin:0 0 6px}
+.mlcall{position:absolute;transform:translate(-50%,-125%);background:#fff;border-radius:7px;padding:1px 6px;white-space:nowrap;text-align:center;line-height:1.1;font-size:10px;box-shadow:0 1px 4px rgba(15,39,71,.25)}
+.mlcall b{display:block;font-weight:800}.mlcall span{font-size:9px;font-weight:700}
+.mlcall.bad{border:2px solid #D43F3A;color:#B02A25}.mlcall.warn{border:2px solid #E3A21A;color:#7A5200}
+.mlt.reft th,.mlt.reft td{padding:0 4px;font-size:9.2px;line-height:1}
+.mlt.reft .chip{font-size:8px;padding:0 4px;line-height:1.05;min-height:0;height:auto}
+.mlt.reft .sc{font-size:8px;padding:0 5px;line-height:1.1}
+.zt2.reft2 th,.zt2.reft2 td{padding-left:3px;padding-right:3px}
+.zt2.reft2 td:nth-child(2){max-width:none;overflow:visible;text-overflow:clip;font-size:9.8px}
+.zt2.reft2 th{font-size:9px}
+.syncchip{position:fixed;left:186px;bottom:2px;font-size:9.5px;font-weight:700;color:#3F5877;background:rgba(255,255,255,.85);border:1px solid var(--line2);border-radius:6px;padding:0 6px;z-index:5}
+.mltab .mlwrap.refm .mlr1{flex:3.04 1 0}.mltab .mlwrap.refm .mlr2{flex:2.06 1 0}.mltab .mlwrap.refm .mlr3{flex:1.94 1 0}
+.mltab .mlwrap.refm .mlkpis .kt{height:70px}
+.mltlv{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.refm .mltlv li{height:16.4px;font-size:10px}.refm .mltlv .tp{font-size:9.4px;padding:0}
+.mltlv li{display:grid;grid-template-columns:15px 40px 1fr 70px;align-items:center;gap:6px;padding:0 4px;border-bottom:1px solid #E3EDF8;font-size:10.3px;flex:none;height:24px;border-radius:6px}
+.mltlv .tck{width:14px;height:14px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:9px;font-weight:900;line-height:1;box-sizing:border-box}
+.mltlv .tl-done .tck{background:#1FB23A;color:#fff}.mltlv .tl-pend .tck{border:1.5px solid #9AA9BC;background:#fff}
+.mltlv .tt{font-weight:800;color:#0F2747}.mltlv .tx{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#0F2747}.mltlv .tx b{font-weight:800}
+.mltlv .tp{text-align:center;border-radius:6px;padding:1px 0;font-size:10px;font-weight:600}
+.mltlv .tl-done .tp{background:#D0F0C8;color:#14451A}.mltlv .tl-pend .tp{background:#DCEBFB;color:#1C4F8F}
+.mltlv .tl-cur{background:#D9EAFB}.mltlv .tl-cur .tp{background:#2F80D8;color:#fff}
+.zt2.reft2 th,.zt2.reft2 td{padding-top:1px;padding-bottom:1px}
+.zt2.reft2 td{line-height:1.1}
+.mlcall.bad{transform:translate(-2%,-52px)}.mlcall.warn{transform:translate(-50%,-80px)}
+.mlcall::after{content:"";position:absolute;left:50%;top:100%;height:14px;border-left:1.5px solid currentColor}
+.mltlv.dense li{height:14px;font-size:9.5px;gap:5px;border-bottom-width:0}.mltlv.dense .tp{font-size:8.8px;padding:0;line-height:12px}.mltlv.dense .tck{width:12px;height:12px;font-size:7.5px}
+.mltab .mlwrap:not(.refm) .mlr1{flex:3.1 1 0}.mltab .mlwrap:not(.refm) .mlr2{flex:2.45 1 0}.mltab .mlwrap:not(.refm) .mlr3{flex:2.1 1 0}
+
+/* timeline: keeps the approved panel size; 27 reference rows / the full live history scroll inside it and open on the current row */
+.mltl .pad{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.mltlv{position:relative;overflow-y:auto;min-height:0;flex:1 1 auto;scrollbar-width:thin}
+.mltlv.dense li{height:15px;font-size:9.6px;grid-template-columns:15px 50px 1fr 58px;gap:4px}.refm .mltlv.dense li{height:15px;font-size:9.6px;grid-template-columns:15px 50px 1fr 58px;gap:4px}.refm .mltlv.dense .tp{font-size:8.8px}

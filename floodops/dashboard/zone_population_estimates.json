@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "label": "ESTIMATE, medium-low confidence: zone population = Census 2011 counts of whole BMC electoral wards (prabhags) assigned to the nearest zone centre, projected to 2026 with BMC ward totals; people at risk = zone population x ML severity (assumption)",
+ "source": "Census 2011 populations of BMC electoral wards (DataMeet bmc_electoral_wards_2017, CC BY-SA 2.5 India) projected to 2026 with BMC Environment Status Report 2025-26 ward totals (K/E, K/W, L); WorldPop 2024 and GHS-POP 2025 used only as a cross-check",
+ "confidence": "Medium-low (census-based counts; 2011 distribution projected uniformly within each ward; prabhag-to-zone assignment is a modelling choice with 5 of 22 prabhags ambiguous)",
+ "population": {
+  "zone_subway": 422799,
+  "zone_chakala": 236416,
+  "zone_seepz": 291616,
+  "zone_marol": 62833,
+  "zone_jb_nagar": 109406,
+  "zone_saki_naka": 179937
+ },
+ "population_low": {
+  "zone_subway": 365669,
+  "zone_chakala": 172852,
+  "zone_seepz": 168131,
+  "zone_marol": 0,
+  "zone_jb_nagar": 109406,
+  "zone_saki_naka": 179937
+ },
+ "population_high": {
+  "zone_subway": 482679,
+  "zone_chakala": 293546,
+  "zone_seepz": 291616,
+  "zone_marol": 126438,
+  "zone_jb_nagar": 172970,
+  "zone_saki_naka": 242770
+ },
+ "prabhags": {
+  "zone_subway": "64; 65; 66; 70; 72; 78; 80",
+  "zone_chakala": "81; 83; 84; 85",
+  "zone_seepz": "74; 75; 76; 77; 79",
+  "zone_marol": "156",
+  "zone_jb_nagar": "82; 86",
+  "zone_saki_naka": "158; 161; 162"
+ },
+ "resident_only": true,
+ "note": "Not census counts for the zones: sums of whole prabhags, projected. The six-zone sum (1,303,007) is not the K/E ward total. Reproduce with population/prabhag_analysis.py."
+}

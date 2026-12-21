@@ -1,0 +1,358 @@
+{
+ "schema": 1,
+ "label": "Approved Reference Demo — Synthetic / Illustrative Data — Not Live Engine Output.",
+ "provenance": "Approved reference scenario supplied as the ML Predictions design lock. Illustrative values; no model or engine run produced them. Kept separate from the Live Engine data.",
+ "checkpoint": "T+100",
+ "fleet_available": {
+  "ambulances": 40,
+  "fire_brigades": 60
+ },
+ "priority_weights": [
+  [
+   "People Affected",
+   30
+  ],
+  [
+   "Resource Need",
+   25
+  ],
+  [
+   "Response Time",
+   20
+  ],
+  [
+   "Network Accessibility",
+   15
+  ],
+  [
+   "Flood Hazard",
+   10
+  ]
+ ],
+ "zones": [
+  {
+   "idx": "Z1",
+   "zone_id": "zone_subway",
+   "name": "Andheri Subway / Gundavali",
+   "people": 13500,
+   "H": 0.82,
+   "resp_min": 24,
+   "amb": 12,
+   "fire": 8,
+   "P": 91,
+   "cat": "Critical"
+  },
+  {
+   "idx": "Z2",
+   "zone_id": "zone_chakala",
+   "name": "Chakala / MIDC",
+   "people": 9600,
+   "H": 0.58,
+   "resp_min": 18,
+   "amb": 10,
+   "fire": 7,
+   "P": 76,
+   "cat": "High"
+  },
+  {
+   "idx": "Z3",
+   "zone_id": "zone_seepz",
+   "name": "SEEPZ / Kondivita",
+   "people": 4200,
+   "H": 0.21,
+   "resp_min": 12,
+   "amb": 5,
+   "fire": 3,
+   "P": 34,
+   "cat": "Low"
+  },
+  {
+   "idx": "Z4",
+   "zone_id": "zone_marol",
+   "name": "Marol Naka / Marol Pipeline",
+   "people": 6100,
+   "H": 0.37,
+   "resp_min": 16,
+   "amb": 8,
+   "fire": 5,
+   "P": 52,
+   "cat": "Moderate"
+  },
+  {
+   "idx": "Z5",
+   "zone_id": "zone_jb_nagar",
+   "name": "J.B. Nagar / Sahar",
+   "people": 5800,
+   "H": 0.33,
+   "resp_min": 14,
+   "amb": 7,
+   "fire": 4,
+   "P": 48,
+   "cat": "Moderate"
+  },
+  {
+   "idx": "Z6",
+   "zone_id": "zone_saki_naka",
+   "name": "Saki Naka",
+   "people": 3500,
+   "H": 0.29,
+   "resp_min": 12,
+   "amb": 6,
+   "fire": 3,
+   "P": 41,
+   "cat": "Low"
+  }
+ ],
+ "expected_totals": {
+  "ambulances": 48,
+  "fire_brigades": 30,
+  "people": 42700
+ },
+ "kpis": {
+  "peak_m": 3.2,
+  "peak_where": "Andheri East, T+00",
+  "next_failure_link": "Bridge 2",
+  "next_failure_risk": 0.886,
+  "next_failure_t": "T+90"
+ },
+ "map_risk": {
+  "failed": [
+   "bridge_1"
+  ],
+  "risk": {
+   "bridge_2": 0.886
+  }
+ },
+ "network": [
+  [
+   "Bridge 1 Link",
+   "Bridge",
+   null,
+   "Failed (T+30)",
+   "bad"
+  ],
+  [
+   "Bridge 2 Link",
+   "Bridge",
+   "88.6%",
+   "At Risk",
+   "warn"
+  ],
+  [
+   "Bridge 3 Link",
+   "Bridge",
+   "62.4%",
+   "At Risk",
+   "warn"
+  ],
+  [
+   "Link A (Z1–Z2)",
+   "Major Road",
+   "62.14%",
+   "At Risk",
+   "warn"
+  ],
+  [
+   "Link B (Z4–Z6)",
+   "Major Road",
+   "43.78%",
+   "Moderate",
+   "mod"
+  ],
+  [
+   "Link C (Z3–Z5)",
+   "Arterial",
+   "29.61%",
+   "Low",
+   "ok"
+  ]
+ ],
+ "stress": {
+  "closures": 14,
+  "metrics": [
+   [
+    "Coverage",
+    91.9,
+    87.1
+   ],
+   [
+    "Resilience (Avg.)",
+    88.2,
+    86.8
+   ],
+   [
+    "Worst Case",
+    82.4,
+    79.1
+   ]
+  ],
+  "usage": [
+   [
+    "Ambulances Used",
+    "35",
+    "32"
+   ],
+   [
+    "Fire Brigades Used",
+    "52",
+    "49"
+   ],
+   [
+    "Avg. Resp. Time",
+    "16 min",
+    "17 min"
+   ]
+  ]
+ },
+ "timeline": [
+  [
+   "T+00",
+   "ML",
+   "Flood impact forecast (6 zones, severity, need)"
+  ],
+  [
+   "T+05",
+   "Optimization",
+   "Generate Plan A"
+  ],
+  [
+   "T+08",
+   "Validation",
+   "Check Plan A"
+  ],
+  [
+   "T+10",
+   "Operator",
+   "Approve Plan A"
+  ],
+  [
+   "T+15",
+   "Adaptation",
+   "Confirm flood event"
+  ],
+  [
+   "T+17",
+   "Implementation",
+   "Deploy Plan A (simulated)"
+  ],
+  [
+   "T+30",
+   "Adaptation",
+   "Confirm Bridge 1 failure"
+  ],
+  [
+   "T+30",
+   "Adaptation",
+   "Publish closure to shared network",
+   "Publish the confirmed closure to the shared network state."
+  ],
+  [
+   "T+30",
+   "ML",
+   "Reassess priorities and link risks",
+   "ML reassesses zone operational priorities and remaining network risks."
+  ],
+  [
+   "T+30",
+   "Routing",
+   "Recalculate accessibility and ETAs",
+   "Routing recalculates accessibility and ETAs on the confirmed network."
+  ],
+  [
+   "T+35",
+   "Optimization",
+   "Reassess Plan A on new network"
+  ],
+  [
+   "T+35",
+   "Optimization",
+   "Generate Adapted Plan A"
+  ],
+  [
+   "T+40",
+   "Validation",
+   "Check Adapted Plan A"
+  ],
+  [
+   "T+40–42",
+   "Operator",
+   "Approve Adapted Plan A"
+  ],
+  [
+   "T+42",
+   "Implementation",
+   "Deploy Adapted Plan A (simulated)"
+  ],
+  [
+   "T+90",
+   "ML",
+   "Road risk forecast (Bridge 2 at risk)"
+  ],
+  [
+   "T+95",
+   "Optimization",
+   "Prepare Plan B Part 1 & 2 (alternatives)"
+  ],
+  [
+   "T+100",
+   "ML",
+   "Stress-test both plans (14 closures)"
+  ],
+  [
+   "T+155",
+   "Adaptation",
+   "Confirm Bridge 2 failure"
+  ],
+  [
+   "T+155",
+   "Adaptation",
+   "Publish closure to shared network",
+   "Publish the confirmed closure to the shared network state."
+  ],
+  [
+   "T+155",
+   "ML",
+   "Reassess priorities and link risks",
+   "ML reassesses zone operational priorities and remaining network risks."
+  ],
+  [
+   "T+155",
+   "Routing",
+   "Recalculate accessibility and ETAs",
+   "Routing recalculates accessibility and ETAs on the confirmed network."
+  ],
+  [
+   "T+158",
+   "Optimization",
+   "Recheck Part 1 & 2; reject infeasible",
+   "Optimization rechecks Plan B Part 1 and Part 2 against the actual confirmed network; infeasible alternatives are rejected or regenerated."
+  ],
+  [
+   "T+158",
+   "Optimization",
+   "Recommend a feasible plan"
+  ],
+  [
+   "T+160",
+   "Validation",
+   "Check the exact selected plan"
+  ],
+  [
+   "T+161",
+   "Operator",
+   "Approve the selected plan"
+  ],
+  [
+   "T+162",
+   "Implementation",
+   "Deploy selected Plan B (simulated)"
+  ]
+ ],
+ "key_predictions": {
+  "impact": "4 zones with moderate or higher operational priority (Z1, Z2, Z4, Z5).",
+  "next": "Bridge 2 at 88.6% risk (forecasted at T+90).",
+  "need": "48 ambulances, 30 fire brigades (estimated across 6 zones).",
+  "stress": "Part 1 performs better (coverage 91.9%, resilience 88.2%) vs Part 2 (coverage 87.1%, resilience 86.8%)."
+ },
+ "timeline_note": "Rows without their own T+ time (publish, ML reassessment, routing recalculation, plan reassessment) carry the time of the event that triggers them. Operator approval of Adapted Plan A has no stated time and is shown as T+40–42 (between validation T+40 and deployment T+42)."
+}

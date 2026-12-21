@@ -41,7 +41,7 @@ from .sequence_checks import assignment_valid
 from ..world.model import World
 
 LABEL = "SYNTHETIC"
-RISK_THRESHOLD = 0.7          # PROVISIONAL, SIMULATED: one number for "flag as a risk" and "start preparing". Not from data.
+RISK_THRESHOLD = 0.5          # PROVISIONAL, SIMULATED: one number for "flag as a risk" and "start preparing" ("more likely than not"; chosen by the author, not from data).
 GATES_NOT_EVALUATED = ("G1", "G3", "G4", "G5")
 STATUSES = ("waiting_for_inputs", "invalid_input", "no_access", "solver_failure", "ok")
 
@@ -142,7 +142,21 @@ def _unserved(world, active, demand):
     return zs, round(sum(demand[z] for z in zs), 4)
 
 
-def _choose(world, graph, failed, prior_active, demand, units, settings, rainfall):
+def _routes(chosen: dict) -> dict:
+    """zone -> route and minutes of a plan a planner returned (a read-only view; nothing is built here)."""
+    return {z: dict(route=list(c.route), links=sorted(c.links), minutes=round(c.minutes, 4)) for z, c in sorted(chosen.items())}
+
+
+def _risk_weighted(ev, risks):
+    """The risk-weighted stress figure of an evaluated plan, or None when the state lacks a ML risk for some candidate closure.
+    Reported beside Metric B; it never enters the selection rule."""
+    if not risks or set(ev.sets.candidate_ids) - set(risks):
+        return None
+    v = SE.risk_weighted_coverage(ev, risks)["value"]
+    return None if v is None else round(float(v), 6)
+
+
+def _choose(world, graph, failed, prior_active, demand, units, settings, rainfall, risks=None):
     """The planner rule of step 6. Returns (status, active, decision, reason, candidates, comparison)."""
     T, c = settings.service_time_min, settings.capacity_per_unit
     if not failed:
@@ -173,16 +187,17 @@ def _choose(world, graph, failed, prior_active, demand, units, settings, rainfal
     if not p1.solved:
         return "solver_failure", None, "solver_failure", "Plan B Part 1 solve failed", (), None
     sets = SE.closure_sets(world, graph, failed)
-    cand1 = dict(label="Plan B Part 1", status=p1.status, served_demand=p1.served_demand, units_used=p1.units_used)
+    cand1 = dict(label="Plan B Part 1", status=p1.status, served_demand=p1.served_demand, units_used=p1.units_used,
+                 assignments=_routes(p1.chosen))
     r2 = P.plan_b_part2_on(world, graph, failed, T, units, demand, c, sets.optimized, p1)
     if not r2.solved:
         return "ok", _active_from_planresult(p1, failed), "plan_b_part1", \
             f"Plan B Part 1 (Part 2 {r2.status}: {r2.reason or 'solver failure'})" + note, (cand1,), None
     e1, e2 = SE.evaluate_plan(p1.chosen, demand, sets), SE.evaluate_plan(r2.plan.chosen, demand, sets)
     cmp_ = SE.compare_part2_to_part1(e1, e2)
-    cand1["evaluation"] = e1.as_dict()
+    cand1["evaluation"], cand1["risk_weighted_stress"] = e1.as_dict(), _risk_weighted(e1, risks)
     cand2 = dict(label="Plan B Part 2", status=r2.status, served_demand=r2.plan.served_demand, units_used=r2.plan.units_used,
-                 evaluation=e2.as_dict())
+                 assignments=_routes(r2.plan.chosen), evaluation=e2.as_dict(), risk_weighted_stress=_risk_weighted(e2, risks))
     pick2 = cmp_["selected"] == "part2"        # None (no stress candidates) falls back to Part 1
     chosen = _active_from_planresult(r2.plan if pick2 else p1, failed)
     return "ok", chosen, "plan_b_part2" if pick2 else "plan_b_part1", \
@@ -237,7 +252,7 @@ def respond(world: World, state, settings: ResponseSettings, prior: Response | N
                 return finish("ok", "activated_prepared", "a plan prepared for exactly this confirmed failure set is still valid",
                               act, True)
     status, act, decision, reason, cands, cmp_ = _choose(world, graph, failed, keep_active, demand, units, settings,
-                                                         state.confirmed.rainfall_mm_hr)
+                                                         state.confirmed.rainfall_mm_hr, dict(state.predicted.link_failure_risk))
     if status != "ok":
         return Response(rev, status, decision, reason, keep_active, None if keep_active is None else False, signature=sig,
                         flagged_risks=flagged)
@@ -263,7 +278,8 @@ def _contingency(world, state, settings, active, demand, units, failed, prior, s
             prepared.append(Prepared(link, assumed, "no_new_plan_needed",
                                      "the active plan survives this predicted failure", None))
             continue
-        st, act, dec, why, cands, _ = _choose(world, g, assumed, active, demand, units, settings, state.confirmed.rainfall_mm_hr)
+        st, act, dec, why, cands, _ = _choose(world, g, assumed, active, demand, units, settings, state.confirmed.rainfall_mm_hr,
+                                              dict(state.predicted.link_failure_risk))
         if st != "ok":
             prepared.append(Prepared(link, assumed, "not_prepared", f"{st}: {why}", None))
         else:

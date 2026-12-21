@@ -19,3 +19,12 @@ What this means for this repository:
 
 `data/manifest.json` records each source, its checksum, retrieval date, licence and
 status. This is a project note, not legal advice.
+
+## Population layer (added with the census/prabhag work)
+
+`dashboard/zone_population_estimates.json` and `dashboard/prabhag_assignment_review.csv` are derived estimates built from
+BMC ward/prabhag population figures and cross-checked against gridded population products (GHS-POP, WorldPop).
+The raw rasters (`GHS_POP_2025.tif`, `wp_pop_2024_mumbai.tif`) are **not** in this repository (hundreds of MB; GitHub rejects files over 100 MB).
+Download them from the providers and credit them: GHS-POP (European Commission, JRC) and WorldPop (University of Southampton),
+both published under CC BY 4.0 as of this writing; please verify the current terms before publishing.
+People-at-risk figures are simulated estimates (zone population x modeled severity), not headcounts.

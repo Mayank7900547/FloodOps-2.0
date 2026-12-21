@@ -166,6 +166,32 @@ def evaluate_plan(chosen: dict, demand: dict, sets: ClosureSets) -> PlanEvaluati
         optimized_mean_existing=_mean(sum(cov[l] for l in opt_ex), len(opt_ex), D))
 
 
+def risk_weighted_coverage(ev: PlanEvaluation, risk_by_link: dict) -> dict:
+    """RISK-WEIGHTED stress coverage of one evaluated fixed plan (REPORTED BESIDE Metric B; never a selection criterion).
+
+    Metric B averages Cov(L) over the candidate closures with EQUAL weights. This weights each candidate closure L by the ML engine's
+    estimated probability that L is flood-blocked (a SIMULATOR-BASED estimate, `link_risk.py`):
+        value = ( sum_L risk(L) * Cov(L) ) / ( D * sum_L risk(L) )      over ALL candidate closures (isolating ones count as 0)
+    Exact rational arithmetic (the risks are taken as exact decimals). With equal risks it equals Metric B. `risk_by_link` must hold a
+    risk in [0, 1] for EVERY candidate closure (ids that are not candidates are ignored); a missing risk is refused, never defaulted.
+    value is None (undefined, never 0) when the risks sum to 0. The agreed Part 1 vs Part 2 rule (`compare_part2_to_part1`) does
+    not use this figure."""
+    cands = tuple(ev.sets.candidate_ids)
+    missing = sorted(set(cands) - set(risk_by_link))
+    if missing:
+        raise ValueError(f"no risk given for candidate closure(s): {missing}")
+    w = {}
+    for lid in cands:
+        r = risk_by_link[lid]
+        if isinstance(r, bool) or not isinstance(r, (int, float)) or r != r or not 0 <= r <= 1:
+            raise ValueError(f"risk for {lid!r} must be a number in [0, 1]; got {r!r}")
+        w[lid] = Fraction(str(r))
+    total = sum(w.values())
+    value = None if total == 0 else sum(w[l] * ev.coverage_cents[l] for l in cands) / (ev.total_demand_cents * total)
+    return dict(value=value, weight_total=total, closures=len(cands),
+                label="risk-weighted stress coverage (SIMULATOR-BASED ML risks; reported beside Metric B; not a selection criterion)")
+
+
 def require_same_situation(p1: PlanEvaluation, p2: PlanEvaluation) -> None:
     """Refuse to compare evaluations over a different demand total, candidate closure ids or optimized closure ids.
 

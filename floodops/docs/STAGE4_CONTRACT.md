@@ -560,8 +560,11 @@ make it the ACTIVE plan (steps 3 to 6).
 are identical to the Group 1 commit in the AST. The workflow builds no assignment (every assignment is an object a planner returned), imports no solver and
 not the adaptation module; scans enforce this.
 
-**The risk threshold.** `RISK_THRESHOLD = 0.7` is ONE provisional, SIMULATED constant, used both to flag a risk and to start preparing.
-It is not derived from data and is not tuned against results; `None` switches preparation off. Whether and where plan coverage or
+**The risk threshold.** `RISK_THRESHOLD = 0.5` is ONE provisional, SIMULATED constant, used both to flag a risk and to start preparing.
+The author chose 0.5 ("more likely than not") after discussion: preparing a plan is cheap and harmless because a prepared plan is never
+executed, so a missed warning costs more than a false alarm; a level near zero would prepare for almost every link. It is not derived
+from data and is not tuned against results, and it stays provisional until a validated predictor exists. A risk exactly at the
+threshold prepares a plan (the comparison is `>=`). `None` switches preparation off. Whether and where plan coverage or
 stress coverage is "rejected" beyond the existing 2 pp / 0.5 pp rules is an open contract decision. Gates G1, G3, G4 and G5 are
 undefined and reported "not evaluated".
 
@@ -584,6 +587,43 @@ integration of drainage and flood closures is a separate step). R-A is defined o
 prepared independently; combinations of predicted failures are not. Continuity and reassignment costs are not modelled. The coordinator,
 the ML link-failure predictor (none exists), the snapshot exporter and the dashboard are not built. Rainfall changes are recorded in
 the state but do not yet change demand or closures here.
+
+## ML link risk, zone what-if, coordinator and dashboard (documented 2026-12-13; PROTOTYPE; SYNTHETIC)
+
+* **`link_risk.py` (ML).** Estimates, per routing link, the chance it is flood-blocked by the simulator's rule (water level >= 0.3 m). It is not
+  structural failure. Features: rainfall, intervention, drain capacity, base blockage, secondary drain, elevation, density (never the realised
+  water level). Links take the risk of their nearest zone (provisional). Scores are measured on held-out simulator data only. The ML engine
+  says "this may happen"; it imports no planner and no state.
+* **`stress_eval.risk_weighted_coverage`.** Exact (Fractions): sum of w_L * Cov(L) / (D * sum of w_L) over the candidate closures, with w_L the ML risk
+  of link L. Reported next to each Plan B candidate when ML risks exist for every candidate closure. It is information only: the agreed Plan B
+  rule (eligible if A loss <= 2 pp; Part 2 chosen only if Metric B improves by more than 0.5 pp) does not use it.
+* **`whatif.py`.** Hypothetical zones (people, units needed, minutes) and one unit pool. Rule: maximize people, then fewer minutes, then fewer
+  units, then earlier-named zones. A zone over the time limit, or needing more units than the pool, is ineligible. Every input is typed, none is
+  predicted. Verified against a brute-force oracle in the tests.
+* **`cycle.py`.** Coordinator only: it hands ML output and confirmed events to the adaptation engine and the optimizer and records snapshots. It
+  makes no decision.
+* **`story.py`.** The scripted incident (forecast and flood -> first failure -> ML road-risk warning -> second failure) for two drainage settings.
+  The two failed links (bridge_2, then bridge_1) are SCRIPTED INPUTS, not ML predictions. It also exports the drainage grid, the what-if gallery
+  and the bundled OpenStreetMap road geometry (`data/raw/osm_roads_andheri_east.json`, ODbL) used only to draw the map.
+* **Dashboard.** `dashboard/dashboard_template.html` is filled by `scripts/build_dashboard.py` and contains no engine logic. Validation checks shown on
+  the page (units within the pool, routes avoid failed roads, routes start at the depot, routes within the time limit) are computed by the page
+  from the plan data; gates G1, G3, G4 and G5 are not defined and are shown as not evaluated.
+* **Known limits.** At 60 mm/hr with no drainage the ML engine flags every link, while the Family 2 planning network excludes flood closures.
+  Demand is a simulated index, not people. The census people layer is not in this base.
+
+## Two-fleet resource allocation and the bridge scenario read-outs (documented 2026-12-14; PROTOTYPE; SYNTHETIC / HYPOTHETICAL)
+
+**`fleetplan.py` (Resource Allocation tab).** Input: up to 4 fleets (the dashboard uses ambulances and fire brigades), up to 16 zones, each with people at risk, the number of each fleet it needs, minutes to reach, a time limit. All numbers are operator-entered and labelled `HYPOTHETICAL`; none comes from the ML engine.
+- Decision rule (stated, no tuned weights): most people saved; then least total travel time; then fewest vehicles (summed over fleets); then zones listed first. A zone is served whole or not at all. A zone is ruled out if it is over the time limit or needs more of one fleet than the whole fleet holds.
+- Method: exhaustive search over all 2^n combinations (numpy), cross-checked against a staged CP-SAT solve; any disagreement returns `solver_failure`, never a guess.
+- Output: chosen plan, ledger (available, requested, allocated, remaining, utilization, shortfall, `request_exceeds_fleet`), per-zone state and reason, top-5 ranking, and explanation facts generated from computed numbers (alternatives are found by re-solving; "adding N to a fleet saves M more" is found by re-solving up to 60 more). A request larger than a fleet is flagged, never silently allocated.
+- "People saved" means the people who can be saved if the zone is served, as typed by the operator. There is no partial coverage.
+- The six presets S1 to S6 are hypothetical demo inputs written before the solver was run. `POST /api/allocate` (local app only) runs a manual scenario.
+- It imports no planner, state or story module (tested).
+
+**`bridge.py` and story step 5 (Bridge Scenario tab).** The story gains a fifth step, "validate and operator approval". It changes no state and no decision; it re-checks and shows the plan in force. `validate_active` re-checks with separate code: units within the pool, units match the served zones, no route uses a confirmed failed link, every route starts at the depot, every route is within the service time, served/unserved agree with the routes, and the Part 1 / Part 2 choice follows from the recorded numbers. Each is true or false; no pass mark is invented. `why_facts` writes the explanation only from the recorded comparison numbers. Neither Part 1 nor Part 2 wins by default.
+- Three scenarios: none (a prepared plan is activated, no Plan B comparison), combine (Part 1 and Part 2 identical, Part 1 kept) and "part2" (combined works, 4 units, 25 minute limit: the agreed rule picks Part 2, found by scanning 90 variants with no threshold changed; it is rare).
+- Honest limits: the two failed roads are scripted inputs, not ML predictions; the ML risk shown for them is the flood-block estimate and is often small; the demand index is not people; links are drawn as straight lines; gates G1, G3, G4, G5 are not defined.
 
 ## Known limits found while building (2026-12-06)
 * Depot's own access link maps (P10) to zone_marol, whose simulator depth is 0.57 m even at 30 mm/hr. Under the approved
